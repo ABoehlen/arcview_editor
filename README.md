@@ -5,7 +5,7 @@ Editor is an Avenue extension used in ArcView GIS that provides many useful tool
 ![Editor toolbar](https://github.com/ABoehlen/arcview_editor/blob/main/editor_toolbar.png)
 
 Editor includes tools for convenient editing shapefiles and graphic text elements. There are 5 groups of tools:
-* General editing tools: Tools such as start editing, select and edit attributes
+* General editing tools: Tools such as start editing, select features, and edit vertices and attributes
 * Create feature tools: Tools for creating point, line and polygon features
 * Modify features tools: Tools such as reshape, merge, rotate etc. 
 * Edit text tools: Tools for creating and editing graphic text elements

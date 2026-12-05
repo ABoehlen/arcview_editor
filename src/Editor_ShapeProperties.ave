@@ -1,0 +1,51 @@
+' uses the built-in function View.ShapeWinPopUp Open
+' 05.12.2026, A. Boehlen
+'###############################
+
+theView = av.GetActiveDoc
+
+if (theView.Is(view).Not) then
+  MsgBox.Warning("Start this tool from an active View.","")
+  return nil
+end
+
+theTheme = theView.GetEditableTheme
+
+if (theTheme = nil) then
+  MsgBox.Info("Start an Edit Session.","No Theme in Edit Mode")
+  return nil
+end
+
+if (av.Run("Editor.SubCheckTheme", {theTheme, "polyline-or-polygon", "true", "1"}) = nil) then
+  return nil
+end
+
+thedialog=av.finddialog("ShapeWin")
+if (thedialog.isopen) then
+  if ((thedialog.getobjecttag.is(list)) and (thedialog.getobjecttag.get(0).is(FTAB)) ) then
+    theFtab=thedialog.getobjecttag.get(0)
+
+    if (theTheme.getftab<>theFtab) then
+  
+    else
+      theFtab=thedialog.getobjecttag.get(0)
+      shpfld=theFtab.findfield("shape")
+      therec=thedialog.getobjecttag.get(1)
+      theoldshp=thedialog.getobjecttag.get(2)
+      theFtab.BeginTransaction
+      theFtab.setvalue(shpfld,therec,theoldshp)
+      theFtab.EndTransaction
+      theView.getdisplay.invalidaterect(theoldshp.returnextent)
+    end
+    
+  end
+
+  thedialog.findbyname("ShapeList").definefromlist({})
+  thedialog.setobjecttag(NIL)
+  thedialog.close
+
+  ';''''''''''''''''''''''''''
+  
+end
+  thedialog.open
+

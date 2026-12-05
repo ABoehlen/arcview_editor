@@ -1,0 +1,30 @@
+theView = av.GetActiveDoc
+theTheme = theView.GetEditableTheme
+gCount = theView.GetGraphics.GetSelected.Count
+gcount.setformat("d")
+if (gcount=1) then
+    thegraphic=theView.GetGraphics.GetSelected.get(0)
+    if (thegraphic.is(GraphicGroup)) then
+      gcount=2
+    end
+elseif (theTheme<>NIL) then
+  gCount = theTheme.GetFTab.GetSelection.Count
+elseif (theView.getactivethemes.count = 1) then
+  if (theView.getactivethemes.get(0).is(Ftheme)) then
+    gCount = theView.getactivethemes.get(0).GetFTab.GetSelection.Count
+  end
+end  
+
+
+theExt = Extension.GetExtensions.Get("Shape Properties Dialog, ver.1.0")
+
+if ((gCount = 1) and (theExt <> nil)) then
+  SELF.SetEnabled(true)
+else
+  SELF.SetEnabled(false)
+end
+
+
+
+
+

@@ -22,108 +22,110 @@
 	Doc:	87
 	Doc:	138
 	Doc:	148
-	Doc:	438
-	Doc:	442
-	Doc:	446
-	Doc:	450
-	Doc:	454
-	Doc:	458
-	Doc:	462
-	Doc:	466
-	Doc:	470
-	Doc:	474
-	Doc:	478
-	Doc:	482
-	Doc:	486
-	Doc:	490
-	Doc:	494
-	Doc:	498
-	Doc:	502
-	Doc:	506
-	Doc:	510
-	Doc:	514
-	Doc:	518
-	Doc:	522
-	Doc:	526
-	Doc:	530
-	Doc:	534
-	Doc:	538
-	Doc:	542
-	Doc:	546
-	Doc:	550
-	Doc:	554
-	Doc:	558
-	Doc:	562
-	Doc:	566
-	Doc:	570
-	Doc:	574
-	Doc:	578
-	Doc:	582
-	Doc:	586
-	Doc:	590
-	Doc:	594
-	Doc:	598
-	Doc:	602
-	Doc:	606
-	Doc:	610
-	Doc:	614
-	Doc:	618
-	Doc:	622
-	Doc:	626
-	Doc:	630
-	Doc:	634
-	Doc:	638
-	Doc:	642
-	Doc:	646
-	Doc:	650
-	Doc:	654
-	Doc:	658
-	Doc:	662
-	Doc:	666
-	Doc:	670
-	Doc:	674
-	Doc:	678
-	Doc:	682
-	Doc:	686
-	Doc:	690
-	Doc:	694
-	Doc:	698
-	Doc:	702
-	Doc:	706
+	Doc:	447
+	Doc:	451
+	Doc:	455
+	Doc:	459
+	Doc:	463
+	Doc:	467
+	Doc:	471
+	Doc:	475
+	Doc:	479
+	Doc:	483
+	Doc:	487
+	Doc:	491
+	Doc:	495
+	Doc:	499
+	Doc:	503
+	Doc:	507
+	Doc:	511
+	Doc:	515
+	Doc:	519
+	Doc:	523
+	Doc:	527
+	Doc:	531
+	Doc:	535
+	Doc:	539
+	Doc:	543
+	Doc:	547
+	Doc:	551
+	Doc:	555
+	Doc:	559
+	Doc:	563
+	Doc:	567
+	Doc:	571
+	Doc:	575
+	Doc:	579
+	Doc:	583
+	Doc:	587
+	Doc:	591
+	Doc:	595
+	Doc:	599
+	Doc:	603
+	Doc:	607
+	Doc:	611
+	Doc:	615
+	Doc:	619
+	Doc:	623
+	Doc:	627
+	Doc:	631
+	Doc:	635
+	Doc:	639
+	Doc:	643
+	Doc:	647
+	Doc:	651
+	Doc:	655
+	Doc:	659
+	Doc:	663
+	Doc:	667
+	Doc:	671
+	Doc:	675
+	Doc:	679
+	Doc:	683
+	Doc:	687
+	Doc:	691
+	Doc:	695
+	Doc:	699
+	Doc:	703
+	Doc:	707
+	Doc:	711
+	Doc:	715
+	Doc:	719
+	Doc:	723
+	Doc:	727
 	Doc:	49
-	ActiveDoc:	698
-	Buttons:	710
-	Buttons:	711
-	Buttons:	712
-	Dependencies:	713
-	Scripts:	714
-	Prefs:	715
-	GUI:	723
-	WorkDir:	1682
+	Buttons:	731
+	Buttons:	732
+	Buttons:	733
+	Dependencies:	734
+	Scripts:	735
+	Prefs:	736
+	GUI:	744
+	WorkDir:	1700
 	WinX:	3
 	WinY:	2
 	WinW:	1362
 	WinH:	763
 	SerialNumber:	"899941126318"
-	SelColor:	1683
-	GUINames:	1684
-	GUINames:	1685
-	GUINames:	1686
-	GUINames:	1687
-	GUINames:	1688
-	GUINames:	1689
-	GUINames:	1690
-	GUINames:	1691
+	SelColor:	1701
+	GUINames:	1702
+	GUINames:	1703
+	GUINames:	1704
+	GUINames:	1705
+	GUINames:	1706
+	GUINames:	1707
+	GUINames:	1708
+	GUINames:	1709
 	TocWidthScale:	1.00000000000000
 )
 
 (DocWin.3
 	Owner:	2
 	Open:	1
-	X:	3
-	Y:	2
-	W:	248
-	H:	622
+	X:	4
+	Y:	5
+	W:	291
+	H:	596
 )
 
 (CSMgr.4
@@ -256,7 +258,7 @@ able must not have more than 20 Fields (because of the limitation of AV's MultiI
 (FTheme.22
 	Name:	"Polygon.shp"
 	Source:	23
-	Flags:	0x07
+	Flags:	0x06
 	Legend:	35
 	Threshold:	48
 	View:	49
@@ -464,9 +466,9 @@ able must not have more than 20 Fields (because of the limitation of AV's MultiI
 (DocWin.50
 	Owner:	49
 	Open:	1
-	X:	251
-	Y:	52
-	W:	712
+	X:	348
+	Y:	8
+	W:	707
 	H:	462
 )
 
@@ -496,29 +498,29 @@ able must not have more than 20 Fields (because of the limitation of AV's MultiI
 )
 
 (MapDpy.57
-	Left:	599028.22843464755000
-	Bottom:	199736.83915745097000
-	Top:	200402.78583701552000
-	Right:	599740.00059635995000
+	Left:	-1.58456628510847
+	Bottom:	0.23415359664317
+	Top:	2.08408792396937
+	Right:	-0.48324334903438
 	Scale:	58
 	FrameTop:	4.48958333333333
-	FrameRight:	5.69791666666667
+	FrameRight:	5.64583333333333
 	PageDpy:	59
 	FitToPage:	1
 	MouseLoc:	61
 )
 
 (Numb.58
-	N:	0.00674165585790
+	N:	2.42688795327255
 )
 
 (PageDpy.59
 	Top:	4.48958333333333
-	Right:	5.69791666666667
+	Right:	5.64583333333333
 	ReportUnits:	1
 	Units:	1
 	Scale:	60
-	ZoomRight:	5.69791666666667
+	ZoomRight:	5.64583333333333
 	ZoomTop:	4.48958333333333
 	GridSpacingX:	0.25000000000000
 	GridSpacingY:	0.25000000000000
@@ -529,8 +531,8 @@ able must not have more than 20 Fields (because of the limitation of AV's MultiI
 )
 
 (PointD.61
-	x:	598980.06566003710000
-	y:	200322.43960189403000
+	x:	-2.17991981799045
+	y:	1.88235494627951
 )
 
 (Numb.62
@@ -539,7 +541,7 @@ able must not have more than 20 Fields (because of the limitation of AV's MultiI
 (FTheme.63
 	Name:	"Polyline.shp"
 	Source:	64
-	Flags:	0x06
+	Flags:	0x07
 	Legend:	75
 	Threshold:	84
 	View:	49
@@ -633,8 +635,8 @@ able must not have more than 20 Fields (because of the limitation of AV's MultiI
 )
 
 (Bitmap.74
-	NumBits:	9
-
+	NumBits:	10
+	Bits:	00000000 
 )
 
 (Legend.75
@@ -1132,26 +1134,26 @@ able must not have more than 20 Fields (because of the limitation of AV's MultiI
 	Name:	"Editor"
 	Creator:	"adrian"
 	CreationDate:	"Sam 06 Apr 2013 14:57:19 CEST"
-	Comments:	"Version 3.3"
+	Comments:	"Version 3.4"
 	GUIName:	"DialogEditor"
 	Win:	149
 	CSMgr:	150
 	DocExts:	152
 	DocExts:	153
 	Graphics:	154
-	Dpy:	281
-	Dialog:	284
-	DialogExtent:	437
+	Dpy:	285
+	Dialog:	288
+	DialogExtent:	446
 	Compiled:	1
 )
 
 (DocWin.149
 	Owner:	148
 	Open:	1
-	X:	280
-	Y:	394
+	X:	271
+	Y:	422
 	W:	1043
-	H:	196
+	H:	190
 )
 
 (CSMgr.150
@@ -1205,8 +1207,9 @@ able must not have more than 20 Fields (because of the limitation of AV's MultiI
 	Child:	269
 	Child:	273
 	Child:	277
-	Dpy:	281
-	FormatNumb:	283
+	Child:	281
+	Dpy:	285
+	FormatNumb:	287
 )
 
 (GCtrl.155
@@ -1219,9 +1222,9 @@ able must not have more than 20 Fields (because of the limitation of AV's MultiI
 
 (RectD.156
 	Left:	9.05208333333333
-	Top:	1.04166666666667
+	Top:	0.97916666666667
 	Right:	10.21875000000000
-	Bottom:	0.66666666666667
+	Bottom:	0.60416666666667
 )
 
 (CPanel.157
@@ -1242,9 +1245,9 @@ able must not have more than 20 Fields (because of the limitation of AV's MultiI
 
 (RectD.159
 	Left:	8.12500000000000
-	Top:	1.04166666666667
+	Top:	0.97916666666667
 	Right:	9.04166666666667
-	Bottom:	0.66666666666667
+	Bottom:	0.60416666666667
 )
 
 (CPanel.160
@@ -1265,9 +1268,9 @@ able must not have more than 20 Fields (because of the limitation of AV's MultiI
 
 (RectD.162
 	Left:	6.36458333333333
-	Top:	1.04166666666667
+	Top:	0.97916666666667
 	Right:	8.11458333333333
-	Bottom:	0.66666666666667
+	Bottom:	0.60416666666667
 )
 
 (CPanel.163
@@ -1288,9 +1291,9 @@ able must not have more than 20 Fields (because of the limitation of AV's MultiI
 
 (RectD.165
 	Left:	3.22916666666667
-	Top:	1.04166666666667
+	Top:	0.97916666666667
 	Right:	6.35416666666667
-	Bottom:	0.66666666666667
+	Bottom:	0.60416666666667
 )
 
 (CPanel.166
@@ -1310,10 +1313,10 @@ able must not have more than 20 Fields (because of the limitation of AV's MultiI
 )
 
 (RectD.168
-	Left:	1.46875000000000
-	Top:	1.04166666666667
+	Left:	1.19791666666667
+	Top:	0.97916666666667
 	Right:	3.21875000000000
-	Bottom:	0.65625000000000
+	Bottom:	0.59375000000000
 )
 
 (CPanel.169
@@ -1333,10 +1336,10 @@ able must not have more than 20 Fields (because of the limitation of AV's MultiI
 )
 
 (RectD.171
-	Left:	1.80208333333333
-	Top:	0.97916666666667
-	Right:	2.05208333333333
-	Bottom:	0.72916666666667
+	Left:	1.52083333333333
+	Top:	0.91666666666667
+	Right:	1.77083333333333
+	Bottom:	0.66666666666667
 )
 
 (Butn.172
@@ -1443,9 +1446,9 @@ able must not have more than 20 Fields (because of the limitation of AV's MultiI
 
 (RectD.175
 	Left:	2.63541666666667
-	Top:	0.97916666666667
+	Top:	0.91666666666667
 	Right:	2.88541666666667
-	Bottom:	0.72916666666667
+	Bottom:	0.66666666666667
 )
 
 (Butn.176
@@ -1473,9 +1476,9 @@ able must not have more than 20 Fields (because of the limitation of AV's MultiI
 
 (RectD.179
 	Left:	7.23958333333333
-	Top:	0.97916666666667
+	Top:	0.91666666666667
 	Right:	7.48958333333333
-	Bottom:	0.72916666666667
+	Bottom:	0.66666666666667
 )
 
 (Butn.180
@@ -1591,9 +1594,9 @@ able must not have more than 20 Fields (because of the limitation of AV's MultiI
 
 (RectD.183
 	Left:	6.67708333333333
-	Top:	0.97916666666667
+	Top:	0.91666666666667
 	Right:	6.92708333333333
-	Bottom:	0.72916666666667
+	Bottom:	0.66666666666667
 )
 
 (Butn.184
@@ -1621,9 +1624,9 @@ able must not have more than 20 Fields (because of the limitation of AV's MultiI
 
 (RectD.187
 	Left:	9.71875000000000
-	Top:	0.97916666666667
+	Top:	0.91666666666667
 	Right:	10.16666666666667
-	Bottom:	0.72916666666667
+	Bottom:	0.66666666666667
 )
 
 (LButn.188
@@ -1643,10 +1646,10 @@ able must not have more than 20 Fields (because of the limitation of AV's MultiI
 )
 
 (RectD.190
-	Left:	2.07291666666667
-	Top:	0.97916666666667
-	Right:	2.32291666666667
-	Bottom:	0.72916666666667
+	Left:	1.79166666666667
+	Top:	0.91666666666667
+	Right:	2.04166666666667
+	Bottom:	0.66666666666667
 )
 
 (Tool.191
@@ -1676,10 +1679,10 @@ able must not have more than 20 Fields (because of the limitation of AV's MultiI
 )
 
 (RectD.194
-	Left:	2.35416666666667
-	Top:	0.97916666666667
-	Right:	2.60416666666667
-	Bottom:	0.72916666666667
+	Left:	2.07291666666667
+	Top:	0.91666666666667
+	Right:	2.32291666666667
+	Bottom:	0.66666666666667
 )
 
 (Tool.195
@@ -1710,9 +1713,9 @@ able must not have more than 20 Fields (because of the limitation of AV's MultiI
 
 (RectD.198
 	Left:	2.91666666666667
-	Top:	0.97916666666667
+	Top:	0.91666666666667
 	Right:	3.16666666666667
-	Bottom:	0.72916666666667
+	Bottom:	0.66666666666667
 )
 
 (Tool.199
@@ -1742,9 +1745,9 @@ able must not have more than 20 Fields (because of the limitation of AV's MultiI
 
 (RectD.202
 	Left:	6.39583333333333
-	Top:	0.97916666666667
+	Top:	0.91666666666667
 	Right:	6.64583333333333
-	Bottom:	0.72916666666667
+	Bottom:	0.66666666666667
 )
 
 (Butn.203
@@ -1869,9 +1872,9 @@ able must not have more than 20 Fields (because of the limitation of AV's MultiI
 
 (RectD.206
 	Left:	3.29166666666667
-	Top:	0.97916666666667
+	Top:	0.91666666666667
 	Right:	3.54166666666667
-	Bottom:	0.72916666666667
+	Bottom:	0.66666666666667
 )
 
 (Tool.207
@@ -1900,9 +1903,9 @@ able must not have more than 20 Fields (because of the limitation of AV's MultiI
 
 (RectD.210
 	Left:	3.96875000000000
-	Top:	0.97916666666667
+	Top:	0.91666666666667
 	Right:	4.21875000000000
-	Bottom:	0.72916666666667
+	Bottom:	0.66666666666667
 )
 
 (Tool.211
@@ -1932,9 +1935,9 @@ able must not have more than 20 Fields (because of the limitation of AV's MultiI
 
 (RectD.214
 	Left:	5.47916666666667
-	Top:	0.97916666666667
+	Top:	0.91666666666667
 	Right:	5.72916666666667
-	Bottom:	0.72916666666667
+	Bottom:	0.66666666666667
 )
 
 (Tool.215
@@ -1964,9 +1967,9 @@ able must not have more than 20 Fields (because of the limitation of AV's MultiI
 
 (RectD.218
 	Left:	4.53125000000000
-	Top:	0.97916666666667
+	Top:	0.91666666666667
 	Right:	4.78125000000000
-	Bottom:	0.72916666666667
+	Bottom:	0.66666666666667
 )
 
 (Tool.219
@@ -1996,9 +1999,9 @@ able must not have more than 20 Fields (because of the limitation of AV's MultiI
 
 (RectD.222
 	Left:	4.91666666666667
-	Top:	0.97916666666667
+	Top:	0.91666666666667
 	Right:	5.16666666666667
-	Bottom:	0.72916666666667
+	Bottom:	0.66666666666667
 )
 
 (Tool.223
@@ -2028,9 +2031,9 @@ able must not have more than 20 Fields (because of the limitation of AV's MultiI
 
 (RectD.226
 	Left:	4.25000000000000
-	Top:	0.97916666666667
+	Top:	0.91666666666667
 	Right:	4.50000000000000
-	Bottom:	0.72916666666667
+	Bottom:	0.66666666666667
 )
 
 (Tool.227
@@ -2141,9 +2144,9 @@ able must not have more than 20 Fields (because of the limitation of AV's MultiI
 
 (RectD.230
 	Left:	3.58333333333333
-	Top:	0.97916666666667
+	Top:	0.91666666666667
 	Right:	3.83333333333333
-	Bottom:	0.72916666666667
+	Bottom:	0.66666666666667
 )
 
 (Tool.231
@@ -2253,9 +2256,9 @@ able must not have more than 20 Fields (because of the limitation of AV's MultiI
 
 (RectD.234
 	Left:	9.10416666666667
-	Top:	0.97916666666667
+	Top:	0.91666666666667
 	Right:	9.35416666666667
-	Bottom:	0.72916666666667
+	Bottom:	0.66666666666667
 )
 
 (Butn.235
@@ -2282,10 +2285,10 @@ able must not have more than 20 Fields (because of the limitation of AV's MultiI
 )
 
 (RectD.238
-	Left:	1.53125000000000
-	Top:	0.97916666666667
-	Right:	1.78125000000000
-	Bottom:	0.72916666666667
+	Left:	1.25000000000000
+	Top:	0.91666666666667
+	Right:	1.50000000000000
+	Bottom:	0.66666666666667
 )
 
 (Butn.239
@@ -2412,9 +2415,9 @@ able must not have more than 20 Fields (because of the limitation of AV's MultiI
 
 (RectD.242
 	Left:	7.81250000000000
-	Top:	0.97916666666667
+	Top:	0.91666666666667
 	Right:	8.06250000000000
-	Bottom:	0.72916666666667
+	Bottom:	0.66666666666667
 )
 
 (Tool.243
@@ -2528,9 +2531,9 @@ able must not have more than 20 Fields (because of the limitation of AV's MultiI
 
 (RectD.246
 	Left:	6.95833333333333
-	Top:	0.97916666666667
+	Top:	0.91666666666667
 	Right:	7.20833333333333
-	Bottom:	0.72916666666667
+	Bottom:	0.66666666666667
 )
 
 (Tool.247
@@ -2646,9 +2649,9 @@ able must not have more than 20 Fields (because of the limitation of AV's MultiI
 
 (RectD.250
 	Left:	5.76041666666667
-	Top:	0.97916666666667
+	Top:	0.91666666666667
 	Right:	6.01041666666667
-	Bottom:	0.72916666666667
+	Bottom:	0.66666666666667
 )
 
 (Tool.251
@@ -2678,9 +2681,9 @@ able must not have more than 20 Fields (because of the limitation of AV's MultiI
 
 (RectD.254
 	Left:	6.04166666666667
-	Top:	0.97916666666667
+	Top:	0.91666666666667
 	Right:	6.29166666666667
-	Bottom:	0.72916666666667
+	Bottom:	0.66666666666667
 )
 
 (Tool.255
@@ -2709,9 +2712,9 @@ able must not have more than 20 Fields (because of the limitation of AV's MultiI
 
 (RectD.258
 	Left:	8.17708333333333
-	Top:	0.97916666666667
+	Top:	0.91666666666667
 	Right:	8.42708333333333
-	Bottom:	0.72916666666667
+	Bottom:	0.66666666666667
 )
 
 (Tool.259
@@ -2742,9 +2745,9 @@ able must not have more than 20 Fields (because of the limitation of AV's MultiI
 
 (RectD.262
 	Left:	8.45833333333333
-	Top:	0.97916666666667
+	Top:	0.91666666666667
 	Right:	8.70833333333333
-	Bottom:	0.72916666666667
+	Bottom:	0.66666666666667
 )
 
 (Tool.263
@@ -2774,9 +2777,9 @@ able must not have more than 20 Fields (because of the limitation of AV's MultiI
 
 (RectD.266
 	Left:	9.39583333333333
-	Top:	0.97916666666667
+	Top:	0.91666666666667
 	Right:	9.64583333333333
-	Bottom:	0.72916666666667
+	Bottom:	0.66666666666667
 )
 
 (Butn.267
@@ -2804,9 +2807,9 @@ able must not have more than 20 Fields (because of the limitation of AV's MultiI
 
 (RectD.270
 	Left:	8.73958333333333
-	Top:	0.97916666666667
+	Top:	0.91666666666667
 	Right:	8.98958333333333
-	Bottom:	0.72916666666667
+	Bottom:	0.66666666666667
 )
 
 (Butn.271
@@ -2920,9 +2923,9 @@ able must not have more than 20 Fields (because of the limitation of AV's MultiI
 
 (RectD.274
 	Left:	5.19791666666667
-	Top:	0.97916666666667
+	Top:	0.91666666666667
 	Right:	5.44791666666667
-	Bottom:	0.72916666666667
+	Bottom:	0.66666666666667
 )
 
 (Tool.275
@@ -2952,9 +2955,9 @@ able must not have more than 20 Fields (because of the limitation of AV's MultiI
 
 (RectD.278
 	Left:	7.52083333333333
-	Top:	0.97916666666667
+	Top:	0.91666666666667
 	Right:	7.77083333333333
-	Bottom:	0.72916666666667
+	Bottom:	0.66666666666667
 )
 
 (Tool.279
@@ -3039,35 +3042,64 @@ able must not have more than 20 Fields (because of the limitation of AV's MultiI
 	Data:	00000000 0000
 )
 
-(PageDpy.281
-	Top:	1.78125000000000
+(GCtrl.281
+	Name:	"ShapeProperties"
+	Bounds:	282
+	ControlConstraints:	0x55
+	Control:	283
+	Editable:	1
+)
+
+(RectD.282
+	Left:	2.35416666666667
+	Top:	0.91666666666667
+	Right:	2.60416666666667
+	Bottom:	0.66666666666667
+)
+
+(Tool.283
+	InternalName:	"ShapeProperties"
+	UseGraphicNfy:	1
+	Help:	"Opens the shape properties window for editing vertex locations//"
+	HelpTopic:	"Vertex_Edit_tool"
+	Update:	"Editor.ShapePropertiesUpdate"
+	Icon:	284
+	Cursor:	"Cursors.SelectEdit"
+	Apply:	"Editor.ShapeProperties"
+	Click:	"Editor.ShapePropertiesTool"
+)
+
+(AVIcon.284
+	Name:	"Classify"
+	Res:	"Icons.Classify"
+
+)
+
+(PageDpy.285
+	Top:	1.71875000000000
 	Right:	10.79166666666667
 	ReportUnits:	1
 	Units:	1
-	Scale:	282
+	Scale:	286
 	ZoomRight:	10.79166666666667
-	ZoomTop:	1.78125000000000
+	ZoomTop:	1.71875000000000
 	GridSpacingX:	0.10000000000000
 	GridSpacingY:	0.10000000000000
 )
 
-(Numb.282
+(Numb.286
 	N:	96.00000000000000
 )
 
-(Numb.283
+(Numb.287
 )
 
-(AVDLog.284
+(AVDLog.288
 	Name:	"Editor"
-	X:	140
+	X:	116
 	Y:	90
-	W:	846
+	W:	870
 	H:	40
-	ConstrainedControlNames:	285
-	ConstrainedControlNames:	286
-	ConstrainedControlNames:	287
-	ConstrainedControlNames:	288
 	ConstrainedControlNames:	289
 	ConstrainedControlNames:	290
 	ConstrainedControlNames:	291
@@ -3092,11 +3124,11 @@ able must not have more than 20 Fields (because of the limitation of AV's MultiI
 	ConstrainedControlNames:	310
 	ConstrainedControlNames:	311
 	ConstrainedControlNames:	312
-	Constraints:	313
-	Constraints:	314
-	Constraints:	315
-	Constraints:	316
-	Constraints:	317
+	ConstrainedControlNames:	313
+	ConstrainedControlNames:	314
+	ConstrainedControlNames:	315
+	ConstrainedControlNames:	316
+	ConstrainedControlNames:	317
 	Constraints:	318
 	Constraints:	319
 	Constraints:	320
@@ -3120,146 +3152,136 @@ able must not have more than 20 Fields (because of the limitation of AV's MultiI
 	Constraints:	338
 	Constraints:	339
 	Constraints:	340
-	Server:	341
-	ControlPanel:	342
+	Constraints:	341
+	Constraints:	342
+	Constraints:	343
+	Constraints:	344
+	Constraints:	345
+	Constraints:	346
+	Server:	347
+	ControlPanel:	348
 	Title:	"Editor"
 	EscapeEnabled:	1
 	AlwaysOnTop:	1
 	HasTitleBar:	1
 	Closeable:	1
-	DefaultButton:	436
-)
-
-(AVStr.285
-	S:	"Close"
-)
-
-(AVStr.286
-	S:	"RefreshView"
-)
-
-(AVStr.287
-	S:	"SetDefaultValues"
-)
-
-(AVStr.288
-	S:	"HaloText"
+	DefaultButton:	445
 )
 
 (AVStr.289
-	S:	"Merge"
+	S:	"Close"
 )
 
 (AVStr.290
-	S:	"RemoveOverlaps"
+	S:	"RefreshView"
 )
 
 (AVStr.291
-	S:	"Combine"
+	S:	"SetDefaultValues"
 )
 
 (AVStr.292
-	S:	"SaveEdits"
+	S:	"HaloText"
 )
 
 (AVStr.293
-	S:	"Unselect"
+	S:	"Merge"
 )
 
 (AVStr.294
-	S:	"StartEditing"
+	S:	"RemoveOverlaps"
 )
 
 (AVStr.295
-	S:	"Text"
+	S:	"Combine"
 )
 
 (AVStr.296
-	S:	"SplineText"
+	S:	"SaveEdits"
 )
 
 (AVStr.297
-	S:	"DeleteVertex"
+	S:	"Unselect"
 )
 
 (AVStr.298
-	S:	"Reshape"
+	S:	"StartEditing"
 )
 
 (AVStr.299
-	S:	"Rotate"
+	S:	"Text"
 )
 
 (AVStr.300
-	S:	"DrawPoint"
+	S:	"SplineText"
 )
 
 (AVStr.301
-	S:	"DrawLine"
+	S:	"DeleteVertex"
 )
 
 (AVStr.302
-	S:	"DrawPolygon"
+	S:	"Reshape"
 )
 
 (AVStr.303
-	S:	"SplitLine"
+	S:	"Rotate"
 )
 
 (AVStr.304
-	S:	"CircleTool"
+	S:	"DrawPoint"
 )
 
 (AVStr.305
-	S:	"SplitLineWithoutTrace"
+	S:	"DrawLine"
 )
 
 (AVStr.306
-	S:	"DrawPointByCoordinate"
+	S:	"DrawPolygon"
 )
 
 (AVStr.307
-	S:	"AutoComplete"
+	S:	"SplitLine"
 )
 
 (AVStr.308
-	S:	"CutPoly"
+	S:	"CircleTool"
 )
 
 (AVStr.309
-	S:	"Rectangle Tool"
+	S:	"SplitLineWithoutTrace"
 )
 
 (AVStr.310
-	S:	"Select"
+	S:	"DrawPointByCoordinate"
 )
 
 (AVStr.311
-	S:	"SelectToEdit"
+	S:	"AutoComplete"
 )
 
 (AVStr.312
+	S:	"CutPoly"
+)
+
+(AVStr.313
+	S:	"Rectangle Tool"
+)
+
+(AVStr.314
+	S:	"Select"
+)
+
+(AVStr.315
+	S:	"SelectToEdit"
+)
+
+(AVStr.316
 	S:	"EditAttributes"
 )
 
-(Numb.313
-	N:	85.00000000000000
-)
-
-(Numb.314
-	N:	85.00000000000000
-)
-
-(Numb.315
-	N:	85.00000000000000
-)
-
-(Numb.316
-	N:	85.00000000000000
-)
-
-(Numb.317
-	N:	85.00000000000000
+(AVStr.317
+	S:	"ShapeProperties"
 )
 
 (Numb.318
@@ -3354,147 +3376,171 @@ able must not have more than 20 Fields (because of the limitation of AV's MultiI
 	N:	85.00000000000000
 )
 
-(Nil.341
+(Numb.341
+	N:	85.00000000000000
 )
 
-(CPanel.342
-	Child:	343
-	Child:	352
-	Child:	362
-	Child:	381
-	Child:	412
-	ResBox:	431
-	ResBox:	432
-	ResBox:	433
-	ResBox:	434
-	ResBox:	435
+(Numb.342
+	N:	85.00000000000000
+)
+
+(Numb.343
+	N:	85.00000000000000
+)
+
+(Numb.344
+	N:	85.00000000000000
+)
+
+(Numb.345
+	N:	85.00000000000000
+)
+
+(Numb.346
+	N:	85.00000000000000
+)
+
+(Nil.347
+)
+
+(CPanel.348
+	Child:	349
+	Child:	358
+	Child:	368
+	Child:	387
+	Child:	418
+	ResBox:	440
+	ResBox:	441
+	ResBox:	442
+	ResBox:	443
+	ResBox:	444
 	Listening:	1
 )
 
-(CPanel.343
+(CPanel.349
 	InternalName:	"Misc"
-	Child:	344
-	Child:	345
-	Child:	347
+	Child:	350
+	Child:	351
+	Child:	353
 	Constraints:	0x55
-	ResBox:	349
-	ResBox:	350
-	ResBox:	351
+	ResBox:	355
+	ResBox:	356
+	ResBox:	357
 	VisibleBorder:	1
 	Listening:	1
 )
 
-(LButn.344
+(LButn.350
 	InternalName:	"Close"
 	Help:	"Close Editor Toolbar//"
 	Label:	"Close"
 	Click:	"Editor.close"
 )
 
-(Butn.345
+(Butn.351
 	InternalName:	"RefreshView"
 	Help:	"Refresh the view//"
 	HelpTopic:	" "
-	Icon:	346
+	Icon:	352
 	Click:	"Editor.RefreshViewButton"
 )
 
-(AVIcon.346
+(AVIcon.352
 	Name:	"R"
 	Res:	"Icons.R"
 
 )
 
-(Butn.347
+(Butn.353
 	InternalName:	"SetDefaultValues"
 	Help:	"Set Default Values//"
 	HelpTopic:	" "
-	Icon:	348
+	Icon:	354
 	Click:	"Editor.SetDefaultValues"
 )
 
-(AVIcon.348
+(AVIcon.354
 	Name:	"D"
 	Res:	"Icons.D"
 
 )
 
-(RectD.349
+(RectD.355
 	Left:	64.00000000000000
 	Top:	30.00000000000000
 	Right:	107.00000000000000
 	Bottom:	6.00000000000000
 )
 
-(RectD.350
+(RectD.356
 	Left:	5.00000000000000
 	Top:	30.00000000000000
 	Right:	29.00000000000000
 	Bottom:	6.00000000000000
 )
 
-(RectD.351
+(RectD.357
 	Left:	33.00000000000000
 	Top:	30.00000000000000
 	Right:	57.00000000000000
 	Bottom:	6.00000000000000
 )
 
-(CPanel.352
+(CPanel.358
 	InternalName:	"EditText"
-	Child:	353
-	Child:	355
-	Child:	357
+	Child:	359
+	Child:	361
+	Child:	363
 	Constraints:	0x55
-	ResBox:	359
-	ResBox:	360
-	ResBox:	361
+	ResBox:	365
+	ResBox:	366
+	ResBox:	367
 	VisibleBorder:	1
 	Listening:	1
 )
 
-(Tool.353
+(Tool.359
 	InternalName:	"Text"
 	Help:	"Add horizontal text//"
 	HelpTopic:	"Text_tool"
 	Update:	"Editor.TextToolUpdate"
-	Icon:	354
+	Icon:	360
 	Cursor:	"Cursors.Text"
 	Apply:	"Editor.TextTool"
 	Click:	"Editor.DisplayFontPanel"
 )
 
-(AVIcon.354
+(AVIcon.360
 	Name:	"Text"
 	Res:	"Icons.Text"
 
 )
 
-(Tool.355
+(Tool.361
 	InternalName:	"SplineText"
 	Help:	"Add text that is aligned to a splined baseline//"
 	HelpTopic:	"Text_tool"
 	Update:	"Editor.TextToolUpdate"
-	Icon:	356
+	Icon:	362
 	Cursor:	"Cursors.Bullseye"
 	Apply:	"Editor.TextToolSpline"
 )
 
-(AVIcon.356
+(AVIcon.362
 	Name:	"TextAligned"
 	Res:	"Icons.TextAligned"
 
 )
 
-(Butn.357
+(Butn.363
 	InternalName:	"HaloText"
 	Help:	"Draw halo around text//"
 	HelpTopic:	" "
-	Icon:	358
+	Icon:	364
 	Click:	"Editor.TextHalo"
 )
 
-(AVIcon.358
+(AVIcon.364
 	Name:	"halotext.bmp"
 	Data:	4e442049 6d616765 00010014 00110000 
 	Data:	0154d0d0 d0d0d0d0 d0d0d0d0 d0d0d0d0 
@@ -3586,55 +3632,55 @@ able must not have more than 20 Fields (because of the limitation of AV's MultiI
 	Data:	00200001 00020000 00000000 0000
 )
 
-(RectD.359
+(RectD.365
 	Left:	5.00000000000000
 	Top:	30.00000000000000
 	Right:	29.00000000000000
 	Bottom:	6.00000000000000
 )
 
-(RectD.360
+(RectD.366
 	Left:	32.00000000000000
 	Top:	30.00000000000000
 	Right:	56.00000000000000
 	Bottom:	6.00000000000000
 )
 
-(RectD.361
+(RectD.367
 	Left:	59.00000000000000
 	Top:	30.00000000000000
 	Right:	83.00000000000000
 	Bottom:	6.00000000000000
 )
 
-(CPanel.362
+(CPanel.368
 	InternalName:	"ModifyFeatures"
-	Child:	363
-	Child:	365
-	Child:	367
 	Child:	369
 	Child:	371
 	Child:	373
+	Child:	375
+	Child:	377
+	Child:	379
 	Constraints:	0x55
-	ResBox:	375
-	ResBox:	376
-	ResBox:	377
-	ResBox:	378
-	ResBox:	379
-	ResBox:	380
+	ResBox:	381
+	ResBox:	382
+	ResBox:	383
+	ResBox:	384
+	ResBox:	385
+	ResBox:	386
 	VisibleBorder:	1
 	Listening:	1
 )
 
-(Butn.363
+(Butn.369
 	InternalName:	"Merge"
 	Help:	"Merge two or more selected features//"
 	Update:	"Editor.MergeUpdate"
-	Icon:	364
+	Icon:	370
 	Click:	"Editor.Merge"
 )
 
-(AVIcon.364
+(AVIcon.370
 	Name:	"merge2.bmp"
 	Data:	4e442049 6d616765 00010013 00120000 
 	Data:	0168d4d4 d4d4d4d4 d4d4d4d4 d4d4d4d4 
@@ -3728,28 +3774,28 @@ able must not have more than 20 Fields (because of the limitation of AV's MultiI
 	Data:	0000
 )
 
-(Butn.365
+(Butn.371
 	InternalName:	"RemoveOverlaps"
 	Help:	"Remove overlaps between two polygons\n(press shape on the active view to preserve the feature in the back)//"
 	Update:	"Editor.RemoveOverlapsUpdate"
-	Icon:	366
+	Icon:	372
 	Click:	"Editor.RemoveOverlaps"
 )
 
-(AVIcon.366
+(AVIcon.372
 	Name:	"Reduce"
 	Res:	"Icons.Reduce"
 
 )
 
-(Butn.367
+(Butn.373
 	InternalName:	"Combine"
 	Help:	"Create hole from two overlapping selected polygons//"
-	Icon:	368
+	Icon:	374
 	Click:	"Editor.CutHole"
 )
 
-(AVIcon.368
+(AVIcon.374
 	Name:	"create_hole.bmp"
 	Data:	4e442049 6d616765 00010016 00160000 
 	Data:	0210d1d1 d1d1d1d1 d1d1d1d1 d1d1d1d1 
@@ -3853,16 +3899,16 @@ able must not have more than 20 Fields (because of the limitation of AV's MultiI
 	Data:	00020000 00000000 0000
 )
 
-(Tool.369
+(Tool.375
 	InternalName:	"DeleteVertex"
 	Help:	"Delete one or more vertices by drawing a box around it//"
-	Icon:	370
+	Icon:	376
 	Cursor:	"Cursors.CrossHair"
 	Apply:	"Editor.DeleteVertex"
 	Click:	"Editor.DeleteVertexTool"
 )
 
-(AVIcon.370
+(AVIcon.376
 	Name:	"delete_vertex.bmp"
 	Data:	4e442049 6d616765 00010012 00100000 
 	Data:	0140d0c0 c0c0c0c0 c0c0c0c0 c0c0c0c0 
@@ -3953,17 +3999,17 @@ able must not have more than 20 Fields (because of the limitation of AV's MultiI
 	Data:	00020000 00000000 0000
 )
 
-(Tool.371
+(Tool.377
 	InternalName:	"Reshape"
 	Help:	"Select and reshape feature\nor reshape already selected feature//"
 	Update:	"Editor.ReshapeUpdate"
-	Icon:	372
+	Icon:	378
 	Cursor:	"Cursors.CrossHair"
 	Apply:	"Editor.Reshape"
 	Click:	"Editor.ReshapeTool"
 )
 
-(AVIcon.372
+(AVIcon.378
 	Name:	"reshape.bmp"
 	Data:	4e442049 6d616765 00010012 00110000 
 	Data:	0154f5f5 f5f5f5f5 f5f5f5f5 f5f5f5f5 
@@ -4055,17 +4101,17 @@ able must not have more than 20 Fields (because of the limitation of AV's MultiI
 	Data:	00200001 00020000 00000000 0000
 )
 
-(Tool.373
+(Tool.379
 	InternalName:	"Rotate"
 	Help:	"Click to already selected feature to rotate it counterclockwise\nIf no feature is selected, click twice (first click to select it)//"
 	Update:	"Editor.ReshapeUpdate"
-	Icon:	374
+	Icon:	380
 	Cursor:	"Cursors.Default"
 	Apply:	"Editor.Rotate"
 	Click:	"Editor.DeleteVertexTool"
 )
 
-(AVIcon.374
+(AVIcon.380
 	Name:	"rotate.bmp"
 	Data:	4e442049 6d616765 00010014 00110000 
 	Data:	03fcc8d0 d4c8d0d4 c8d0d4c8 d0d4c8d0 
@@ -4136,53 +4182,50 @@ able must not have more than 20 Fields (because of the limitation of AV's MultiI
 	Data:	00000000 0000
 )
 
-(RectD.375
+(RectD.381
 	Left:	84.00000000000000
 	Top:	30.00000000000000
 	Right:	108.00000000000000
 	Bottom:	6.00000000000000
 )
 
-(RectD.376
+(RectD.382
 	Left:	30.00000000000000
 	Top:	30.00000000000000
 	Right:	54.00000000000000
 	Bottom:	6.00000000000000
 )
 
-(RectD.377
+(RectD.383
 	Left:	3.00000000000000
 	Top:	30.00000000000000
 	Right:	27.00000000000000
 	Bottom:	6.00000000000000
 )
 
-(RectD.378
+(RectD.384
 	Left:	139.00000000000000
 	Top:	30.00000000000000
 	Right:	163.00000000000000
 	Bottom:	6.00000000000000
 )
 
-(RectD.379
+(RectD.385
 	Left:	57.00000000000000
 	Top:	30.00000000000000
 	Right:	81.00000000000000
 	Bottom:	6.00000000000000
 )
 
-(RectD.380
+(RectD.386
 	Left:	111.00000000000000
 	Top:	30.00000000000000
 	Right:	135.00000000000000
 	Bottom:	6.00000000000000
 )
 
-(CPanel.381
+(CPanel.387
 	InternalName:	"CreateFeatures"
-	Child:	382
-	Child:	384
-	Child:	386
 	Child:	388
 	Child:	390
 	Child:	392
@@ -4190,111 +4233,114 @@ able must not have more than 20 Fields (because of the limitation of AV's MultiI
 	Child:	396
 	Child:	398
 	Child:	400
+	Child:	402
+	Child:	404
+	Child:	406
 	Constraints:	0x55
-	ResBox:	402
-	ResBox:	403
-	ResBox:	404
-	ResBox:	405
-	ResBox:	406
-	ResBox:	407
 	ResBox:	408
 	ResBox:	409
 	ResBox:	410
 	ResBox:	411
+	ResBox:	412
+	ResBox:	413
+	ResBox:	414
+	ResBox:	415
+	ResBox:	416
+	ResBox:	417
 	VisibleBorder:	1
 	Listening:	1
 )
 
-(Tool.382
+(Tool.388
 	InternalName:	"DrawPoint"
 	Help:	"Create point//"
-	Icon:	383
+	Icon:	389
 	Cursor:	"Cursors.CrossHair"
 	Apply:	"Editor.Point"
 	Click:	"Editor.DisplayMarkerPanel"
 )
 
-(AVIcon.383
+(AVIcon.389
 	Name:	"Point"
 	Res:	"Icons.Point"
 
 )
 
-(Tool.384
+(Tool.390
 	InternalName:	"DrawLine"
 	Help:	"Create polyline//"
 	Update:	"Editor.PolyLineUpdate"
-	Icon:	385
+	Icon:	391
 	Cursor:	"Cursors.CrossHair"
 	Apply:	"Editor.PolyLine"
 	Click:	"Editor.DisplayMarkerPanel"
 )
 
-(AVIcon.385
+(AVIcon.391
 	Name:	"Lines"
 	Res:	"Icons.Lines"
 
 )
 
-(Tool.386
+(Tool.392
 	InternalName:	"DrawPolygon"
 	Help:	"Create polygon//"
 	Update:	"Editor.PolyToolUpdate"
-	Icon:	387
+	Icon:	393
 	Cursor:	"Cursors.CrossHair"
 	Apply:	"Editor.Polygon"
 	Click:	"Editor.DisplayMarkerPanel"
 )
 
-(AVIcon.387
+(AVIcon.393
 	Name:	"Poly"
 	Res:	"Icons.Poly"
 
 )
 
-(Tool.388
+(Tool.394
 	InternalName:	"SplitLine"
 	Help:	"Create line to split feature (keep line)//"
 	Update:	"Editor.SplitLineToolUpdate"
-	Icon:	389
+	Icon:	395
 	Cursor:	"Cursors.CrossHair"
 	Apply:	"Editor.SplitLine"
 	Click:	"Editor.DisplayMarkerPanel"
 )
 
-(AVIcon.389
+(AVIcon.395
 	Name:	"SplitLine"
 	Res:	"Icons.SplitLine"
 
 )
 
-(Tool.390
+(Tool.396
 	InternalName:	"CircleTool"
 	Help:	"Create circle//"
 	Update:	"Editor.PolyToolUpdate"
-	Icon:	391
+	Icon:	397
 	Cursor:	"Cursors.CrossHair"
 	Apply:	"Editor.CircleTool"
 	Click:	"Editor.DisplayMarkerPanel"
 )
 
-(AVIcon.391
+(AVIcon.397
 	Name:	"Disk"
 	Res:	"Icons.Disk"
 
 )
 
-(Tool.392
+(Tool.398
 	InternalName:	"SplitLineWithoutTrace"
 	Help:	"Create line to split feature//"
 	Update:	"Editor.SplitLineToolUpdate"
-	Icon:	393
+	Icon:	399
 	Cursor:	"Cursors.CrossHair"
 	Apply:	"Editor.SplitLineWithoutTrace"
 	Click:	"Editor.SplitLineWithoutTraceInfo"
 )
 
-(AVIcon.393
+(AVIcon.399
 	Name:	"line_b3.gif"
 	Data:	4e442049 6d616765 00010010 00100000 
 	Data:	0100d8d8 d8d8d8d8 d8d8d8d8 d8d8d8d8 
@@ -4381,16 +4427,16 @@ able must not have more than 20 Fields (because of the limitation of AV's MultiI
 	Data:	00000000 00000000 0000
 )
 
-(Tool.394
+(Tool.400
 	InternalName:	"DrawPointByCoordinate"
 	Help:	"Create point from coordinate//"
-	Icon:	395
+	Icon:	401
 	Cursor:	"Cursors.CrossHair"
 	Apply:	"Editor.PointByCoord"
 	Click:	"Editor.DisplayMarkerPanel"
 )
 
-(AVIcon.395
+(AVIcon.401
 	Name:	"mr_dotboxpnt2.gif"
 	Data:	4e442049 6d616765 00010010 00100000 
 	Data:	0100d8d8 d8d8d8d8 d8d8d8d8 d8d8d8d8 
@@ -4477,150 +4523,152 @@ able must not have more than 20 Fields (because of the limitation of AV's MultiI
 	Data:	00000000 00000000 0000
 )
 
-(Tool.396
+(Tool.402
 	InternalName:	"AutoComplete"
 	Help:	"Autocomplete polygon//"
 	Update:	"Editor.AutoCompleteUpdate"
-	Icon:	397
+	Icon:	403
 	Cursor:	"Cursors.CrossHair"
 	Apply:	"Editor.AutoComplete"
 	Click:	"Editor.DisplayMarkerPanel"
 )
 
-(AVIcon.397
+(AVIcon.403
 	Name:	"AutoComplete"
 	Res:	"Icons.AutoComplete"
 
 )
 
-(Tool.398
+(Tool.404
 	InternalName:	"CutPoly"
 	Help:	"Select and cut polygon\nor cut already selected polygon//"
 	Update:	"Editor.CutPolyUpdate"
-	Icon:	399
+	Icon:	405
 	Cursor:	"Cursors.CrossHair"
 	Apply:	"Editor.CutPoly"
 )
 
-(AVIcon.399
+(AVIcon.405
 	Name:	"SplitPoly"
 	Res:	"Icons.SplitPoly"
 
 )
 
-(Tool.400
+(Tool.406
 	InternalName:	"Rectangle Tool"
 	Help:	"Create rectangle//"
 	Update:	"Editor.PolyToolUpdate"
-	Icon:	401
+	Icon:	407
 	Cursor:	"Cursors.CrossHair"
 	Apply:	"Editor.RectTool"
 	Click:	"Editor.DisplayFillPanel"
 )
 
-(AVIcon.401
+(AVIcon.407
 	Name:	"Rect"
 	Res:	"Icons.Rect"
 
 )
 
-(RectD.402
+(RectD.408
 	Left:	6.00000000000000
 	Top:	30.00000000000000
 	Right:	30.00000000000000
 	Bottom:	6.00000000000000
 )
 
-(RectD.403
+(RectD.409
 	Left:	71.00000000000000
 	Top:	30.00000000000000
 	Right:	95.00000000000000
 	Bottom:	6.00000000000000
 )
 
-(RectD.404
+(RectD.410
 	Left:	216.00000000000000
 	Top:	30.00000000000000
 	Right:	240.00000000000000
 	Bottom:	6.00000000000000
 )
 
-(RectD.405
+(RectD.411
 	Left:	125.00000000000000
 	Top:	30.00000000000000
 	Right:	149.00000000000000
 	Bottom:	6.00000000000000
 )
 
-(RectD.406
+(RectD.412
 	Left:	162.00000000000000
 	Top:	30.00000000000000
 	Right:	186.00000000000000
 	Bottom:	6.00000000000000
 )
 
-(RectD.407
+(RectD.413
 	Left:	98.00000000000000
 	Top:	30.00000000000000
 	Right:	122.00000000000000
 	Bottom:	6.00000000000000
 )
 
-(RectD.408
+(RectD.414
 	Left:	34.00000000000000
 	Top:	30.00000000000000
 	Right:	58.00000000000000
 	Bottom:	6.00000000000000
 )
 
-(RectD.409
+(RectD.415
 	Left:	243.00000000000000
 	Top:	30.00000000000000
 	Right:	267.00000000000000
 	Bottom:	6.00000000000000
 )
 
-(RectD.410
+(RectD.416
 	Left:	270.00000000000000
 	Top:	30.00000000000000
 	Right:	294.00000000000000
 	Bottom:	6.00000000000000
 )
 
-(RectD.411
+(RectD.417
 	Left:	189.00000000000000
 	Top:	30.00000000000000
 	Right:	213.00000000000000
 	Bottom:	6.00000000000000
 )
 
-(CPanel.412
+(CPanel.418
 	InternalName:	"GeneralEditing"
-	Child:	413
-	Child:	415
-	Child:	417
 	Child:	419
 	Child:	421
 	Child:	423
+	Child:	425
+	Child:	427
+	Child:	429
+	Child:	431
 	Constraints:	0x55
-	ResBox:	425
-	ResBox:	426
-	ResBox:	427
-	ResBox:	428
-	ResBox:	429
-	ResBox:	430
+	ResBox:	433
+	ResBox:	434
+	ResBox:	435
+	ResBox:	436
+	ResBox:	437
+	ResBox:	438
+	ResBox:	439
 	VisibleBorder:	1
 	Listening:	1
 )
 
-(Butn.413
+(Butn.419
 	InternalName:	"SaveEdits"
 	Help:	"Save edits\n(or start edit session if not yet started)//"
-	Icon:	414
+	Icon:	420
 	Click:	"Editor.SaveEdits"
 )
 
-(AVIcon.414
+(AVIcon.420
 	Name:	"save_edits.bmp"
 	Data:	4e442049 6d616765 0001000f 000f0000 
 	Data:	00f0f2e7 bc556db7 bbb9b9b9 b9b9b9bb 
@@ -4706,78 +4754,78 @@ able must not have more than 20 Fields (because of the limitation of AV's MultiI
 	Data:	00020000 00000000 0000
 )
 
-(Butn.415
+(Butn.421
 	InternalName:	"Unselect"
 	Help:	"Clear selected features//"
 	HelpTopic:	" "
-	Icon:	416
+	Icon:	422
 	Click:	"Editor.Unselect"
 )
 
-(AVIcon.416
+(AVIcon.422
 	Name:	"SelectNone"
 	Res:	"Icons.SelectNone"
 
 )
 
-(Tool.417
+(Tool.423
 	InternalName:	"Select"
 	Help:	"Select Tool//"
 	HelpTopic:	"Pointer_tool"
 	Update:	"Editor.HasDataUpdate"
-	Icon:	418
+	Icon:	424
 	Cursor:	"Cursors.Select"
 	Apply:	"Editor.Select"
 	Click:	"Editor.SelectTool"
 )
 
-(AVIcon.418
+(AVIcon.424
 	Name:	"Select"
 	Res:	"Icons.Select"
 
 )
 
-(Tool.419
+(Tool.425
 	InternalName:	"SelectToEdit"
 	Help:	"Vertex Edit//"
 	HelpTopic:	"Vertex_Edit_tool"
 	Update:	"Editor.SelectToEditUpdate"
-	Icon:	420
+	Icon:	426
 	Cursor:	"Cursors.SelectEdit"
 	Apply:	"Editor.SelectToEdit"
 	Click:	"Editor.SelectToEditTool"
 )
 
-(AVIcon.420
+(AVIcon.426
 	Name:	"SelectEdit"
 	Res:	"Icons.SelectEdit"
 
 )
 
-(Tool.421
+(Tool.427
 	InternalName:	"EditAttributes"
 	Help:	"Edit attributes//"
 	Update:	"Editor.EditAttributesUpdate"
-	Icon:	422
+	Icon:	428
 	Cursor:	"Cursors.Default"
 	Apply:	"Editor.EditAttributes"
 	Click:	"Editor.DisplayMarkerPanel"
 )
 
-(AVIcon.422
+(AVIcon.428
 	Name:	"FrameText2"
 	Res:	"Icons.FrameText2"
 
 )
 
-(Butn.423
+(Butn.429
 	InternalName:	"StartEditing"
 	Help:	"Start or stop edit session//"
-	Icon:	424
+	Icon:	430
 	Click:	"Editor.ToggleEdit"
 )
 
-(AVIcon.424
+(AVIcon.430
 	Name:	"start_editing2.bmp"
 	Data:	4e442049 6d616765 00010016 00170000 
 	Data:	0228d8d8 d8d8d8d8 d8d8d8d8 d8d8d8d8 
@@ -4883,290 +4931,314 @@ able must not have more than 20 Fields (because of the limitation of AV's MultiI
 	Data:	0000
 )
 
-(RectD.425
-	Left:	32.00000000000000
-	Top:	30.00000000000000
-	Right:	56.00000000000000
-	Bottom:	6.00000000000000
+(Tool.431
+	InternalName:	"ShapeProperties"
+	Help:	"Opens the shape properties window for editing vertex locations//"
+	HelpTopic:	"Vertex_Edit_tool"
+	Update:	"Editor.ShapePropertiesUpdate"
+	Icon:	432
+	Cursor:	"Cursors.SelectEdit"
+	Apply:	"Editor.ShapeProperties"
+	Click:	"Editor.ShapePropertiesTool"
 )
 
-(RectD.426
-	Left:	112.00000000000000
-	Top:	30.00000000000000
-	Right:	136.00000000000000
-	Bottom:	6.00000000000000
-)
+(AVIcon.432
+	Name:	"Classify"
+	Res:	"Icons.Classify"
 
-(RectD.427
-	Left:	58.00000000000000
-	Top:	30.00000000000000
-	Right:	82.00000000000000
-	Bottom:	6.00000000000000
-)
-
-(RectD.428
-	Left:	85.00000000000000
-	Top:	30.00000000000000
-	Right:	109.00000000000000
-	Bottom:	6.00000000000000
-)
-
-(RectD.429
-	Left:	139.00000000000000
-	Top:	30.00000000000000
-	Right:	163.00000000000000
-	Bottom:	6.00000000000000
-)
-
-(RectD.430
-	Left:	6.00000000000000
-	Top:	30.00000000000000
-	Right:	30.00000000000000
-	Bottom:	6.00000000000000
-)
-
-(RectD.431
-	Left:	732.00000000000000
-	Top:	39.00000000000000
-	Right:	844.00000000000000
-	Bottom:	3.00000000000000
-)
-
-(RectD.432
-	Left:	643.00000000000000
-	Top:	39.00000000000000
-	Right:	731.00000000000000
-	Bottom:	3.00000000000000
 )
 
 (RectD.433
-	Left:	474.00000000000000
-	Top:	39.00000000000000
-	Right:	642.00000000000000
-	Bottom:	3.00000000000000
+	Left:	31.00000000000000
+	Top:	30.00000000000000
+	Right:	55.00000000000000
+	Bottom:	6.00000000000000
 )
 
 (RectD.434
-	Left:	173.00000000000000
-	Top:	39.00000000000000
-	Right:	473.00000000000000
-	Bottom:	3.00000000000000
+	Left:	138.00000000000000
+	Top:	30.00000000000000
+	Right:	162.00000000000000
+	Bottom:	6.00000000000000
 )
 
 (RectD.435
-	Left:	4.00000000000000
-	Top:	40.00000000000000
-	Right:	172.00000000000000
-	Bottom:	3.00000000000000
+	Left:	57.00000000000000
+	Top:	30.00000000000000
+	Right:	81.00000000000000
+	Bottom:	6.00000000000000
 )
 
-(Nil.436
+(RectD.436
+	Left:	84.00000000000000
+	Top:	30.00000000000000
+	Right:	108.00000000000000
+	Bottom:	6.00000000000000
 )
 
 (RectD.437
-	Left:	1.42708333333333
-	Top:	1.07291666666667
-	Right:	10.23958333333333
-	Bottom:	0.65625000000000
+	Left:	165.00000000000000
+	Top:	30.00000000000000
+	Right:	189.00000000000000
+	Bottom:	6.00000000000000
 )
 
-(SEd.438
+(RectD.438
+	Left:	5.00000000000000
+	Top:	30.00000000000000
+	Right:	29.00000000000000
+	Bottom:	6.00000000000000
+)
+
+(RectD.439
+	Left:	111.00000000000000
+	Top:	30.00000000000000
+	Right:	135.00000000000000
+	Bottom:	6.00000000000000
+)
+
+(RectD.440
+	Left:	756.00000000000000
+	Top:	39.00000000000000
+	Right:	868.00000000000000
+	Bottom:	3.00000000000000
+)
+
+(RectD.441
+	Left:	667.00000000000000
+	Top:	39.00000000000000
+	Right:	755.00000000000000
+	Bottom:	3.00000000000000
+)
+
+(RectD.442
+	Left:	498.00000000000000
+	Top:	39.00000000000000
+	Right:	666.00000000000000
+	Bottom:	3.00000000000000
+)
+
+(RectD.443
+	Left:	197.00000000000000
+	Top:	39.00000000000000
+	Right:	497.00000000000000
+	Bottom:	3.00000000000000
+)
+
+(RectD.444
+	Left:	2.00000000000000
+	Top:	40.00000000000000
+	Right:	196.00000000000000
+	Bottom:	3.00000000000000
+)
+
+(Nil.445
+)
+
+(RectD.446
+	Left:	1.17708333333333
+	Top:	1.01041666666667
+	Right:	10.23958333333333
+	Bottom:	0.59375000000000
+)
+
+(SEd.447
 	Name:	"Editor.AutoComplete"
 	Creator:	"adrian"
 	CreationDate:	"Fre 17 Dez 2021 08:29:53 CET"
 	GUIName:	"Script"
-	Win:	439
-	CSMgr:	440
-	DocExts:	441
+	Win:	448
+	CSMgr:	449
+	DocExts:	450
 	Source:	"' uses the built-in function View.AutoCompleteTool\n\n' ################################\n' REV: 11.01.2026, A. Boehlen\n' - Check theme\n' - Set timestamp for new features\n' ################################\n\ntheView = av.GetActiveDoc\ntheTheme = theView.GetEditableTheme\n\nif (av.Run(\"Editor.SubCheckTheme\", {theTheme, \"polygon\", \"false\", \"0\"}) = nil) then\n  return nil\nend\n\ntheFTab = theTheme.GetFTab\n\n'# create string field DateOfCr if it doesn't exist\nif (theFTab.FindField(\"DateOfCr\") = nil) then\n  av.Run(\"Editor.
 SubCreateStrField\", {theFTab, \"DateOfCr\", \"16\"})\nend\n\nl = theView.ReturnUserPolyLine\nif (l.IsNull) then\n  return nil\nelse\n  theFtab.BeginTransaction\n  theShpFld = theFTab.FindField(\"Shape\")\n  theDate = theTheme.GetFTab.FindField(\"DateOfCr\")\n\n  theTheme.AutoComplete(l)\n\n  '# set timestamp as string for the selected features\n  theBitmap = theFTab.getSelection \n\n  for each rec in theBitmap\n    theVal = theFTab.ReturnValue (theShpFld, rec)\n    if ((theVal.asString) = \"Polyline: Null\") then\n      theBitmap.set(r
 ec)\n    else\n      timestampStr = av.Run(\"Editor.SubCreateDate\", {0})\n      theFTab.SetValue(theDate,rec,timestampStr)\n\n      theBitmap.clear(rec)\n    end\n  end\n\n  theFtab.EndTransaction  \n  av.GetProject.SetModified(true)\nend\n\n'# refresh view\nav.Run(\"Editor.SubRefreshView\", {theView})\n"
 )
 
-(DocWin.439
-	Owner:	438
+(DocWin.448
+	Owner:	447
 	X:	262
 	Y:	149
 	W:	790
 	H:	430
 )
 
-(CSMgr.440
+(CSMgr.449
 )
 
-(DocAct.441
-	Doc:	438
+(DocAct.450
+	Doc:	447
 )
 
-(SEd.442
+(SEd.451
 	Name:	"Editor.AutoCompleteUpdate"
 	Creator:	"adrian"
 	CreationDate:	"Fre 17 Dez 2021 08:30:53 CET"
 	GUIName:	"Script"
-	Win:	443
-	CSMgr:	444
-	DocExts:	445
+	Win:	452
+	CSMgr:	453
+	DocExts:	454
 	Source:	"' update script for the built-in function View.AutoCompleteTool\n' 20.12.2021, A. Boehlen\n'###############################\n\ntheView = av.GetActiveDoc\ntheTheme = theView.GetEditableTheme\n\nif (theTheme = nil) then\n  SELF.SetEnabled(False) \nelse\n  theType = theTheme.GetFTab.FindField(\"Shape\").GetType\n  SELF.SetEnabled(theType = #FIELD_SHAPEPOLY)\nend  \n"
 )
 
-(DocWin.443
-	Owner:	442
+(DocWin.452
+	Owner:	451
 	X:	65
 	Y:	65
 	W:	759
 	H:	301
 )
 
-(CSMgr.444
+(CSMgr.453
 )
 
-(DocAct.445
-	Doc:	442
+(DocAct.454
+	Doc:	451
 )
 
-(SEd.446
+(SEd.455
 	Name:	"Editor.CircleTool"
 	Creator:	"adrian"
 	CreationDate:	"Die 10 Dez 2013 20:27:25 CET"
 	GUIName:	"Script"
-	Win:	447
-	CSMgr:	448
-	DocExts:	449
+	Win:	456
+	CSMgr:	457
+	DocExts:	458
 	Source:	"' uses the built-in script View.CircleTool\n\n' ################################\n' REV: 10.01.2026, A. Boehlen\n' - Check theme\n' - Set timestamp for new features\n' ################################\n\ntheView = av.GetActiveDoc\ntheTheme = theView.GetEditableTheme\n\nif (av.Run(\"Editor.SubCheckTheme\", {theTheme, \"polygon\", \"false\", \"0\"}) = nil) then\n  return nil\nend\n\ntheFTab = theTheme.GetFTab\n\n'# create string field DateOfCr if it doesn't exist\nif (theFTab.FindField(\"DateOfCr\") = nil) then\n  av.Run(\"Editor.SubCreat
 eStrField\", {theFTab, \"DateOfCr\", \"16\"})\nend\n\nc = theView.ReturnUserCircle\nif (c.IsNull) then\n  return nil\nelse\n  theTheme.GetFTab.BeginTransaction\n  p = c.AsPolygon\n  thePrj = theView.GetProjection\n  if (thePrj.IsNull.Not) then\n    p = p.ReturnUnprojected(thePrj)\n  end\n  theField = theFTab.FindField(\"Shape\")\n  theDate = theTheme.GetFTab.FindField(\"DateOfCr\")\n  rec = theFTab.AddRecord\n  theFTab.SetValue(theField, rec, p)\n  theFTab.GetSelection.ClearAll\n  theFTab.GetSelection.Set(rec)\n  theFTab.UpdateSelecti
 on\n  \n  '# set timestamp as string\n  timestampStr = av.Run(\"Editor.SubCreateDate\", {0})\n  theFTab.SetValue(theDate,rec,timestampStr)\n\n  theFTab.EndTransaction\n  av.GetProject.SetModified(true)\nend\n"
 )
 
-(DocWin.447
-	Owner:	446
+(DocWin.456
+	Owner:	455
 	X:	587
 	Y:	51
 	W:	765
 	H:	548
 )
 
-(CSMgr.448
+(CSMgr.457
 )
 
-(DocAct.449
-	Doc:	446
+(DocAct.458
+	Doc:	455
 )
 
-(SEd.450
+(SEd.459
 	Name:	"Editor.close"
 	Creator:	"adrian"
 	CreationDate:	"Sam 06 Apr 2013 16:04:28 CEST"
 	GUIName:	"Script"
-	Win:	451
-	CSMgr:	452
-	DocExts:	453
+	Win:	460
+	CSMgr:	461
+	DocExts:	462
 	Source:	"' closes the editor toolbar\n' 20.12.2021, A. Boehlen\n'###############################\n\nself.getdialog.close"
 )
 
-(DocWin.451
-	Owner:	450
+(DocWin.460
+	Owner:	459
 	X:	80
 	Y:	80
 	W:	657
 	H:	247
 )
 
-(CSMgr.452
+(CSMgr.461
 )
 
-(DocAct.453
-	Doc:	450
+(DocAct.462
+	Doc:	459
 )
 
-(SEd.454
+(SEd.463
 	Name:	"Editor.CutHole"
 	Creator:	"adrian"
 	CreationDate:	"Die 14 Apr 2015 20:41:07 CEST"
 	GUIName:	"Script"
-	Win:	455
-	CSMgr:	456
-	DocExts:	457
+	Win:	464
+	CSMgr:	465
+	DocExts:	466
 	Source:	"' uses the built-in function View.CombineGraphics\n' 20.12.2021, A. Boehlen\n'###############################\n\ntheView = av.GetActiveDoc\n\nif (theView.Is(view).Not) then\n  MsgBox.Info(\"Start this tool from an active View.\",\"\")\n  return nil\nend\n\ntheTheme = theView.GetEditableTheme\n\nif (av.Run(\"Editor.SubCheckTheme\", {theTheme, \"polygon\", \"true\", \"2\"}) = nil) then\n  return nil\nend\n\ntheTheme.GetFtab.BeginTransaction\ntheTheme.MergeSelected\ntheTheme.GetFTab.EndTransaction\ntheTheme.Invalidate( true )\n \n"
 )
 
-(DocWin.455
-	Owner:	454
+(DocWin.464
+	Owner:	463
 	X:	218
 	Y:	148
 	W:	711
 	H:	492
 )
 
-(CSMgr.456
+(CSMgr.465
 )
 
-(DocAct.457
-	Doc:	454
+(DocAct.466
+	Doc:	463
 )
 
-(SEd.458
+(SEd.467
 	Name:	"Editor.CutPoly"
 	Creator:	"adrian"
 	CreationDate:	"Fre 17 Dez 2021 08:40:30 CET"
 	GUIName:	"Script"
-	Win:	459
-	CSMgr:	460
-	DocExts:	461
+	Win:	468
+	CSMgr:	469
+	DocExts:	470
 	Source:	"' uses the built-in function View.SplitTool\n\n' ##########################################\n' REV: 11.01.2026, A. Boehlen\n' - Set timestamp for new features\n' - clear selected features and refresh view\n' ##########################################\n\ntheView = av.GetActiveDoc\ntheTheme = theView.GetEditableTheme\n\nif (av.Run(\"Editor.SubCheckTheme\", {theTheme, \"polygon\", \"true\", \"1\"}) = nil) then\n  return nil\nend\n\ntheFTab = theTheme.GetFTab\n\n'# create string field DateOfCr if it doesn't exist\nif (theFTab.FindField(
 \"DateOfCr\") = nil) then\n  av.Run(\"Editor.SubCreateStrField\", {theFTab, \"DateOfCr\", \"16\"})\nend\n\nl = theView.ReturnUserPolyLine\nif (l.IsNull) then\n  return nil\nelse\n  theTheme.GetFtab.BeginTransaction\n  theField = theTheme.GetFTab.FindField(\"Shape\")\n  theDate = theFTab.FindField(\"DateOfCr\")\n  theType = theField.GetType\n  if (theType = #FIELD_SHAPEPOLY) then\n    theTheme.Split(l)\n  end\n  \n  '# set timestamp as string for the selected features\n  theBitmap = theFTab.getSelection \n\n  i = 0\n  for each rec in theBi
 tmap\n    theVal = theFTab.ReturnValue (theField, rec)\n    if ((theVal.asString) = \"Polyline: Null\") then\n      theBitmap.set(rec)\n    else\n      timestampStr = av.Run(\"Editor.SubCreateDate\", {i})\n      theFTab.SetValue(theDate,rec,timestampStr)\n\n      theBitmap.clear(rec)\n    end\n    i = i + 1\n  end\n  \n  theTheme.GetFtab.EndTransaction \n  av.GetProject.SetModified(true)\nend\n\n'# clear selection and refresh view\ntheFTab.BeginTransaction\ntheTheme.ClearSelected\ntheFTab.EndTransaction\n\nav.Run(\"Editor.SubRefreshV
 iew\", {theView})\n"
 )
 
-(DocWin.459
-	Owner:	458
+(DocWin.468
+	Owner:	467
 	X:	316
 	Y:	207
 	W:	806
 	H:	359
 )
 
-(CSMgr.460
+(CSMgr.469
 )
 
-(DocAct.461
-	Doc:	458
+(DocAct.470
+	Doc:	467
 )
 
-(SEd.462
+(SEd.471
 	Name:	"Editor.CutPolyUpdate"
 	Creator:	"adrian"
 	CreationDate:	"Fre 17 Dez 2021 08:43:01 CET"
 	GUIName:	"Script"
-	Win:	463
-	CSMgr:	464
-	DocExts:	465
+	Win:	472
+	CSMgr:	473
+	DocExts:	474
 	Source:	"' update script for the built-in function View.SplitTool\n' 20.12.2021, A. Boehlen\n'###############################\n\ntheView = av.GetActiveDoc\ntheTheme = theView.GetEditableTheme\n\nif (theTheme = nil) then\n  SELF.SetEnabled(False) \nelse\n  theType = theTheme.GetFTab.FindField(\"Shape\").GetType\n  SELF.SetEnabled(theType = #FIELD_SHAPEPOLY)\nend  "
 )
 
-(DocWin.463
-	Owner:	462
+(DocWin.472
+	Owner:	471
 	X:	36
 	Y:	88
 	W:	500
 	H:	285
 )
 
-(CSMgr.464
+(CSMgr.473
 )
 
-(DocAct.465
-	Doc:	462
+(DocAct.474
+	Doc:	471
 )
 
-(SEd.466
+(SEd.475
 	Name:	"Editor.DeleteVertex"
 	Creator:	"adrian"
 	CreationDate:	"Mit 18 Nov 2015 17:47:53 CET"
 	GUIName:	"Script"
-	Win:	467
-	CSMgr:	468
-	DocExts:	469
+	Win:	476
+	CSMgr:	477
+	DocExts:	478
 	Source:	"' hacked from http://webapp1.dlib.indiana.edu/virtual_disk_library/index.cgi/4288321/FID3756/PROGRAM/ETC/AVEDIT.APR\n' ##########################################\n' REV: 11.01.2026, A. Boehlen\n' - Check theme\n' ##########################################\n\ntheView  = av.GetActiveDoc\n\nif (theView.Is(view).Not) then\n  MsgBox.Info(\"Start this tool from an active View.\",\"\")\n  return nil\nend\n\ntheTheme = theView.GetEditableTheme\n\nif (av.Run(\"Editor.SubCheckTheme\", {theTheme, \"polyline-or-polygon\", \"true\", \"1\"}) = nil
 ) then\n  return nil\nend\n\nrectUser  = theView.GetDisplay.ReturnUserRect\nif (rectUser = NIL) then\n  av.ShowMsg(\"NIL rectangle returned.\") \n  exit \nend\n\nfldShape = theTheme.GetFTab.FindField(\"shape\")\nr = theTheme.GetFTab.GetSelection.GetNextSet(-1)\nshpSelected = theTheme.GetFTab.ReturnValue(fldShape, r)\n\n' Currently multi-part features are not supported, only the first \n' list of points in the list of lists of points for MultiPoint \n' objects is considered...\n'\nif (shpSelected.AsList.Count > 1) then\n  MsgBox.E
 rror(\n    \"Unable to delete vertex of multi-part shape at record\"++(r+1).AsString,\n    \"Editor.DeleteVertex\")\n  exit\nend\nlstVertex = shpSelected.AsList.Get(0)\n\nav.UseWaitCursor\nav.ShowMsg(\"Searching vertices...\")\ntotal = lstVertex.Count\n\nlstNewVertex = {}\nisOriginDeleted = FALSE\nisVertexDeleted = FALSE\n\nfor each i in 0 ..(lstVertex.Count - 1)\n  ptVertex = lstVertex.Get(i)\n  if (rectUser.Intersects(ptVertex)) then\n    isVertexDeleted = TRUE\n    ' skip the point, but if it is the origin of a polygon we\n    ' 
@@ -5176,133 +5248,133 @@ earStatus\n      av.ShowMsg(\"Can't delete any more vertices\")\n      exit \n  
 	SearchStr:	"Run"
 )
 
-(DocWin.467
-	Owner:	466
+(DocWin.476
+	Owner:	475
 	X:	331
 	Y:	43
 	W:	800
 	H:	587
 )
 
-(CSMgr.468
+(CSMgr.477
 )
 
-(DocAct.469
-	Doc:	466
+(DocAct.478
+	Doc:	475
 )
 
-(SEd.470
+(SEd.479
 	Name:	"Editor.DeleteVertexTool"
 	Creator:	"adrian"
 	CreationDate:	"Sonntag, 18. Januar 2026 11:06:47"
 	GUIName:	"Script"
-	Win:	471
-	CSMgr:	472
-	DocExts:	473
+	Win:	480
+	CSMgr:	481
+	DocExts:	482
 	Source:	"' the same as View.PolyLineTool\nif ((av.GetSymbolWin.GetPanel = #SYMBOLWIN_PANEL_COLOR).not) then\n  av.GetSymbolWin.SetPanel(#SYMBOLWIN_PANEL_PEN)\nend"
 )
 
-(DocWin.471
-	Owner:	470
+(DocWin.480
+	Owner:	479
 	X:	20
 	Y:	20
 	W:	363
 	H:	245
 )
 
-(CSMgr.472
+(CSMgr.481
 )
 
-(DocAct.473
-	Doc:	470
+(DocAct.482
+	Doc:	479
 )
 
-(SEd.474
+(SEd.483
 	Name:	"Editor.DisplayFillPanel"
 	Creator:	"adrian"
 	CreationDate:	"Freitag, 02. Januar 2026 14:26:47"
 	GUIName:	"Script"
-	Win:	475
-	CSMgr:	476
-	DocExts:	477
+	Win:	484
+	CSMgr:	485
+	DocExts:	486
 	Source:	"if ((av.GetSymbolWin.GetPanel = #SYMBOLWIN_PANEL_COLOR).not) then\n  av.GetSymbolWin.SetPanel(#SYMBOLWIN_PANEL_FILL)\nend"
 )
 
-(DocWin.475
-	Owner:	474
+(DocWin.484
+	Owner:	483
 	X:	20
 	Y:	20
 	W:	734
 	H:	289
 )
 
-(CSMgr.476
+(CSMgr.485
 )
 
-(DocAct.477
-	Doc:	474
+(DocAct.486
+	Doc:	483
 )
 
-(SEd.478
+(SEd.487
 	Name:	"Editor.DisplayFontPanel"
 	Creator:	"adrian"
 	CreationDate:	"Sonntag, 22. Januar 2023 16:20:56"
 	GUIName:	"Script"
-	Win:	479
-	CSMgr:	480
-	DocExts:	481
+	Win:	488
+	CSMgr:	489
+	DocExts:	490
 	Source:	"' uses the built-in function SymWin.DisplayFontPanel\n' 22.01.2023, A. Boehlen\n'###############################\n\nif ((av.GetSymbolWin.GetPanel = #SYMBOLWIN_PANEL_COLOR).not) then\n  av.GetSymbolWin.SetPanel(#SYMBOLWIN_PANEL_FONT)\nend"
 )
 
-(DocWin.479
-	Owner:	478
+(DocWin.488
+	Owner:	487
 	X:	65
 	Y:	65
 	W:	781
 	H:	324
 )
 
-(CSMgr.480
+(CSMgr.489
 )
 
-(DocAct.481
-	Doc:	478
+(DocAct.490
+	Doc:	487
 )
 
-(SEd.482
+(SEd.491
 	Name:	"Editor.DisplayMarkerPanel"
 	Creator:	"adrian"
 	CreationDate:	"Sam 15 Okt 2022 10:32:57 CEST"
 	GUIName:	"Script"
-	Win:	483
-	CSMgr:	484
-	DocExts:	485
+	Win:	492
+	CSMgr:	493
+	DocExts:	494
 	Source:	"' uses the built-in function SymWin.DisplayMarkerPanel\n' 15.10.2022, A. Boehlen\n'###############################\n\nif ((av.GetSymbolWin.GetPanel = #SYMBOLWIN_PANEL_COLOR).not) then\n  av.GetSymbolWin.SetPanel(#SYMBOLWIN_PANEL_MARKER)\nend"
 )
 
-(DocWin.483
-	Owner:	482
+(DocWin.492
+	Owner:	491
 	X:	20
 	Y:	22
 	W:	725
 	H:	408
 )
 
-(CSMgr.484
+(CSMgr.493
 )
 
-(DocAct.485
-	Doc:	482
+(DocAct.494
+	Doc:	491
 )
 
-(SEd.486
+(SEd.495
 	Name:	"Editor.EditAttributes"
 	Creator:	"adrian"
 	CreationDate:	"Mon 11 Feb 2013 17:06:43 CET"
 	GUIName:	"Script"
-	Win:	487
-	CSMgr:	488
-	DocExts:	489
+	Win:	496
+	CSMgr:	497
+	DocExts:	498
 	Source:	"'Author  : Georg A.Zelenin, Odessa(UKRAINE)\n'          Position:GIS programmer.  \n'          Municipality Dpt.on Land Resources and Parcels Control\n'          (tel/fax.(0482) 373 076 )\n'    \n'Script Class: Simple User Edit Interface - \"One Click Editors\". \n'Script Name:  View_CorrFeatureAttr\n'\n'Title:   Single-Click Themes Attributes Edits directly from the View.\n'    .                    \n'Topics:  Pick Up (Click) on the Feature ( Polygon,PolyLine,Point) \n'         wich Atributes row you wish to edit. Scri
 pt Tool unfolds-Open \n'         the MultiInput Box, where each attribute Field looks like \n'         editable text line.\n'         Each Input Box contains up to 20 lines (total Screen)\n'         and automatically gives new portion of the data if number of \n'         the DB fields are more then 20 (Cadastre DB e.c.t.),  \n'  \n'      For a Numeric/String Fiels only.\n'       \n'Usage: \n'      Preparation step \n'          a) Attach the compiled Script on Tool/Apply button in a View environment.\n'      Usage steps
 : \n'          1) Click on the feature, Attributes you wish to edit by this Tool.\n'          2) Makes your Edits in the Open MultiInput Box, press OK (Save Edits)or\n'             Cancel (Discard Edits.)\n\n' ###############################\n' REV: 18.01.2026, A. Boehlen\n' - The shape field will not be displayed\n' - Refresh view after closing the attribute editor\n' - Use this tool as an alternate identify tool by clicking on a non editable feature.\n'   It will then be possible to copy attribute values (not possi
@@ -5316,190 +5388,190 @@ in theFTab.getSelection\n      if (theEditTheme = nil) then\n        theTheme.Cl
 	SearchStr:	"select"
 )
 
-(DocWin.487
-	Owner:	486
+(DocWin.496
+	Owner:	495
 	X:	276
 	Y:	4
 	W:	1073
 	H:	546
 )
 
-(CSMgr.488
+(CSMgr.497
 )
 
-(DocAct.489
-	Doc:	486
+(DocAct.498
+	Doc:	495
 )
 
-(SEd.490
+(SEd.499
 	Name:	"Editor.EditAttributesUpdate"
 	Creator:	"adrian"
 	CreationDate:	"Freitag, 09. Januar 2026 16:19:39"
 	GUIName:	"Script"
-	Win:	491
-	CSMgr:	492
-	DocExts:	493
+	Win:	500
+	CSMgr:	501
+	DocExts:	502
 	Source:	"theView = av.GetActiveDoc\ntheTheme = theView.GetEditableTheme\n\nif((theTheme <> NIL) AND\n  (theTheme.GetFTab.GetSelection.Count > 0) AND\n  ((theTheme.GetFTab.FindField(\"shape\").GetType = #FIELD_SHAPEPOLY) OR\n  (theTheme.GetFTab.FindField(\"shape\").GetType = #FIELD_SHAPELINE) OR\n  (theTheme.GetFTab.FindField(\"shape\").GetType = #FIELD_SHAPEPOINT))) then\n  SELF.SetEnabled(TRUE)\nelse\n  SELF.SetEnabled(FALSE)\nend\n\n'# clear selection and refresh view\ntheTheme.ClearSelection\n\nfor each thm in theView.GetThemes\n  thm.
 Invalidate (TRUE)\nend\n\ntheView.InvalidateTOC( nil )\ntheView.Invalidate\n\nSystem.RefreshWindows\n\n"
 )
 
-(DocWin.491
-	Owner:	490
+(DocWin.500
+	Owner:	499
 	X:	418
 	Y:	140
 	W:	774
 	H:	411
 )
 
-(CSMgr.492
+(CSMgr.501
 )
 
-(DocAct.493
-	Doc:	490
+(DocAct.502
+	Doc:	499
 )
 
-(SEd.494
+(SEd.503
 	Name:	"Editor.EmptyTransaction"
 	Creator:	"adrian"
 	CreationDate:	"Mit 18 Nov 2015 17:49:41 CET"
 	GUIName:	"Script"
-	Win:	495
-	CSMgr:	496
-	DocExts:	497
+	Win:	504
+	CSMgr:	505
+	DocExts:	506
 	Source:	"av.Run(\"Editor.SubPushTransaction\",NIL)\n"
 )
 
-(DocWin.495
-	Owner:	494
+(DocWin.504
+	Owner:	503
 	X:	35
 	Y:	35
 	W:	613
 	H:	299
 )
 
-(CSMgr.496
+(CSMgr.505
 )
 
-(DocAct.497
-	Doc:	494
+(DocAct.506
+	Doc:	503
 )
 
-(SEd.498
+(SEd.507
 	Name:	"Editor.HasDataUpdate"
 	Creator:	"adrian"
 	CreationDate:	"Fre 17 Dez 2021 09:37:17 CET"
 	GUIName:	"Script"
-	Win:	499
-	CSMgr:	500
-	DocExts:	501
+	Win:	508
+	CSMgr:	509
+	DocExts:	510
 	Source:	"' update script for the built-in function View.Select\n' 20.12.2021, A. Boehlen\n'###############################\n\ntheView = av.GetActiveDoc\nSELF.SetEnabled((theView.GetGraphics.Count > 0) or (theView.GetThemes.Count > 0))\n"
 )
 
-(DocWin.499
-	Owner:	498
+(DocWin.508
+	Owner:	507
 	X:	236
 	Y:	54
 	W:	934
 	H:	349
 )
 
-(CSMgr.500
+(CSMgr.509
 )
 
-(DocAct.501
-	Doc:	498
+(DocAct.510
+	Doc:	507
 )
 
-(SEd.502
+(SEd.511
 	Name:	"Editor.Merge"
 	Creator:	"adrian"
 	CreationDate:	"Die 14 Apr 2015 20:39:06 CEST"
 	GUIName:	"Script"
-	Win:	503
-	CSMgr:	504
-	DocExts:	505
+	Win:	512
+	CSMgr:	513
+	DocExts:	514
 	Source:	"' uses the built-in function View.UnionGraphics\n' ################################\n' REV: 20.12.2021, A. Boehlen\n' - Check theme\n' ################################\n\n\ntheView = av.GetActiveDoc\n\nif (theView.Is(view).Not) then\n  MsgBox.Info(\"Start this tool from an active View.\",\"\")\n  return nil\nend\n\ntheTheme = theView.GetEditableTheme\n\nif (av.Run(\"Editor.SubCheckTheme\", {theTheme, \"polyline-or-polygon\", \"true\", \"2+\"}) = nil) then\n  return nil\nend\n\ntheTheme.GetFTab.BeginTransaction\ntheTheme.UnionSelected \ntheT
 heme.GetFTab.EndTransaction \ntheTheme.Invalidate(TRUE)\n"
 )
 
-(DocWin.503
-	Owner:	502
+(DocWin.512
+	Owner:	511
 	X:	107
 	Y:	45
 	W:	816
 	H:	556
 )
 
-(CSMgr.504
+(CSMgr.513
 )
 
-(DocAct.505
-	Doc:	502
+(DocAct.514
+	Doc:	511
 )
 
-(SEd.506
+(SEd.515
 	Name:	"Editor.MergeUpdate"
 	Creator:	"adrian"
 	CreationDate:	"Fre 17 Dez 2021 09:20:52 CET"
 	GUIName:	"Script"
-	Win:	507
-	CSMgr:	508
-	DocExts:	509
+	Win:	516
+	CSMgr:	517
+	DocExts:	518
 	Source:	"' update script for the built-in function View.UnionGraphics\n' 20.12.2021, A. Boehlen\n'###############################\n\ntheView = av.GetActiveDoc\ntheTheme = theView.GetEditableTheme\nenabled = FALSE\nSELF.SetLabel(\"U&nion Features\")\nSELF.SetHelpTopic(\"Union_Features\")\nSELF.SetHelp(\"Unions the selected features to create a new feature\")\nfCount = theTheme.GetFTab.GetSelection.Count\ntheType = theTheme.GetFTab.FindField(\"Shape\").GetType\nenabled =  ((fcount > 1) and ((theType = #FIELD_SHAPEPOLY) or\n               
   (theType = #FIELD_SHAPELINE))) \nSELF.SetEnabled(enabled)\n"
 )
 
-(DocWin.507
-	Owner:	506
+(DocWin.516
+	Owner:	515
 	X:	65
 	Y:	65
 	W:	692
 	H:	522
 )
 
-(CSMgr.508
+(CSMgr.517
 )
 
-(DocAct.509
-	Doc:	506
+(DocAct.518
+	Doc:	515
 )
 
-(SEd.510
+(SEd.519
 	Name:	"Editor.Point"
 	CreationDate:	"Montag, 22. Juli 2013 12:37:25"
 	GUIName:	"Script"
-	Win:	511
-	CSMgr:	512
-	DocExts:	513
+	Win:	520
+	CSMgr:	521
+	DocExts:	522
 	Source:	"' uses the built-in function View.PointTool\n\n' ################################\n' REV: 10.01.2026, A. Boehlen\n' - Check theme\n' - Set timestamp for new features\n' ################################\n\n\ntheView = av.GetActiveDoc\ntheTheme = theView.GetEditableTheme\n\nif (av.Run(\"Editor.SubCheckTheme\", {theTheme, \"point\", \"false\", \"0\"}) = nil) then\n  return nil\nend\n\ntheFTab = theTheme.GetFTab\n\n'# create string field DateOfCr if it doesn't exist\nif (theFTab.FindField(\"DateOfCr\") = nil) then\n  av.Run(\"Editor.SubCreat
 eStrField\", {theFTab, \"DateOfCr\", \"16\"})\nend\n\npt = theView.GetDisplay.ReturnUserPoint\nthePrj = theView.GetProjection\nif (thePrj.IsNull.Not) then\n  pt = pt.ReturnUnprojected(thePrj)\nend\n\ntheField = theTheme.GetFTab.FindField(\"Shape\")\ntheDate = theTheme.GetFTab.FindField(\"DateOfCr\")\ntheTheme.GetFTab.BeginTransaction\nrec = theTheme.GetFTab.AddRecord\ntheFTab.SetValue(theField, rec, pt)\ntheFTab.EndTransaction\ntheFTab.GetSelection.ClearAll\ntheFTab.GetSelection.Set(rec)\ntheFTab.UpdateSelection\n\n'# set timestamp as
  string\ntimestampStr = av.Run(\"Editor.SubCreateDate\", {0})\ntheFTab.SetValue(theDate,rec,timestampStr)\n\nav.GetProject.SetModified(true)\n"
 	SearchStr:	"Run"
 )
 
-(DocWin.511
-	Owner:	510
+(DocWin.520
+	Owner:	519
 	X:	108
 	Y:	26
 	W:	764
 	H:	515
 )
 
-(CSMgr.512
+(CSMgr.521
 )
 
-(DocAct.513
-	Doc:	510
+(DocAct.522
+	Doc:	519
 )
 
-(SEd.514
+(SEd.523
 	Name:	"Editor.PointByCoord"
 	Creator:	"adrian"
 	CreationDate:	"Mit 19 Feb 2014 19:48:05 CET"
 	GUIName:	"Script"
-	Win:	515
-	CSMgr:	516
-	DocExts:	517
+	Win:	524
+	CSMgr:	525
+	DocExts:	526
 	Source:	"' NAME: makeRectByCenter\n' HERKUNFT: Harald 11 / 04 / 03,  zur Erstellung von Rastergebieten fuer Windgutachten\n' EINBINDUNG: View-Tool\n' HILFE: Creates Circle from Click Point as Center//Creates a Circle of user defined Radius with User Point as Center (Coordinates can be adjusted)\n\n' ################################\n' REV: 10.01.2026, A. Boehlen\n' - Set timestamp for new features\n' ################################\n\n\n'*******************************************\n\n' ------------------------------------------
 -------------------------------------------------------\n' SET NUMBER-FORMAT\n\n Script.The.SetNumberFormat( \"d.dddd\" )\n \n' -------------------------------------------------------------------------------------------------\n' TAKE THE VIEW; THE PROJECTION AND THE MAP-UNITS\n\ntheView = av.GetActiveDoc\ntheProjection = theView.GetProjection\n\nViewUnit = theView.GetUnits\nMapU = units.GetUnitString(ViewUnit)\n\nif (MapU = \" \") then\n  MapU = \"Map Units\"\nend\n\n' --------------------------------------------------------------
 -----------------------------------\n' RETURN THE POINT; THE USER CLICKS AT - GIVE HER THE CHANCE TO TAKE THE LAST DEFINED POINT \n' TO CREATE CONCENTRIC CIRCLES\n\ntheVari = \"theUPX\"\n\ntheTestScript = Script.Make(\"return _\"+theVari)\nif (theTestScript.HasError) then\n  _theUPX = NIL\nend\n\ntheVari = \"theUPY\"\n\ntheTestScript = Script.Make(\"return _\"+theVari)\nif (theTestScript.HasError) then\n  _theUPY = NIL\nend\n\nif ((_theUPX <> NIL) and (_theUPY <> NIL)) then\n  theChoice = MsgBox.YesNoCancel(\"Take the last defined Poi
@@ -5526,300 +5598,300 @@ llll llll   llll llll llll    Created Point as  \"+theFTheme.GetName+\"...\")\n 
 	SearchStr:	"SubCreateDate"
 )
 
-(DocWin.515
-	Owner:	514
+(DocWin.524
+	Owner:	523
 	X:	209
 	Y:	28
 	W:	991
 	H:	560
 )
 
-(CSMgr.516
+(CSMgr.525
 )
 
-(DocAct.517
-	Doc:	514
+(DocAct.526
+	Doc:	523
 )
 
-(SEd.518
+(SEd.527
 	Name:	"Editor.Polygon"
 	CreationDate:	"Montag, 22. Juli 2013 12:44:56"
 	GUIName:	"Script"
-	Win:	519
-	CSMgr:	520
-	DocExts:	521
+	Win:	528
+	CSMgr:	529
+	DocExts:	530
 	Source:	"' uses the built-in function View.PolyTool\n\n' ################################\n' REV: 10.01.2026, A. Boehlen\n' - Check theme\n' - Set timestamp for new features\n' ################################\n\ntheView = av.GetActiveDoc\ntheTheme = theView.GetEditableTheme\n\nif (av.Run(\"Editor.SubCheckTheme\", {theTheme, \"polygon\", \"false\", \"0\"}) = nil) then\n  return nil\nend\n\ntheFTab = theTheme.GetFTab\n\n'# create string field DateOfCr if it doesn't exist\nif (theFTab.FindField(\"DateOfCr\") = nil) then\n  av.Run(\"Editor.SubCreat
 eStrField\", {theFTab, \"DateOfCr\", \"16\"})\nend\n\np = theView.ReturnUserPolygon\nif (p.IsNull) then\n  return nil\nelse\n  theFTab.BeginTransaction\n  thePrj = theView.GetProjection\n  if (thePrj.IsNull.Not) then\n    p = p.ReturnUnprojected(thePrj)\n  end\n  theField = theTheme.GetFTab.FindField(\"Shape\")\n  theDate = theTheme.GetFTab.FindField(\"DateOfCr\")\n  rec = theTheme.GetFTab.AddRecord\n  theFTab.SetValue(theField, rec, p)\n  theFTab.GetSelection.ClearAll\n  theFTab.GetSelection.Set(rec)\n  theFTab.UpdateSelection\n  \n  
 '# set timestamp as string\n  timestampStr = av.Run(\"Editor.SubCreateDate\", {0})\n  theFTab.SetValue(theDate,rec,timestampStr)\n  \n  theFTab.EndTransaction\n  av.GetProject.SetModified(true)\nend\n"
 )
 
-(DocWin.519
-	Owner:	518
+(DocWin.528
+	Owner:	527
 	X:	118
 	Y:	93
 	W:	694
 	H:	452
 )
 
-(CSMgr.520
+(CSMgr.529
 )
 
-(DocAct.521
-	Doc:	518
+(DocAct.530
+	Doc:	527
 )
 
-(SEd.522
+(SEd.531
 	Name:	"Editor.PolyLine"
 	CreationDate:	"Montag, 22. Juli 2013 12:46:12"
 	GUIName:	"Script"
-	Win:	523
-	CSMgr:	524
-	DocExts:	525
+	Win:	532
+	CSMgr:	533
+	DocExts:	534
 	Source:	"' uses the built-in function View.LineTool\n\n' ################################\n' REV: 10.01.2026, A. Boehlen\n' - Check theme\n' - Set timestamp for new features\n' ################################\n\ntheView = av.GetActiveDoc\ntheTheme = theView.GetEditableTheme\n\nif (av.Run(\"Editor.SubCheckTheme\", {theTheme, \"polyline\", \"false\", \"0\"}) = nil) then\n  return nil\nend\n\ntheFTab = theTheme.GetFTab\n\n'# create string field DateOfCr if it doesn't exist\nif (theFTab.FindField(\"DateOfCr\") = nil) then\n  av.Run(\"Editor.SubCrea
 teStrField\", {theFTab, \"DateOfCr\", \"16\"})\nend\n\nl = theView.ReturnUserPolyLine\nif (l.IsNull) then\n  return nil\nelse\n  theTheme.GetFtab.BeginTransaction\n  thePrj = theView.GetProjection\n  if (thePrj.IsNull.Not) then\n    l = l.ReturnUnprojected(thePrj)\n  end\n  theField = theFTab.FindField(\"Shape\")\n  theDate = theFTab.FindField(\"DateOfCr\")\n  rec = theFTab.AddRecord\n  theFTab.SetValue(theField, rec, l)\n  theFTab.GetSelection.ClearAll\n  theFTab.GetSelection.Set(rec)\n  theFTab.UpdateSelection\n  theFtab.EndTransact
 ion\n  \n  '# set timestamp as string\n  timestampStr = av.Run(\"Editor.SubCreateDate\", {0})\n  theFTab.SetValue(theDate,rec,timestampStr)\n  \n  av.GetProject.SetModified(true)\nend"
 )
 
-(DocWin.523
-	Owner:	522
+(DocWin.532
+	Owner:	531
 	X:	50
 	Y:	168
 	W:	716
 	H:	449
 )
 
-(CSMgr.524
+(CSMgr.533
 )
 
-(DocAct.525
-	Doc:	522
+(DocAct.534
+	Doc:	531
 )
 
-(SEd.526
+(SEd.535
 	Name:	"Editor.PolyLineUpdate"
 	Creator:	"adrian"
 	CreationDate:	"Fre 17 Dez 2021 08:59:59 CET"
 	GUIName:	"Script"
-	Win:	527
-	CSMgr:	528
-	DocExts:	529
+	Win:	536
+	CSMgr:	537
+	DocExts:	538
 	Source:	"' update script for the built-in function View.LineTool\n' 20.12.2021, A. Boehlen\n'###############################\n\ntheView = av.GetActiveDoc\ntheTheme = theView.GetEditableTheme\n\nif (theTheme = nil) then\n  SELF.SetEnabled(True) \nelse\n  theType = theTheme.GetFTab.FindField(\"Shape\").GetType\n  SELF.SetEnabled(theType = #FIELD_SHAPELINE)\nend"
 )
 
-(DocWin.527
-	Owner:	526
+(DocWin.536
+	Owner:	535
 	X:	794
 	Y:	236
 	W:	517
 	H:	325
 )
 
-(CSMgr.528
+(CSMgr.537
 )
 
-(DocAct.529
-	Doc:	526
+(DocAct.538
+	Doc:	535
 )
 
-(SEd.530
+(SEd.539
 	Name:	"Editor.PolyToolUpdate"
 	Creator:	"adrian"
 	CreationDate:	"Fre 17 Dez 2021 08:34:42 CET"
 	GUIName:	"Script"
-	Win:	531
-	CSMgr:	532
-	DocExts:	533
+	Win:	540
+	CSMgr:	541
+	DocExts:	542
 	Source:	"' update script for the built-in function View.PolyTool\n' 20.12.2021, A. Boehlen\n'###############################\n\ntheView = av.GetActiveDoc\ntheTheme = theView.GetEditableTheme\n\nif (theTheme = nil) then\n  SELF.SetEnabled(TRUE) \nelse\n  SELF.SetEnabled(theTheme.GetFTab.FindField(\"Shape\").GetType = #FIELD_SHAPEPOLY)\nend\n \n"
 )
 
-(DocWin.531
-	Owner:	530
+(DocWin.540
+	Owner:	539
 	X:	291
 	Y:	25
 	W:	745
 	H:	313
 )
 
-(CSMgr.532
+(CSMgr.541
 )
 
-(DocAct.533
-	Doc:	530
+(DocAct.542
+	Doc:	539
 )
 
-(SEd.534
+(SEd.543
 	Name:	"Editor.RectTool"
 	Creator:	"adrian"
 	CreationDate:	"Freitag, 02. Januar 2026 14:27:54"
 	GUIName:	"Script"
-	Win:	535
-	CSMgr:	536
-	DocExts:	537
+	Win:	544
+	CSMgr:	545
+	DocExts:	546
 	Source:	"' uses the built-in script View.RectTool\n\n' ################################\n' REV: 10.01.2026, A. Boehlen\n' - Check theme\n' - Set timestamp for new features\n' ################################\n\ntheView = av.GetActiveDoc\n\nr = theView.ReturnUserRect\ntheTheme = theView.GetEditableTheme\n\nif (av.Run(\"Editor.SubCheckTheme\", {theTheme, \"polygon\", \"false\", \"0\"}) = nil) then\n  return nil\nend\n\ntheFTab = theTheme.GetFTab\n\n'# create string field DateOfCr if it doesn't exist\nif (theFTab.FindField(\"DateOfCr\") = nil) then
 \n  av.Run(\"Editor.SubCreateStrField\", {theFTab, \"DateOfCr\", \"16\"})\nend\n\nif (r.IsNull) then\n  return nil\nelse\n  if (theTheme <> nil) then\n    p = r.AsPolygon\n    thePrj = theView.GetProjection\n    if (thePrj.IsNull.Not) then\n      p = p.ReturnUnprojected(thePrj)\n    end\n    theFTab.BeginTransaction\n    theField = theFTab.FindField(\"Shape\")\n    theDate = theTheme.GetFTab.FindField(\"DateOfCr\")\n    rec = theFTab.AddRecord\n    theFTab.SetValue(theField, rec, p)\n    theFTab.EndTransaction\n    theFTab.GetSelection
 .ClearAll\n    theFTab.GetSelection.Set(rec)\n    theFTab.UpdateSelection\n    \n    '# set timestamp as string\n    timestampStr = av.Run(\"Editor.SubCreateDate\", {0})\n    theFTab.SetValue(theDate,rec,timestampStr)\n    \n  else\n    gr = GraphicShape.Make(r)\n    theView.GetGraphics.UnselectAll\n    gr.SetSelected(TRUE)\n    theView.GetGraphics.Add(gr)\n  end\n  av.GetProject.SetModified(true)\nend"
 )
 
-(DocWin.535
-	Owner:	534
+(DocWin.544
+	Owner:	543
 	X:	312
 	Y:	35
 	W:	782
 	H:	569
 )
 
-(CSMgr.536
+(CSMgr.545
 )
 
-(DocAct.537
-	Doc:	534
+(DocAct.546
+	Doc:	543
 )
 
-(SEd.538
+(SEd.547
 	Name:	"Editor.RedoTransaction"
 	Creator:	"adrian"
 	CreationDate:	"Mit 18 Nov 2015 17:51:29 CET"
 	GUIName:	"Script"
-	Win:	539
-	CSMgr:	540
-	DocExts:	541
+	Win:	548
+	CSMgr:	549
+	DocExts:	550
 	Source:	"AVEDIT = av.GetActiveDoc.GetObjectTag\nlstTransObj = AVEDIT.Get(1)\nif (lstTransObj <> NIL) then\n  lstTransRedo = lstTransObj.Get(1)\n  av.Run(lstTransRedo.Get(0), lstTransRedo.Get(1))\n  AVEDIT.Set(1, NIL)\n  av.GetActiveDoc.SetObjectTag(AVEDIT)\nend\n"
 	SearchStr:	"Edit."
 )
 
-(DocWin.539
-	Owner:	538
+(DocWin.548
+	Owner:	547
 	X:	80
 	Y:	80
 	W:	474
 	H:	247
 )
 
-(CSMgr.540
+(CSMgr.549
 )
 
-(DocAct.541
-	Doc:	538
+(DocAct.550
+	Doc:	547
 )
 
-(SEd.542
+(SEd.551
 	Name:	"Editor.RedoVertex"
 	Creator:	"adrian"
 	CreationDate:	"Mit 18 Nov 2015 17:52:04 CET"
 	GUIName:	"Script"
-	Win:	543
-	CSMgr:	544
-	DocExts:	545
+	Win:	552
+	CSMgr:	553
+	DocExts:	554
 	Source:	"if (SELF = NIL) then\n  MsgBox.Warning(\"Error in redoing transaction.\"+NL+\n    \"Nothing to Redo.\", \"Editor.RedoVertex\")\n  exit\nend\n\ntheView  = av.GetActiveDoc\ntheTheme = theView.GetEditableTheme\nfldShape = theTheme.GetFTab.FindField(\"Shape\")\nr = SELF.Get(0)\n\n' undoLast = MsgBox.YesNo\n'   (\"Do you really want to undo previous edit?\",\"Redo Edit\",TRUE)\nundoLast = TRUE\n\nif (undoLast) then\n  shpNew = SELF.Get(1)\n  if ((fldShape.GetType = #FIELD_SHAPEPOLY) AND (shpNew.Is(POLYGON).Not)) then\n    MsgBox.Info(\"Previo
 us shape edited was a POLYLINE - Nothing to Undo.\",\"Undo Edit\")\n    exit\n  elseif ((fldShape.GetType = #FIELD_SHAPELINE) AND (shpNew.Is(POLYGON))) then\n    MsgBox.Info(\"Previous shape edited was a POLYGON - Nothing to Undo.\",\"Undo Edit\")\n    exit\n  end\n\n  shpOld = theTheme.GetFTab.ReturnValue(fldShape, r)\n  theTheme.GetFTab.SetValue(fldShape, r, shpNew)\n  theTheme.GetFTab.Flush\n  theTheme.Invalidate(TRUE)\n    \n  'Push transaction...\n  av.Run(\"Editor.PushTransaction\",\n    {{\"Editor.UndoVertex\",{r,shpOld}},\n 
    {\"Editor.RedoVertex\",{r,shpNew}}})\nend\n\n"
 	SearchStr:	"Edit."
 )
 
-(DocWin.543
-	Owner:	542
+(DocWin.552
+	Owner:	551
 	X:	95
 	Y:	95
 	W:	780
 	H:	472
 )
 
-(CSMgr.544
+(CSMgr.553
 )
 
-(DocAct.545
-	Doc:	542
+(DocAct.554
+	Doc:	551
 )
 
-(SEd.546
+(SEd.555
 	Name:	"Editor.RefreshViewButton"
 	Creator:	"adrian"
 	CreationDate:	"Fre 18 Apr 2014 15:26:03 CEST"
 	GUIName:	"Script"
-	Win:	547
-	CSMgr:	548
-	DocExts:	549
+	Win:	556
+	CSMgr:	557
+	DocExts:	558
 	Source:	"' refreshes the view window\n' 11.01.2026, A. Boehlen\n'###############################\n\ntheView = av.GetActiveDoc\n\nif (theView.Is(view).Not) then\n  MsgBox.Info(\"Start this tool from an active View.\",\"\")\n  return nil\nend\n\nav.Run(\"Editor.SubRefreshView\", {theView})"
 )
 
-(DocWin.547
-	Owner:	546
+(DocWin.556
+	Owner:	555
 	X:	338
 	Y:	38
 	W:	599
 	H:	380
 )
 
-(CSMgr.548
+(CSMgr.557
 )
 
-(DocAct.549
-	Doc:	546
+(DocAct.558
+	Doc:	555
 )
 
-(SEd.550
+(SEd.559
 	Name:	"Editor.RemoveOverlaps"
 	Creator:	"adrian"
 	CreationDate:	"Die 14 Apr 2015 20:40:11 CEST"
 	GUIName:	"Script"
-	Win:	551
-	CSMgr:	552
-	DocExts:	553
+	Win:	560
+	CSMgr:	561
+	DocExts:	562
 	Source:	"' uses the built-in function View.SubtractGraphics\n\n' ################################\n' REV: 11.01.2026, A. Boehlen\n' - Check theme\n' ################################\n\ntheView = av.GetActiveDoc\n\nif (theView.Is(view).Not) then\n  MsgBox.Info(\"Start this tool from an active View.\",\"\")\n  return nil\nend\n\ntheTheme = theView.GetEditableTheme\n\nif (av.Run(\"Editor.SubCheckTheme\", {theTheme, \"polygon\", \"true\", \"2\"}) = nil) then\n  return nil\nend\n\ntheFTab = theTheme.GetFTab\ntheFTab.BeginTransaction\nfldShape = theFTab.F
 indField(\"shape\")\n\nr1 = theFTab.GetSelection.GetNextSet(-1)\nr2 = theFTab.GetSelection.GetNextSet(r1)\n\nif (r1 < r2) then\n  recBack = r1\n  recFront = r2\nelse\n  recBack = r2\n  recFront = r1\nend\n\nshpBack = theFTab.ReturnValue(fldShape,recBack)\nshpFront = theFTab.ReturnValue(fldShape,recFront)\n\nif (System.IsShiftKeyDown) then\n  shpDiff = shpFront.ReturnDifference(shpBack)   theFTab.SetValue(fldShape,recFront,shpDiff)\nelse\n  shpDiff = shpBack.ReturnDifference(shpFront)\n  theFTab.SetValue(fldShape,recBack,shpDiff)
 \nend\n\ntheFTab.UpdateSelection\ntheFtab.EndTransaction\ntheTheme.Invalidate(TRUE)\n"
 	SearchStr:	"Run"
 )
 
-(DocWin.551
-	Owner:	550
+(DocWin.560
+	Owner:	559
 	X:	469
 	Y:	5
 	W:	853
 	H:	560
 )
 
-(CSMgr.552
+(CSMgr.561
 )
 
-(DocAct.553
-	Doc:	550
+(DocAct.562
+	Doc:	559
 )
 
-(SEd.554
+(SEd.563
 	Name:	"Editor.RemoveOverlapsUpdate"
 	Creator:	"adrian"
 	CreationDate:	"Fre 17 Dez 2021 09:16:32 CET"
 	GUIName:	"Script"
-	Win:	555
-	CSMgr:	556
-	DocExts:	557
+	Win:	564
+	CSMgr:	565
+	DocExts:	566
 	Source:	"' update script for Editor.RemoveOverlaps\n' 20.12.2021, A. Boehlen\n'###############################\n\ntheView = av.GetActiveDoc\ntheTheme = theView.GetEditableTheme\nenabled = FALSE\nSELF.SetLabel(\"&Subtract Features\")\nSELF.SetHelpTopic(\"Subtract_Features\")\nfCount = theTheme.GetFTab.GetSelection.Count\nshapeClass = theTheme.GetFTab.FindField(\"shape\").GetType\nenabled =  ((fcount = 2) and (shapeClass = #FIELD_SHAPEPOLY))\n\nSELF.SetEnabled(enabled)"
 )
 
-(DocWin.555
-	Owner:	554
+(DocWin.564
+	Owner:	563
 	X:	211
 	Y:	90
 	W:	603
 	H:	450
 )
 
-(CSMgr.556
+(CSMgr.565
 )
 
-(DocAct.557
-	Doc:	554
+(DocAct.566
+	Doc:	563
 )
 
-(SEd.558
+(SEd.567
 	Name:	"Editor.Reshape"
 	Creator:	"adrian"
 	CreationDate:	"Mit 18 Nov 2015 17:53:03 CET"
 	GUIName:	"Script"
-	Win:	559
-	CSMgr:	560
-	DocExts:	561
+	Win:	568
+	CSMgr:	569
+	DocExts:	570
 	Source:	"' hacked from http://webapp1.dlib.indiana.edu/virtual_disk_library/index.cgi/4288321/FID3756/PROGRAM/ETC/AVEDIT.APR\n' 18.11.2015 A. Boehlen\n' REV: 15.10.2022\n'###############################\ntheView  = av.GetActiveDoc\ntheTheme = theView.GetEditableTheme\n\nif (av.Run(\"Editor.SubCheckTheme\", {theTheme, \"polyline-or-polygon\", \"true\", \"1\"}) = nil) then\n  return nil\nend\n\nfldShape = theTheme.GetFTab.FindField(\"shape\")\n\nplinUser  = theView.GetDisplay.ReturnUserPolyLine\nif (plinUser = NIL) then\n  exit\nend\n \nav.UseWa
 itCursor  \n  \nfor each r in theTheme.GetFTab.GetSelection\n  shpSelected = theTheme.GetFTab.ReturnValue(fldShape, r)\n  if (shpSelected.AsList.Count > 1) then\n  ' Currently multi-part shapes are not supported, only the first \n  ' list of points in the list of lists of points for MultiPoint \n  ' objects is considered...\n    MsgBox.Error(\n    \"Unable to reshape multi-part shape at record\"++(r+1).AsString,\n    \"Editor.Reshape\")\n    continue\n  end\n  lstShapePoints = shpSelected.AsList.Get(0)\n  numShapePoints = ls
 tShapePoints.Count\n  \n  lstUserPoints  = plinUser.AsList.Get(0)\n  numUserPoints  = lstUserPoints.Count\n  \n  if (numUserPoints < 2) then\n    exit\n  end\n  \n  sPtr = 0\n  uPtr = 0\n  xFwdUSeg = 1\n  xFwdSSeg = 1\n  done = FALSE\n  xFound = FALSE\n  \n  av.ShowMsg(\"Searching for intersections...\")\n  total = numShapePoints * numUserPoints * 2\n  counter = 0\n  \n  ' First search in the forward direction of the selected shape and\n  ' the Gentle User's PolyLine for intersecting segments...\n\n  while (done.Not)\n    counter = 
@@ -5839,81 +5911,81 @@ ew)\nend\n\ntheTheme.GetFTab.Flush\n\ntheTheme.Invalidate (TRUE)\ntheView.Invali
 	SearchStr:	"Run"
 )
 
-(DocWin.559
-	Owner:	558
+(DocWin.568
+	Owner:	567
 	X:	77
 	Y:	30
 	W:	943
 	H:	611
 )
 
-(CSMgr.560
+(CSMgr.569
 )
 
-(DocAct.561
-	Doc:	558
+(DocAct.570
+	Doc:	567
 )
 
-(SEd.562
+(SEd.571
 	Name:	"Editor.ReshapeTool"
 	Creator:	"adrian"
 	CreationDate:	"Don 16 Dez 2021 17:05:48 CET"
 	GUIName:	"Script"
-	Win:	563
-	CSMgr:	564
-	DocExts:	565
+	Win:	572
+	CSMgr:	573
+	DocExts:	574
 	Source:	"' the same as View.PolyLineTool\nif ((av.GetSymbolWin.GetPanel = #SYMBOLWIN_PANEL_COLOR).not) then\n  av.GetSymbolWin.SetPanel(#SYMBOLWIN_PANEL_PEN)\nend"
 )
 
-(DocWin.563
-	Owner:	562
+(DocWin.572
+	Owner:	571
 	X:	264
 	Y:	91
 	W:	798
 	H:	523
 )
 
-(CSMgr.564
+(CSMgr.573
 )
 
-(DocAct.565
-	Doc:	562
+(DocAct.574
+	Doc:	571
 )
 
-(SEd.566
+(SEd.575
 	Name:	"Editor.ReshapeUpdate"
 	Creator:	"adrian"
 	CreationDate:	"Mit 18 Nov 2015 17:53:31 CET"
 	GUIName:	"Script"
-	Win:	567
-	CSMgr:	568
-	DocExts:	569
+	Win:	576
+	CSMgr:	577
+	DocExts:	578
 	Source:	"theView = av.GetActiveDoc\ntheTheme = theView.GetEditableTheme\n\nif((theTheme <> NIL) AND\n  (theTheme.GetFTab.GetSelection.Count > 0) AND\n  ((theTheme.GetFTab.FindField(\"shape\").GetType = #FIELD_SHAPEPOLY) OR\n  (theTheme.GetFTab.FindField(\"shape\").GetType = #FIELD_SHAPELINE))) then\n  SELF.SetEnabled(TRUE)\nelse\n  SELF.SetEnabled(FALSE)\nend\n"
 )
 
-(DocWin.567
-	Owner:	566
+(DocWin.576
+	Owner:	575
 	X:	416
 	Y:	10
 	W:	703
 	H:	384
 )
 
-(CSMgr.568
+(CSMgr.577
 )
 
-(DocAct.569
-	Doc:	566
+(DocAct.578
+	Doc:	575
 )
 
-(SEd.570
+(SEd.579
 	Name:	"Editor.Rotate"
 	Creator:	"adrian"
 	CreationDate:	"Sonntag, 04. Januar 2026 16:07:04"
 	GUIName:	"Script"
-	Win:	571
-	CSMgr:	572
-	DocExts:	573
+	Win:	580
+	CSMgr:	581
+	DocExts:	582
 	Source:	"''\n'' Rotate\n'' http://www.pinteric.com/arcview.html#rotate\n'' Rotates selected PolyLines or Polygons around individual object's centre\n'' Marko Pinteric 2006\n''\n'' Rotate.ave, rotate.avx\n'' version 1.1, build 120606\n''\n\n' ###############################\n' REV: 18.01.2026, A. Boehlen\n' - Check view and theme\n' - Return nil when Cancel is pressed\n' - Coverted original button to tool\n' - Set timestamp for new features\n' ###############################\n\nsrcvie = av.GetActiveDoc\n \nif (srcvie.Is(view).Not) then\n
   MsgBox.Info(\"Start this tool from an active View.\",\"\")\n  return nil\nend\n\nsrcthe = srcvie.GetEditableTheme\n\nif (av.Run(\"Editor.SubCheckTheme\", {srcthe, \"polyline-or-polygon\", \"true\", \"1\"}) = nil) then\n  av.Run(\"Editor.Select\", {})\n  return nil\nend\n\nsrctab = srcthe.GetFTab\nsrcshf = srctab.FindField(\"Shape\")\nsrcfld = srctab.GetFields\nrcvfld = srcfld.DeepClone\nrcvfld.Remove(0)\n\nMsgOut = MsgBox.Input(\"CCW rotation angle:\", \"Rotate\", \"90\")\nif (MsgOut = nil) then\n  return nil\nend\nrotang = MsgOut.AsNumber\nsrcdel 
 = MsgBox.YesNo(\"Delete original object(s)?\", \"Rotate\", True)\n\n'# create string field DateOfCr if it doesn't exist\nif (srctab.FindField(\"DateOfCr\") = nil) then\n  av.Run(\"Editor.SubCreateStrField\", {srctab, \"DateOfCr\", \"16\"})\nend\n\ntheDate = srctab.FindField(\"DateOfCr\")\n\nsrcedt = True\nif (srctab.IsEditable = False) then\n  srctab.SetEditable (True)\n  srcedt = False\nend\n\nif (srctab.GetSelection.Count = 0) then\n  srcrec = srctab\nelse\n  srcrec = srctab.GetSelection\nend\n\nfor each srcele in srcrec\n  srcobj = srctab.
@@ -5921,323 +5993,404 @@ ReturnValue(srcshf, srcele)\n  srccen = srcobj.ReturnCenter\n  srcX = srccen.Get
 srcref, srcnum, srctab.ReturnValue(srcref, srcele))\n    end\n  end\n  '# set timestamp as string\n  timestampStr = av.Run(\"Editor.SubCreateDate\", {0})\n  srctab.SetValue(theDate,srcele,timestampStr)\n\nend\n\nif (srcedt = False) then\n  srctab.SetEditable (False)\nend\n \nif (srcdel) then\n  srcvie.Invalidate\nend\n"
 )
 
-(DocWin.571
-	Owner:	570
+(DocWin.580
+	Owner:	579
 	X:	467
 	Y:	161
 	W:	743
 	H:	446
 )
 
-(CSMgr.572
+(CSMgr.581
 )
 
-(DocAct.573
-	Doc:	570
+(DocAct.582
+	Doc:	579
 )
 
-(SEd.574
+(SEd.583
 	Name:	"Editor.RotateTool"
 	Creator:	"adrian"
 	CreationDate:	"Sonntag, 18. Januar 2026 11:10:20"
 	GUIName:	"Script"
-	Win:	575
-	CSMgr:	576
-	DocExts:	577
+	Win:	584
+	CSMgr:	585
+	DocExts:	586
 	Source:	"' the same as View.PolyLineTool\nif ((av.GetSymbolWin.GetPanel = #SYMBOLWIN_PANEL_COLOR).not) then\n  av.GetSymbolWin.SetPanel(#SYMBOLWIN_PANEL_PEN)\nend"
 )
 
-(DocWin.575
-	Owner:	574
+(DocWin.584
+	Owner:	583
 	X:	217
 	Y:	58
 	W:	714
 	H:	330
 )
 
-(CSMgr.576
+(CSMgr.585
 )
 
-(DocAct.577
-	Doc:	574
+(DocAct.586
+	Doc:	583
 )
 
-(SEd.578
+(SEd.587
 	Name:	"Editor.RotateUpdate"
 	Creator:	"adrian"
 	CreationDate:	"Sonntag, 04. Januar 2026 16:07:46"
 	GUIName:	"Script"
-	Win:	579
-	CSMgr:	580
-	DocExts:	581
+	Win:	588
+	CSMgr:	589
+	DocExts:	590
 	Source:	"''\n'' Rotate\n'' Rotates selected PolyLines or Polygons around individual object's centre\n'' Marko Pinteric 2006\n''\n'' Rotate.ave, rotate.avx\n''\n\nThemeCountCorrect = (av.GetActiveDoc.GetActiveThemes.Count = 1)\nThemeIs2DPoly = False\n\nif (ThemeCountCorrect) then\n  theTheme = av.GetActiveDoc.GetActiveThemes.Get(0)\n  if (theTheme.Is(FTheme)) then  \n    theThemeType = theTheme.GetFTab.GetShapeClass.GetClassName\n    ThemeIs2DPoly = ((theThemeType = \"PolyLine\") or (theThemeType = \"Polygon\"))\n  end\nend\n\nself.SetEnab
 led(ThemeCountCorrect and ThemeIs2DPoly)\n"
 )
 
-(DocWin.579
-	Owner:	578
+(DocWin.588
+	Owner:	587
 	X:	366
 	Y:	26
 	W:	744
 	H:	443
 )
 
-(CSMgr.580
+(CSMgr.589
 )
 
-(DocAct.581
-	Doc:	578
+(DocAct.590
+	Doc:	587
 )
 
-(SEd.582
+(SEd.591
 	Name:	"Editor.SaveEdits"
 	Creator:	"adrian"
 	CreationDate:	"Die 14 Apr 2015 20:32:50 CEST"
 	GUIName:	"Script"
-	Win:	583
-	CSMgr:	584
-	DocExts:	585
+	Win:	592
+	CSMgr:	593
+	DocExts:	594
 	Source:	"' uses the built-in function View.SaveEdits\n\n' ################################\n' REV: 24.01.2026, A. Boehlen\n' - Check view\n' - Save without yes/no dialog\n' - Start edit session on active theme,\n'   if it is not yet running\n' ################################\n\ntheView = av.GetActiveDoc\n\nif (theView.Is(view).Not) then\n  MsgBox.Info(\"Start this tool from an active View.\",\"\")\n  return nil\nend\n\nactive = theView.GetActiveThemes.Get(0)\neditThm = theView.GetEditableTheme\nif (editThm <> nil) then\n  'save edits and 
 stop editing\n  if (editThm.StopEditing(TRUE).Not) then\n    'save failed, remain editing\n     MsgBox.Info(\"Unable to Save Edits, please use the Save Edits As option\", \"\")\n    return nil\n  end   \n  'restart editing\n  theView.SetEditableTheme(editThm)\nelse\n  'start editing the active theme\n  theView.SetEditableTheme(active)\nend\n"
 )
 
-(DocWin.583
-	Owner:	582
+(DocWin.592
+	Owner:	591
 	X:	443
 	Y:	54
 	W:	782
 	H:	573
 )
 
-(CSMgr.584
+(CSMgr.593
 )
 
-(DocAct.585
-	Doc:	582
+(DocAct.594
+	Doc:	591
 )
 
-(SEd.586
+(SEd.595
 	Name:	"Editor.Select"
 	Creator:	"adrian"
 	CreationDate:	"Fre 17 Dez 2021 09:36:14 CET"
 	GUIName:	"Script"
-	Win:	587
-	CSMgr:	588
-	DocExts:	589
+	Win:	596
+	CSMgr:	597
+	DocExts:	598
 	Source:	"' combines pointer and select tool\n' 22.01.2023, A. Boehlen\n'###############################\n\ntheView = av.GetActiveDoc\n\neditThm = theView.GetEditableTheme\n\nif (editThm = nil) then\n  \n  theView.Select\n\n  r = theView.ReturnUserRect\n  theThemes = theView.GetActiveThemes \n  if (r.IsNull) then \n    p = theView.GetDisplay.ReturnUserPoint\n    if (System.IsShiftKeyDown) then\n      op = #VTAB_SELTYPE_XOR\n    else\n      op = #VTAB_SELTYPE_NEW\n    end\n    for each t in theThemes\n      if (t.CanSelect) then\n        t.
 SelectByPoint(p, op)\n      end\n    end\n  else\n    if (System.IsShiftKeyDown) then\n      op = #VTAB_SELTYPE_OR\n    else\n     op = #VTAB_SELTYPE_NEW\n    end\n    for each t in theThemes\n      if (t.CanSelect) then\n        t.SelectByRect(r, op)\n      end\n    end\n  end\n  \n\nelse\n  editThm.GetFTab.BeginTransaction\n  editThm.Select\n  editThm.GetFTab.EndTransaction\nend\n\nav.GetProject.SetModified(true)\n"
 )
 
-(DocWin.587
-	Owner:	586
+(DocWin.596
+	Owner:	595
 	X:	265
 	Y:	25
 	W:	677
 	H:	574
 )
 
-(CSMgr.588
+(CSMgr.597
 )
 
-(DocAct.589
-	Doc:	586
+(DocAct.598
+	Doc:	595
 )
 
-(SEd.590
+(SEd.599
 	Name:	"Editor.SelectToEdit"
 	CreationDate:	"Montag, 22. Juli 2013 10:00:45"
 	GUIName:	"Script"
-	Win:	591
-	CSMgr:	592
-	DocExts:	593
+	Win:	600
+	CSMgr:	601
+	DocExts:	602
 	Source:	"' uses the built-in function View.SelectToEdit\n\n' ################################\n' REV: 20.12.2021, A. Boehlen\n' - Check theme\n' ################################\n\ntheView = av.GetActiveDoc\ntheTheme = theView.GetEditableTheme\n\nif (theTheme = nil) then\n  MsgBox.Info(\"Start an Edit Session.\",\"No Theme in Edit Mode\")\n  return nil\nend\n\ntheTheme.GetFTab.BeginTransaction\ntheTheme.SelectToEdit\ntheTheme.GetFTab.EndTransaction\nav.GetProject.SetModified(true)\n"
 )
 
-(DocWin.591
-	Owner:	590
-	X:	167
-	Y:	136
-	W:	832
-	H:	487
+(DocWin.600
+	Owner:	599
+	X:	493
+	Y:	66
+	W:	677
+	H:	356
 )
 
-(CSMgr.592
+(CSMgr.601
 )
 
-(DocAct.593
-	Doc:	590
+(DocAct.602
+	Doc:	599
 )
 
-(SEd.594
+(SEd.603
 	Name:	"Editor.SelectToEditTool"
 	Creator:	"adrian"
 	CreationDate:	"Fre 17 Dez 2021 09:40:16 CET"
 	GUIName:	"Script"
-	Win:	595
-	CSMgr:	596
-	DocExts:	597
+	Win:	604
+	CSMgr:	605
+	DocExts:	606
 	Source:	"' uses the built-in function View.SelectToEditTool\n' 22.01.2023, A. Boehlen\n'###############################\n\ntheView = av.GetActiveDoc\n\nif (theView.Is(view).Not) then\n  MsgBox.Warning(\"Start this tool from an active View.\",\"\")\n  return nil\nend\n\ntheView.SetSelectMode(#GRAPHICS_SELECT_VERTEX)"
 )
 
-(DocWin.595
-	Owner:	594
-	X:	22
-	Y:	108
+(DocWin.604
+	Owner:	603
+	X:	320
+	Y:	180
 	W:	533
 	H:	245
 )
 
-(CSMgr.596
+(CSMgr.605
 )
 
-(DocAct.597
-	Doc:	594
+(DocAct.606
+	Doc:	603
 )
 
-(SEd.598
+(SEd.607
 	Name:	"Editor.SelectToEditUpdate"
 	Creator:	"adrian"
 	CreationDate:	"Fre 17 Dez 2021 09:40:50 CET"
 	GUIName:	"Script"
-	Win:	599
-	CSMgr:	600
-	DocExts:	601
+	Win:	608
+	CSMgr:	609
+	DocExts:	610
 	Source:	"' update script for the built-in function View.SelectToEdit\n' 20.12.2021, A. Boehlen\n'###############################\n\ntheView = av.GetActiveDoc\ntheTheme = theView.GetEditableTheme\n\nif (theTheme <> nil) then\n  theField = theTheme.GetFTab.FindField(\"Shape\")\n  theType = theField.GetType\n  if (theType <> #FIELD_SHAPEPOINT) then\n    SELF.SetEnabled(true)\n    return nil\n  end\nend\n           \ntheGraphics = theView.GetGraphics\nif (theGraphics.Count > 0) then\n  SELF.SetEnabled(true)\n  return nil\nend\n              \n
 SELF.SetEnabled(false)"
 )
 
-(DocWin.599
-	Owner:	598
+(DocWin.608
+	Owner:	607
 	X:	35
 	Y:	35
 	W:	590
 	H:	362
 )
 
-(CSMgr.600
+(CSMgr.609
 )
 
-(DocAct.601
-	Doc:	598
+(DocAct.610
+	Doc:	607
 )
 
-(SEd.602
+(SEd.611
 	Name:	"Editor.SelectTool"
 	Creator:	"adrian"
 	CreationDate:	"Fre 17 Dez 2021 09:36:35 CET"
 	GUIName:	"Script"
-	Win:	603
-	CSMgr:	604
-	DocExts:	605
+	Win:	612
+	CSMgr:	613
+	DocExts:	614
 	Source:	"' uses the built-in function View.SelectTool\n' 22.01.2023, A. Boehlen\n'###############################\n\ntheView = av.GetActiveDoc\n\nif (theView.Is(view).Not) then\n  MsgBox.Warning(\"Start this tool from an active View.\",\"\")\n  return nil\nend\n\ntheView.SetSelectMode(#GRAPHICS_SELECT_NORMAL)"
 )
 
-(DocWin.603
-	Owner:	602
+(DocWin.612
+	Owner:	611
 	X:	273
 	Y:	222
 	W:	598
 	H:	266
 )
 
-(CSMgr.604
+(CSMgr.613
 )
 
-(DocAct.605
-	Doc:	602
+(DocAct.614
+	Doc:	611
 )
 
-(SEd.606
+(SEd.615
 	Name:	"Editor.SetDefaultValues"
 	Creator:	"adrian"
 	CreationDate:	"Sonntag, 22. Januar 2023 16:55:57"
 	GUIName:	"Script"
-	Win:	607
-	CSMgr:	608
-	DocExts:	609
+	Win:	616
+	CSMgr:	617
+	DocExts:	618
 	Source:	"'##############################################################################\n'#\n'# Filename:     Editor_SetDefaultValues.ave\n'# Author:       Adrian Boehlen\n'# Date:         31.01.2023\n'# Version:      1.2\n'#\n'# Purpose:      liest Defaultwerte aus default_values.dbf ein und speichert\n'#               sie im globalen Dictionary _defaultValues\n'#\n'#               wird auch in den LayoutTool verwendet\n'#\n'##############################################################################\n\nif (_defaultValues = n
 il) then\n  theVTab = av.Run(\"Editor.SubReadTable\", {\"Select Default Values Table\"})\nelse\n  return nil\nend\n\nif (theVTab = nil) then\n  MsgBox.Warning(\"No default values defined. Use the button 'D' to define them later.\", \"No default values\")\n  return nil\nend\n\ntheFields = theVTab.GetFields\n\n_defaultValues = Dictionary.Make(2)\n\nfor each rec in theVTab\n  for each feld in theFields\n    if (feld.AsString = \"Key\") then\n      theKey = theVTab.ReturnValue(feld, rec)\n    elseif (feld.AsString = \"Value\") then\n      the
 Value = theVTab.ReturnValue(feld, rec)\n      if (theValue.IsNumber) then\n        theValue = theValue.AsNumber\n      end\n    else\n      MsgBox.Error(\"Wrong table structure. Please select the default values table.\", \"\")\n      return nil\n    end\n  end\n  _defaultValues.Add(theKey, theValue)\nend\n"
 )
 
-(DocWin.607
-	Owner:	606
+(DocWin.616
+	Owner:	615
 	X:	282
 	Y:	14
 	W:	912
 	H:	601
 )
 
-(CSMgr.608
+(CSMgr.617
 )
 
-(DocAct.609
-	Doc:	606
+(DocAct.618
+	Doc:	615
 )
 
-(SEd.610
+(SEd.619
+	Name:	"Editor.ShapeProperties"
+	Creator:	"adrian"
+	CreationDate:	"Samstag, 05. Dezember 2026 14:49:30"
+	GUIName:	"Script"
+	Win:	620
+	CSMgr:	621
+	DocExts:	622
+	Source:	"' uses the built-in function View.ShapeWinPopUp Open\n' 05.12.2026, A. Boehlen\n'###############################\n\ntheView = av.GetActiveDoc\n\nif (theView.Is(view).Not) then\n  MsgBox.Warning(\"Start this tool from an active View.\",\"\")\n  return nil\nend\n\ntheTheme = theView.GetEditableTheme\n\nif (theTheme = nil) then\n  MsgBox.Info(\"Start an Edit Session.\",\"No Theme in Edit Mode\")\n  return nil\nend\n\nif (av.Run(\"Editor.SubCheckTheme\", {theTheme, \"polyline-or-polygon\", \"true\", \"1\"}) = nil) then\n  return nil\nend\n\nthedial
+og=av.finddialog(\"ShapeWin\")\nif (thedialog.isopen) then\n  if ((thedialog.getobjecttag.is(list)) and (thedialog.getobjecttag.get(0).is(FTAB)) ) then\n    theFtab=thedialog.getobjecttag.get(0)\n\n    if (theTheme.getftab<>theFtab) then\n  \n    else\n      theFtab=thedialog.getobjecttag.get(0)\n      shpfld=theFtab.findfield(\"shape\")\n      therec=thedialog.getobjecttag.get(1)\n      theoldshp=thedialog.getobjecttag.get(2)\n      theFtab.BeginTransaction\n      theFtab.setvalue(shpfld,therec,theoldshp)\n      theFtab.End
+Transaction\n      theView.getdisplay.invalidaterect(theoldshp.returnextent)\n    end\n    \n  end\n\n  thedialog.findbyname(\"ShapeList\").definefromlist({})\n  thedialog.setobjecttag(NIL)\n  thedialog.close\n\n  ';''''''''''''''''''''''''''\n  \nend\n  thedialog.open\n"
+)
+
+(DocWin.620
+	Owner:	619
+	X:	91
+	Y:	50
+	W:	964
+	H:	550
+)
+
+(CSMgr.621
+)
+
+(DocAct.622
+	Doc:	619
+)
+
+(SEd.623
+	Name:	"Editor.ShapePropertiesTool"
+	Creator:	"adrian"
+	CreationDate:	"Samstag, 05. Dezember 2026 15:07:19"
+	GUIName:	"Script"
+	Win:	624
+	CSMgr:	625
+	DocExts:	626
+	Source:	"' uses the built-in function View.SelectToEditTool\n' 22.01.2023, A. Boehlen\n'###############################\n\ntheView = av.GetActiveDoc\n\nif (theView.Is(view).Not) then\n  MsgBox.Warning(\"Start this tool from an active View.\",\"\")\n  return nil\nend\n\ntheView.SetSelectMode(#GRAPHICS_SELECT_VERTEX)"
+)
+
+(DocWin.624
+	Owner:	623
+	X:	20
+	Y:	20
+	W:	363
+	H:	245
+)
+
+(CSMgr.625
+)
+
+(DocAct.626
+	Doc:	623
+)
+
+(SEd.627
+	Name:	"Editor.ShapePropertiesUpdate"
+	Creator:	"adrian"
+	CreationDate:	"Samstag, 05. Dezember 2026 14:51:33"
+	GUIName:	"Script"
+	Win:	628
+	CSMgr:	629
+	DocExts:	630
+	Source:	"theView = av.GetActiveDoc\ntheTheme = theView.GetEditableTheme\ngCount = theView.GetGraphics.GetSelected.Count\ngcount.setformat(\"d\")\nif (gcount=1) then\n    thegraphic=theView.GetGraphics.GetSelected.get(0)\n    if (thegraphic.is(GraphicGroup)) then\n      gcount=2\n    end\nelseif (theTheme<>NIL) then\n  gCount = theTheme.GetFTab.GetSelection.Count\nelseif (theView.getactivethemes.count = 1) then\n  if (theView.getactivethemes.get(0).is(Ftheme)) then\n    gCount = theView.getactivethemes.get(0).GetFTab.GetSelection.C
+ount\n  end\nend  \n\n\ntheExt = Extension.GetExtensions.Get(\"Shape Properties Dialog, ver.1.0\")\n\nif ((gCount = 1) and (theExt <> nil)) then\n  SELF.SetEnabled(true)\nelse\n  SELF.SetEnabled(false)\nend\n\n\n\n\n"
+)
+
+(DocWin.628
+	Owner:	627
+	X:	35
+	Y:	35
+	W:	363
+	H:	245
+)
+
+(CSMgr.629
+)
+
+(DocAct.630
+	Doc:	627
+)
+
+(SEd.631
 	Name:	"Editor.SplitLine"
 	Creator:	"adrian"
 	CreationDate:	"Die 10 Dez 2013 20:23:00 CET"
 	GUIName:	"Script"
-	Win:	611
-	CSMgr:	612
-	DocExts:	613
+	Win:	632
+	CSMgr:	633
+	DocExts:	634
 	Source:	"' uses the built-in function View.SplitTool\n\n' ##########################################\n' REV: 11.01.2026, A. Boehlen\n' - Set timestamp for new features\n' - clear selected features and refresh view\n' ##########################################\n\ntheView = av.GetActiveDoc\ntheTheme = theView.GetEditableTheme\n\nif (av.Run(\"Editor.SubCheckTheme\", {theTheme, \"polyline\", \"false\", \"0\"}) = nil) then\n  return nil\nend\n\ntheFTab = theTheme.GetFTab\n\n'# create string field DateOfCr if it doesn't exist\nif (theFTab.FindFiel
 d(\"DateOfCr\") = nil) then\n  av.Run(\"Editor.SubCreateStrField\", {theFTab, \"DateOfCr\", \"16\"})\nend\n\nl = theView.ReturnUserPolyLine\nif (l.IsNull) then\n  return nil\nelse\n  theFtab.BeginTransaction\n  theShpFld = theFTab.FindField(\"Shape\")\n  theDate = theFTab.FindField(\"DateOfCr\")\n  theType = theShpFld.GetType\n  if ((theType = #FIELD_SHAPEPOLY) or (theType = #FIELD_SHAPELINE)) then\n    theTheme.Split(l)\n  end\n\n  '# set timestamp as string for the selected features\n  theBitmap = theFTab.getSelection \n\n  i = 0\n  for
  each rec in theBitmap\n    theVal = theFTab.ReturnValue (theShpFld, rec)\n    if ((theVal.asString) = \"Polyline: Null\") then\n      theBitmap.set(rec)\n    else\n      timestampStr = av.Run(\"Editor.SubCreateDate\", {i})\n      theFTab.SetValue(theDate,rec,timestampStr)\n\n      theBitmap.clear(rec)\n    end\n    i = i + 1\n  end\n\n  theFtab.EndTransaction  \n\n  av.GetProject.SetModified(true)\nend\n\n'# clear selection and refresh view\ntheFTab.BeginTransaction\ntheTheme.ClearSelected\ntheFTab.EndTransaction\n\nav.Run(\"Editor.S
 ubRefreshView\", {theView})"
 )
 
-(DocWin.611
-	Owner:	610
+(DocWin.632
+	Owner:	631
 	X:	31
 	Y:	7
 	W:	866
 	H:	473
 )
 
-(CSMgr.612
+(CSMgr.633
 )
 
-(DocAct.613
-	Doc:	610
+(DocAct.634
+	Doc:	631
 )
 
-(SEd.614
+(SEd.635
 	Name:	"Editor.SplitLineToolUpdate"
 	Creator:	"adrian"
 	CreationDate:	"Sam 15 Okt 2022 11:43:04 CEST"
 	GUIName:	"Script"
-	Win:	615
-	CSMgr:	616
-	DocExts:	617
+	Win:	636
+	CSMgr:	637
+	DocExts:	638
 	Source:	"' uses the built-in function View.SplitLineToolUpdate\n' 15.10.2022, A. Boehlen\n'###############################\n\ntheView = av.GetActiveDoc\ntheTheme = theView.GetEditableTheme\n\nif (theTheme = nil) then\n  SELF.SetEnabled(False) \nelse\n  theType = theTheme.GetFTab.FindField(\"Shape\").GetType\n  SELF.SetEnabled(theType = #FIELD_SHAPELINE)\nend"
 )
 
-(DocWin.615
-	Owner:	614
+(DocWin.636
+	Owner:	635
 	X:	35
 	Y:	35
 	W:	581
 	H:	344
 )
 
-(CSMgr.616
+(CSMgr.637
 )
 
-(DocAct.617
-	Doc:	614
+(DocAct.638
+	Doc:	635
 )
 
-(SEd.618
+(SEd.639
 	Name:	"Editor.SplitLineWithoutTrace"
 	Creator:	"adrian"
 	CreationDate:	"Mon 17 Feb 2014 19:48:57 CET"
 	GUIName:	"Script"
-	Win:	619
-	CSMgr:	620
-	DocExts:	621
+	Win:	640
+	CSMgr:	641
+	DocExts:	642
 	Source:	"' NAME: mm_ViewSplitLineWithoutTrace\n' ORIGIN: Harald, 08.02.03\n' INTEGRATION: View Tool, Apply Script\n'              Help: Draw Line to Split Feature//Creates a line to split line features, clears the Cutting Line\n'              Update: View.SplitLineToolUpdate\n'              Cursor: Cursor.CrossHair\n'\n' HELP: Draws a Line to Split Line Feature, clears the Cutting Line (the Standard SplitTool \n'       makes Features out of the Splitting Lines)\n'\n' NEEDS: Editable polyline theme\n\n' #########################
 #################\n' REV: 11.01.2026, A. Boehlen\n' - Set timestamp for new features\n' - clear selected features and refresh view\n' ##########################################\n'\n'*******************************************\n'\n' CTRL-KLICK Info (erscheint, wenn das Skript bei gedrueckter Strg- bzw. Ctrl-Taste aufgerufen wird)\n' \n'if (System.IsControlKeyDown) then\n'\n'  message =\n'    \" \"+nl+\n'    \n'    \"SCRIPT NAME:  mm_ViewSplitLineWithoutTrace \"+nl+nl+\n'    \n'    \"ORIGIN:  Harald, February 8, 2003 \"+nl+nl+\n'   
  \n'    \"Draws a line to split line feature, clears the cutting line (the standard split tool \"+\n'    \"converts the splitting lines to features).\" +nl\n'    \n'  msgbox.report(message,\"INFO: Cut Line Without Trace...\")\n'  \n'  return nil\n'end\n'\n'--------------------------------------------------------------------\ntheView = av.GetActiveDoc\n\nif (theView.is(View).not) then\n  msgBox.Info(\"This is an Apply Script. Use it with a view tool.\",\"\")\n  return NIL\nend\n\nif (System.IsControlKeyDown) then\n  av.GetProject.SetMo
@@ -6249,81 +6402,81 @@ etSelectMode(#GRAPHICS_SELECT_NORMAL)\n\ntheVTab.BeginTransaction\ntheEdtLinThm.
 	SearchStr:	"Run"
 )
 
-(DocWin.619
-	Owner:	618
+(DocWin.640
+	Owner:	639
 	X:	315
 	Y:	20
 	W:	1008
 	H:	552
 )
 
-(CSMgr.620
+(CSMgr.641
 )
 
-(DocAct.621
-	Doc:	618
+(DocAct.642
+	Doc:	639
 )
 
-(SEd.622
+(SEd.643
 	Name:	"Editor.SplitLineWithoutTraceInfo"
 	Creator:	"adrian"
 	CreationDate:	"Mon 17 Feb 2014 19:51:00 CET"
 	GUIName:	"Script"
-	Win:	623
-	CSMgr:	624
-	DocExts:	625
+	Win:	644
+	CSMgr:	645
+	DocExts:	646
 	Source:	"' CTRL-KLICK Info (erscheint, wenn das Skript bei gedrueckter Strg- bzw. Ctrl-Taste aufgerufen wird)\n \nif (System.IsControlKeyDown) then\n\n  message =\n    \" \"+nl+\n    \n    \"SCRIPT NAME:  mm_ViewSplitLineWithoutTrace\"+nl+nl+\n    \n    \"ORIGIN:  Harald, February 8, 2003 \"+nl+nl+\n    \n    \"Draws a line to split line feature, clears the cutting line (the standard split tool \"+\n    \"converts the splitting lines to features).\" +nl\n    \n  msgbox.report(message,\"INFO: Cut Line Without Trace...\")\n  \n  return nil\nend"
 )
 
-(DocWin.623
-	Owner:	622
+(DocWin.644
+	Owner:	643
 	X:	59
 	Y:	32
 	W:	872
 	H:	591
 )
 
-(CSMgr.624
+(CSMgr.645
 )
 
-(DocAct.625
-	Doc:	622
+(DocAct.646
+	Doc:	643
 )
 
-(SEd.626
+(SEd.647
 	Name:	"Editor.start"
 	Creator:	"adrian"
 	CreationDate:	"Son 07 Apr 2013 18:52:43 CEST"
 	GUIName:	"Script"
-	Win:	627
-	CSMgr:	628
-	DocExts:	629
+	Win:	648
+	CSMgr:	649
+	DocExts:	650
 	Source:	"' opens the editor toolbar and reads default values\n' 22.01.2023, A. Boehlen\n'###############################\n\nav.getproject.finddialog(\"Editor\").open\nav.Run(\"Editor.SetDefaultValues\", {})\n"
 )
 
-(DocWin.627
-	Owner:	626
+(DocWin.648
+	Owner:	647
 	X:	35
 	Y:	35
 	W:	505
 	H:	273
 )
 
-(CSMgr.628
+(CSMgr.649
 )
 
-(DocAct.629
-	Doc:	626
+(DocAct.650
+	Doc:	647
 )
 
-(SEd.630
+(SEd.651
 	Name:	"Editor.SubCheckTheme"
 	Creator:	"adrian"
 	CreationDate:	"Sam 18 Dez 2021 10:58:39 CET"
 	GUIName:	"Script"
-	Win:	631
-	CSMgr:	632
-	DocExts:	633
+	Win:	652
+	CSMgr:	653
+	DocExts:	654
 	Source:	"' Subroutine checks if an edit session is running on the proper geometry type,\n' and if there is a selection, if necessary\n' 15.10.2022, A. Boehlen\n'###############################\n\n'# local variables\ntheTheme =  Self.Get(0) ' the editable theme\ngeometry =  Self.Get(1) ' \"point\", \"polyline\", \"polygon\", \"polyline-or-polygon\" or \"point-or-polyline-or-polygon\"\nselection = Self.Get(2) ' \"true\" (selection is necessary) or \"false\" (no selection required)\nselCount =  Self.Get(3) ' number of features that have to b
 e selected\n                        ' a \"number\" means, exactly this count, a \"number+\" means, at least this count\n                        \nmsgBoxGeom =  \"Please choose a \" + geometry + \" theme.\"\nmsgBoxGeomT = \"Wrong Geometry Type\"\nmsgBoxSelT =  \"Wrong Selection Count\"\n\n\n'# check if an edit session is running\nif (theTheme = nil) then\n  MsgBox.Info(\"Start Editing a \" + geometry + \" theme.\",\"No Theme in Edit Mode\")\n  return nil\nend\n\n\n'# check the geometry type\nfldShape = theTheme.GetFTab.FindField(\"shape\")\nif 
 (geometry = \"point\") then\n  if (fldShape.GetType <> #FIELD_SHAPEPOINT) then\n    MsgBox.Info(msgBoxGeom, msgBoxGeomT)\n    return nil\n  end\nelseif (geometry = \"polyline\") then\n  if (fldShape.GetType <> #FIELD_SHAPELINE) then\n    MsgBox.Info(msgBoxGeom, msgBoxGeomT)\n    return nil\n  end\nelseif (geometry = \"polygon\") then\n  if (fldShape.GetType <> #FIELD_SHAPEPOLY) then\n    MsgBox.Info(msgBoxGeom, msgBoxGeomT)\n    return nil\n  end\nelseif (geometry = \"polyline-or-polygon\") then\n  if (fldShape.GetType = #FIELD_SH
@@ -6331,246 +6484,246 @@ APEPOINT) then\n    MsgBox.Info(msgBoxGeom, msgBoxGeomT)\n    return nil\n  end\
 en\n        av.Run(\"Editor.Select\", {})\n        return nil\n      else\n        MsgBox.Info(\"Please select \" + selCount.AsString + \" features.\",msgBoxSelT)\n        return nil\n      end\n    end\n  end\nend\n\n\n'# return 1 if all checks are OK\nreturn 1\n\n"
 )
 
-(DocWin.631
-	Owner:	630
+(DocWin.652
+	Owner:	651
 	X:	295
 	Y:	66
 	W:	1005
 	H:	523
 )
 
-(CSMgr.632
+(CSMgr.653
 )
 
-(DocAct.633
-	Doc:	630
+(DocAct.654
+	Doc:	651
 )
 
-(SEd.634
+(SEd.655
 	Name:	"Editor.SubCreateDate"
 	Creator:	"adrian"
 	CreationDate:	"Mittwoch, 07. Januar 2026 17:38:59"
 	GUIName:	"Script"
-	Win:	635
-	CSMgr:	636
-	DocExts:	637
+	Win:	656
+	CSMgr:	657
+	DocExts:	658
 	Source:	"' Subroutine creates a string from the current date/time\n' a shift which will be subtracted can by given as argument\n' 10.01.2026, A. Boehlen\n'###############################\n\ni =  Self.Get(0)\n\ntimestamp = Date.Now - i.AsSeconds\ntimestamp.SetFormat(\"yyyyMMddhhhhms\")\ntimestampStr = timestamp.asString\nreturn timestampStr\n"
 )
 
-(DocWin.635
-	Owner:	634
+(DocWin.656
+	Owner:	655
 	X:	312
 	Y:	372
 	W:	717
 	H:	243
 )
 
-(CSMgr.636
+(CSMgr.657
 )
 
-(DocAct.637
-	Doc:	634
+(DocAct.658
+	Doc:	655
 )
 
-(SEd.638
+(SEd.659
 	Name:	"Editor.SubCreateStrField"
 	Creator:	"adrian"
 	CreationDate:	"Mittwoch, 07. Januar 2026 17:39:31"
 	GUIName:	"Script"
-	Win:	639
-	CSMgr:	640
-	DocExts:	641
+	Win:	660
+	CSMgr:	661
+	DocExts:	662
 	Source:	"' Subroutine creates a new string field\n' 07.01.2026, A. Boehlen\n'######################################\n\ntheFTab =  Self.Get(0)\nfldName =  Self.Get(1)\nfldWidth = Self.Get(2)\n\ntheNewField = Field.Make(fldName,#FIELD_CHAR,fldWidth.AsNumber,0)\ntheFTab.AddFields({theNewField})\n"
 )
 
-(DocWin.639
-	Owner:	638
+(DocWin.660
+	Owner:	659
 	X:	337
 	Y:	36
 	W:	679
 	H:	272
 )
 
-(CSMgr.640
+(CSMgr.661
 )
 
-(DocAct.641
-	Doc:	638
+(DocAct.662
+	Doc:	659
 )
 
-(SEd.642
+(SEd.663
 	Name:	"Editor.SubPopTransaction"
 	Creator:	"adrian"
 	CreationDate:	"Mit 18 Nov 2015 17:50:15 CET"
 	GUIName:	"Script"
-	Win:	643
-	CSMgr:	644
-	DocExts:	645
+	Win:	664
+	CSMgr:	665
+	DocExts:	666
 	Source:	"AVEDIT = av.GetActiveDoc.GetObjectTag\nstkTransaction = AVEDIT.Get(0)\nif (stkTransaction.IsEmpty.Not) then\n  lstTransObj  = stkTransaction.Pop\n  av.GetActiveDoc.SetObjectTag(AVEDIT)\n  lstTransUndo = lstTransObj.Get(0)\n  lstTransRedo = lstTransObj.Get(1)\n  if (lstTransRedo <> NIL) then\n    AVEDIT.Set(1, lstTransObj)\n  else\n    AVEDIT.Set(1, NIL)\n  end\n  av.Run(lstTransUndo.Get(0),lstTransUndo.Get(1))\nend\n\n"
 	SearchStr:	"Edit."
 )
 
-(DocWin.643
-	Owner:	642
+(DocWin.664
+	Owner:	663
 	X:	50
 	Y:	50
 	W:	580
 	H:	294
 )
 
-(CSMgr.644
+(CSMgr.665
 )
 
-(DocAct.645
-	Doc:	642
+(DocAct.666
+	Doc:	663
 )
 
-(SEd.646
+(SEd.667
 	Name:	"Editor.SubPushTransaction"
 	Creator:	"adrian"
 	CreationDate:	"Mit 18 Nov 2015 17:50:48 CET"
 	GUIName:	"Script"
-	Win:	647
-	CSMgr:	648
-	DocExts:	649
+	Win:	668
+	CSMgr:	669
+	DocExts:	670
 	Source:	"' used by Editor.Reshape and Editor.DeleteVertex\n' 20.12.2021, A. Boehlen\n'###############################\n\n' SELF is the transaction object to push on the transaction stack.\n' If SELF is NIL, then the transaction stack is emptied. Otherwise\n' the transaction object is pushed onto the transaction stack. In\n' either case the Redo object is set to NIL. Redo objects are stored\n' only after an Undo... \n'\nAVEDIT = av.GetActiveDoc.GetObjectTag \nif (SELF = NIL) then\n  AVEDIT.Set(0, Stack.Make)\n  AVEDIT.Set(1, NIL)
 \n  av.GetActiveGUI.Update\n'else\n'  if (AVEDIT.Get(3)) then\n'    AVEDIT.Get(0).Push(SELF)\n'    AVEDIT.Set(1, NIL)\n\n'    if (AVEDIT.Get(2)) then \n'      System.Beep \n'    end\n'    if (AVEDIT.Get(0).Depth > 100) then\n'      MsgBox.Warning(\"Edit list has more than 100 transactions.\",\"\")\n'    end\n'  end\nend\nav.GetActiveDoc.SetObjectTag(AVEDIT)\n"
 	SearchStr:	"Edit."
 )
 
-(DocWin.647
-	Owner:	646
+(DocWin.668
+	Owner:	667
 	X:	65
 	Y:	65
 	W:	727
 	H:	410
 )
 
-(CSMgr.648
+(CSMgr.669
 )
 
-(DocAct.649
-	Doc:	646
+(DocAct.670
+	Doc:	667
 )
 
-(SEd.650
+(SEd.671
 	Name:	"Editor.SubReadTable"
 	Creator:	"adrian"
 	CreationDate:	"Sonntag, 22. Januar 2023 17:02:42"
 	GUIName:	"Script"
-	Win:	651
-	CSMgr:	652
-	DocExts:	653
+	Win:	672
+	CSMgr:	673
+	DocExts:	674
 	Source:	"'######################################################################\n'#\n'# Filename:     Editor_SubReadTable.ave\n'# Author:       Adrian Boehlen\n'# Date:         02.12.2022\n'# Version:      1.0\n'#\n'# Purpose:      Erzeugt einen Dialog zum Auswaehlen einer Tabelle,\n'#               die anschliessend eingelesen wird.\n'#               Die Tabelle wird nicht zum GUI hinzugefuegt.\n'#               Script liefert das VTab Objekt zurueck.\n'#\n'#               wird auch in den LayoutTool verwendet\n'#\n'###########
 ###########################################################\n\nthePattern = \"*.dbf\"\ntheLabel = \"dBASE (*.dbf)\"\ntheTitle = Self.Get(0)\ntheFile = FileDialog.Show(thePattern, theLabel, theTitle)\n\nif (theFile = nil) then\n  return nil\nend\n\ntheVTab = VTab.Make(theFile, FALSE, FALSE)\n\nif (theVTab.HasError) then\n  if (theVTab.HasLockError) then\n    MsgBox.Error(\"Unable to acquire Read Lock for file \" + theFile.GetBaseName, \"\")\n  else\n    MsgBox.Error(\"The file '\" + theFile.GetBaseName + \"' is not valid.\", \"\")\n  end\ne
 lse\n  return theVTab\nend\n"
 )
 
-(DocWin.651
-	Owner:	650
+(DocWin.672
+	Owner:	671
 	X:	305
 	Y:	111
 	W:	721
 	H:	436
 )
 
-(CSMgr.652
+(CSMgr.673
 )
 
-(DocAct.653
-	Doc:	650
+(DocAct.674
+	Doc:	671
 )
 
-(SEd.654
+(SEd.675
 	Name:	"Editor.SubRefreshView"
 	Creator:	"adrian"
 	CreationDate:	"Sonntag, 11. Januar 2026 10:33:52"
 	GUIName:	"Script"
-	Win:	655
-	CSMgr:	656
-	DocExts:	657
+	Win:	676
+	CSMgr:	677
+	DocExts:	678
 	Source:	"' Subroutine refreshes each theme in the view\n' 11.01.2026, A. Boehlen\n'###############################\n\ntheView =  Self.Get(0)\n\nfor each thm in theView.GetThemes\n  thm.Invalidate (TRUE)\nend\n\ntheView.InvalidateTOC( nil )\ntheView.Invalidate\n\nSystem.RefreshWindows"
 )
 
-(DocWin.655
-	Owner:	654
+(DocWin.676
+	Owner:	675
 	X:	803
 	Y:	113
 	W:	539
 	H:	317
 )
 
-(CSMgr.656
+(CSMgr.677
 )
 
-(DocAct.657
-	Doc:	654
+(DocAct.678
+	Doc:	675
 )
 
-(SEd.658
+(SEd.679
 	Name:	"Editor.SubReturnIntersection"
 	Creator:	"adrian"
 	CreationDate:	"Mit 18 Nov 2015 17:54:02 CET"
 	GUIName:	"Script"
-	Win:	659
-	CSMgr:	660
-	DocExts:	661
+	Win:	680
+	CSMgr:	681
+	DocExts:	682
 	Source:	"line1 = SELF.Get(0)\nline2 = SELF.Get(1)\n\nptStartLine1 = line1.ReturnStart\nptEndLine1   = line1.ReturnEnd\n\nptStartLine2 = line2.ReturnStart\nptEndLine2   = line2.ReturnEnd\n\ndx2 = ptEndLine2.GetX - ptStartLine2.GetX\ndy2 = ptEndLine2.GetY - ptStartLine2.GetY\n\nareaLeft  = ( dy2 * (ptStartLine2.GetX - ptStartLine1.GetX)) -\n            ( dx2 * (ptStartLine2.GetY - ptStartLine1.GetY))          \nareaRight = ( dy2 * (ptEndLine1.GetX - ptStartLine2.GetX)) -\n            ( dx2 * (ptEndLine1.GetY - ptStartLine2.GetY))\n \n
            \nareaTotal = areaLeft + areaRight\n\nif (areaTotal <> 0) then\n  t = areaLeft / areaTotal\n  t1 = 1 - t  \n  x = (t1 * ptStartLine1.GetX) + (t * ptEndLine1.GetX)\n  y = (t1 * ptStartLine1.GetY) + (t * ptEndLine1.GetY)\n  return(x@y)\nelse\n  ' \n  ' not solvable!\n  '\n  return(-1)\nend\n"
 	SearchStr:	"Edit."
 )
 
-(DocWin.659
-	Owner:	658
+(DocWin.680
+	Owner:	679
 	X:	35
 	Y:	35
 	W:	606
 	H:	481
 )
 
-(CSMgr.660
+(CSMgr.681
 )
 
-(DocAct.661
-	Doc:	658
+(DocAct.682
+	Doc:	679
 )
 
-(SEd.662
+(SEd.683
 	Name:	"Editor.SubTextShift"
 	Creator:	"adrian"
 	CreationDate:	"Freitag, 27. Januar 2023 21:10:27"
 	GUIName:	"Script"
-	Win:	663
-	CSMgr:	664
-	DocExts:	665
+	Win:	684
+	CSMgr:	685
+	DocExts:	686
 	Source:	"'##############################################################\n'#\n'# Filename:     Editor.SubTextShift\n'# Author:       Adrian Boehlen\n'# Date:         27.01.2023\n'# Version:      1.0\n'#\n'# Purpose:      Subroutine zur Generierung von Text-Halos\n'#               \n'#               kopiert Text 4x und verschiebt Kopie je\n'#               oben rechts / unten rechts / \n'#               unten links / oben links \n'#            \n'##############################################################\n\n'# Variablen ueberne
 hmen\ng = Self.Get(0)\ntextSize = Self.Get(1)\ntextCopy = Self.Get(2)\ntheRefscale = Self.Get(3)\nquot = Self.Get(4)\nhaloColour = Self.Get(5)\n\n'# Textfeature kopieren, verschieben und weiss einfaerben\ngt = g.clone  \ntheOffX = textSize / (theRefscale / quot)\ntheOffY = textSize / (theRefscale / quot)\nif (textCopy = 1) then\n  gt.Offset(Point.Make(theOffX,theOffY))\nelseif (textCopy = 2) then\n  gt.Offset(Point.Make(theOffX,theOffY - (2 * theOffY)))\nelseif (textCopy = 3) then\n  gt.Offset(Point.Make(theOffX - (2 * theO
 ffX),theOffY - (2 * theOffY)))\nelse\n  gt.Offset(Point.Make(theOffX - (2 * theOffX),theOffY))\nend\ngt.GetSymbol.SetColor(haloColour) \nreturn gt"
 )
 
-(DocWin.663
-	Owner:	662
+(DocWin.684
+	Owner:	683
 	X:	378
 	Y:	1
 	W:	834
 	H:	520
 )
 
-(CSMgr.664
+(CSMgr.685
 )
 
-(DocAct.665
-	Doc:	662
+(DocAct.686
+	Doc:	683
 )
 
-(SEd.666
+(SEd.687
 	Name:	"Editor.TextHalo"
 	Creator:	"adrian"
 	CreationDate:	"Dienstag, 24. Januar 2023 17:41:23"
 	GUIName:	"Script"
-	Win:	667
-	CSMgr:	668
-	DocExts:	669
+	Win:	688
+	CSMgr:	689
+	DocExts:	690
 	Source:	"'###################################################################\n'#\n'# Filename:     Editor.TextHalo\n'# Author:       Adrian Boehlen\n'# Date:         28.01.2023\n'# Version:      1.0\n'#\n'# Purpose:      erzeugt Textfreistellmaske (Halo)\n'#               \n'#               - Idee basiert auf HaloTexter von\n'#                 Michael Silberbauer 2002-03-22 \n'#               - funktioniert auch mit gesperrten, gedrehten\n'#                 oder Spline-Texten\n'#               - Groesse des Halos laesst sich ei
 ngeschraenkt\n'#                 definieren\n'#               - existierende Halos koennen geloescht werden\n'#               - benoetigt Editor.SubTextShift im gleichen Projekt\n'#            \n'###################################################################\n\ntheView = av.GetActiveDoc \n\nif (theView.Is(view).Not) then\n  MsgBox.Warning(\"Start this tool from an active View.\",\"\")\n  return nil\nend\n\n'# Abbruch, wenn keine Grafikfeatures vorhanden sind\ntheGraphics = theView.GetGraphics\nif (theGraphics.Count = 0) t
 hen\n  MsgBox.Warning(\"No graphic featurs found.\",\"No graphic features\")\n  return nil\nend\n\n'# Abbruch, wenn keine Textfeatures vorhanden sind\ntheGraphicsList = theGraphics.FindAllByClass(GraphicText)\nif (theGraphicsList = nil) then\n  MsgBox.Warning(\"No text features found.\",\"No text features\")\n  return nil\nend\n\nif (MsgBox.YesNo(\"Create new halos (Yes) or delete existing halos (No) ?\",\"Create or delete halos\",true)) then\n\n'# Die Parametrisierung setzt metrische Map Units voraus\n  theMapUnits = theView.GetUnit
@@ -6581,111 +6734,111 @@ hicGroup.Add(gt) \n      end \n      theGraphicGroup.SetObjectTag(\"halo\") \n  
 \" vorhanden sind\n  if (theGraphicsList = nil) then\n    MsgBox.Warning(\"No halos found.\",\"No halos\")\n    return nil\n  end\n  for each g in theGraphicsList \n    g.SetSelected(true) \n  end \n  theGraphics.ClearSelected\nend"
 )
 
-(DocWin.667
-	Owner:	666
+(DocWin.688
+	Owner:	687
 	X:	242
 	Y:	29
 	W:	1065
 	H:	576
 )
 
-(CSMgr.668
+(CSMgr.689
 )
 
-(DocAct.669
-	Doc:	666
+(DocAct.690
+	Doc:	687
 )
 
-(SEd.670
+(SEd.691
 	Name:	"Editor.TextTool"
 	Creator:	"adrian"
 	CreationDate:	"Sonntag, 22. Januar 2023 16:10:22"
 	GUIName:	"Script"
-	Win:	671
-	CSMgr:	672
-	DocExts:	673
+	Win:	692
+	CSMgr:	693
+	DocExts:	694
 	Source:	"' uses the built-in function View.TextTool\n' 27.01.2023, A. Boehlen\n'###############################\n\nCPC = av.FindDialog(\"Graphic.Label Defaults\")\nIconList = CPC.FindByName(\"CalloutIcons\")\nthePrefs = IconList.GetObjectTag.Get(\"Ttool1\")\n\n      '(0) Font Family    (String) \n      '(1) Font Style     (String)\n      '(2) Font Size      (Number)\n      '(3) Font Color     (String)\n      '(10) UseDefFont    (Boolean)\n      \nif (_defaultValues = nil) then\n  MsgBox.Warning(\"No default values defined.\" +NL+ \"Please 
 define them using the button 'D'\",\"No default values\")\n  return nil\nend\n      \nthePrefs.Set(0, _defaultValues.Get(\"schriftart\"))\nthePrefs.Set(1, _defaultValues.Get(\"schriftschnitt\"))\nthePrefs.Set(2, _defaultValues.Get(\"schriftgroesse_karte\"))\n\nCFont =      thePrefs.Get(0)\nCStyle =     thePrefs.Get(1)\nCSize =      thePrefs.Get(2)\nUseDef =     thePrefs.Get(10)\n\nif (thePrefs.Get(3) = \"Unnamed Color\") then\n  CColor = av.GetSymbolwin.ReturnCurrentSymbol(#SYMBOL_TEXT).Clone.GetColor\nelse \n  CColor = av.Run(\"View.
 Return Color\",thePrefs.Get(3))\nend\n\ntheView = av.GetActiveDoc\nif (theView.GetGraphics.EditText.Not) then\n  pt = theView.GetDisplay.ReturnUserPoint\n  t = GraphicText.Make(\"\", pt)\n  t.SetDisplay(theView.GetDisplay)\n  theView.GetDisplay.HookupSymbol(t.GetSymbol)\n  theView.GetGraphics.UnselectAll\n  t.SetSelected(TRUE)\n  if (t.EditText) then\n    theView.GetGraphics.Add(t)\n  end\n  t.GetSymbol.SetFont(Font.make(Cfont,CStyle))\n  t.GetSymbol.SetSize(CSize)\n  t.GetSymbol.SetColor(CColor)\n av.GetProject.SetModified(tr
 ue)\nend"
 )
 
-(DocWin.671
-	Owner:	670
+(DocWin.692
+	Owner:	691
 	X:	186
 	Y:	52
 	W:	853
 	H:	474
 )
 
-(CSMgr.672
+(CSMgr.693
 )
 
-(DocAct.673
-	Doc:	670
+(DocAct.694
+	Doc:	691
 )
 
-(SEd.674
+(SEd.695
 	Name:	"Editor.TextToolSpline"
 	Creator:	"adrian"
 	CreationDate:	"Sonntag, 22. Januar 2023 16:32:44"
 	GUIName:	"Script"
-	Win:	675
-	CSMgr:	676
-	DocExts:	677
+	Win:	696
+	CSMgr:	697
+	DocExts:	698
 	Source:	"' uses the built-in function View.SplineTextTool\n' 27.01.2023, A. Boehlen\n'###############################\n\n\nCPC = av.FindDialog(\"Graphic.Label Defaults\")\nIconList = CPC.FindByName(\"CalloutIcons\")\nthePrefs = IconList.GetObjectTag.Get(\"TTool6\")\n\nif (_defaultValues = nil) then\n  MsgBox.Warning(\"No default values defined.\" +NL+ \"Please define them using the button 'D'\",\"No default values\")\n  return nil\nend\n\nthePrefs.Set(0, _defaultValues.Get(\"schriftart\"))\nthePrefs.Set(1, _defaultValues.Get(\"schriftschnitt\"))\n
 thePrefs.Set(2, _defaultValues.Get(\"schriftgroesse_karte\"))\n\nCFont =      thePrefs.Get(0)\nCStyle =     thePrefs.Get(1)\nCSize =      thePrefs.Get(2)\nUseDef =     thePrefs.Get(10)\nif (thePrefs.Get(3) = \"Unnamed Color\") then\n  CColor = av.GetSymbolwin.ReturnCurrentSymbol(#SYMBOL_TEXT).Clone.GetColor\nelse \n  CColor = av.Run(\"View.Return Color\",thePrefs.Get(3))\nend\n\ntheDoc = av.GetActiveDoc\nif (theDoc.Is(View) )then\n  theTheme = theDoc.GetEditableTheme\n  if (theTheme <> nil) then return nil end\nend\nif (theDoc.Ge
 tGraphics.EditText.Not) then\n\n  l = theDoc.ReturnUserPolyLine\n  if (l.IsNull) then return nil end\n  st = SplineText.Make(\"\",l)\n  st.EditText\n  if (st.GetText <> \"\") then\n    theDoc.GetGraphics.UnselectAll\n    st.SetSelected(TRUE)\n    theDoc.GetGraphics.Add(st)\n  end\n  \n  av.GetProject.SetModified(true)\n  st.GetSymbol.SetFont(Font.Make(CFont,CStyle))\n  st.GetSymbol.SetSize(CSize)\n  st.GetSymbol.SetColor(CColor)\n  st.SetDisplay(theDoc.GetDisplay)\nend  \n"
 )
 
-(DocWin.675
-	Owner:	674
+(DocWin.696
+	Owner:	695
 	X:	648
 	Y:	1
 	W:	654
 	H:	597
 )
 
-(CSMgr.676
+(CSMgr.697
 )
 
-(DocAct.677
-	Doc:	674
+(DocAct.698
+	Doc:	695
 )
 
-(SEd.678
+(SEd.699
 	Name:	"Editor.TextToolUpdate"
 	Creator:	"adrian"
 	CreationDate:	"Sonntag, 22. Januar 2023 16:18:45"
 	GUIName:	"Script"
-	Win:	679
-	CSMgr:	680
-	DocExts:	681
+	Win:	700
+	CSMgr:	701
+	DocExts:	702
 	Source:	"' uses the built-in function View.TextToolUpdate\n' 22.01.2023, A. Boehlen\n'###############################\n\n\ntheView = av.GetActiveDoc\nif (Extension.GetExtensions.Get(\"Label & Text Tools\") = NIL) then\n  SELF.SetEnabled(FALSE)\n  return nil\nend  \ntheTheme = theView.GetEditableTheme\nif (theTheme = nil) then\n  SELF.SetEnabled(TRUE) \nelse\n  SELF.SetEnabled(FALSE)\nend\n \n"
 )
 
-(DocWin.679
-	Owner:	678
+(DocWin.700
+	Owner:	699
 	X:	324
 	Y:	150
 	W:	656
 	H:	357
 )
 
-(CSMgr.680
+(CSMgr.701
 )
 
-(DocAct.681
-	Doc:	678
+(DocAct.702
+	Doc:	699
 )
 
-(SEd.682
+(SEd.703
 	Name:	"Editor.ToggleEdit"
 	CreationDate:	"Montag, 22. Juli 2013 10:00:04"
 	GUIName:	"Script"
-	Win:	683
-	CSMgr:	684
-	DocExts:	685
+	Win:	704
+	CSMgr:	705
+	DocExts:	706
 	Source:	"' Starts or stops the edit session\n' 20.12.2021, A. Boehlen\n'###############################\n\ntheView = av.GetActiveDoc\n\nif (theView.Is(view).Not) then\n  MsgBox.Info(\"Start this tool from an active View.\",\"\")\n  return nil\nend\n\nif (theView.GetActiveThemes.Count = 0) then\n  MsgBox.Info(\"Start this tool from an active Theme.\",\"\")\n  return nil\nend\n\nactive = theView.GetActiveThemes.Get(0)\neditThm = theView.GetEditableTheme\n\nif (editThm <> nil) then\n' we need to stop editing this theme\n\n  doSave = MsgBox.YesNoCan
 cel(\"Save Edits to \"+editThm.GetName+\n  \"?\", \"Stop Editing\", true)\n  if (doSave = nil) then\n    return nil\n  end\n  if (editThm.StopEditing(doSave).Not) then\n  ' save failed, remain editing this theme\n    MsgBox.Info (\"Unable to Save Edits to \"\n                  + editThm.GetName  +\n                  \", please use the Save Edits As option\", \"\")\n    return nil\n  end\n  ' save succeeded  \n  theView.SetEditableTheme(NIL)\n  \n  if (editThm = active) then\n    ' user wanted to stop editing the active theme, were don
 e\n     return nil \n  end \n   \nend\n  \nif (active.GetFTab.IsBeingEditedWithRecovery) then\n\n' user wants to edit the active theme in the view, but its\n' table doc is already being edited - force the \n' user to stop editing the table\n\n  doSave = MsgBox.YesNoCancel(\"Save Edits to the table for \"+\n  active.GetName+\"?\", \"Stop Editing\", True)\n  if (doSave = nil) then\n    return nil\n  end\n  if (active.GetFTab.StopEditingWithRecovery(doSave).Not) then\n      MsgBox.Info (\"Unable to Save Edits, please use the Save Edit
@@ -6693,259 +6846,258 @@ s As option\", \"\")\n      return nil  'unable to save, remain editing\n  end\n
 	SearchStr:	"Run"
 )
 
-(DocWin.683
-	Owner:	682
+(DocWin.704
+	Owner:	703
 	X:	117
 	Y:	66
 	W:	787
 	H:	480
 )
 
-(CSMgr.684
+(CSMgr.705
 )
 
-(DocAct.685
-	Doc:	682
+(DocAct.706
+	Doc:	703
 )
 
-(SEd.686
+(SEd.707
 	Name:	"Editor.UndoVertex"
 	Creator:	"adrian"
 	CreationDate:	"Mit 18 Nov 2015 17:54:35 CET"
 	GUIName:	"Script"
-	Win:	687
-	CSMgr:	688
-	DocExts:	689
+	Win:	708
+	CSMgr:	709
+	DocExts:	710
 	Source:	"if (SELF = NIL) then\n  MsgBox.Warning(\"Error in undoing transaction.\"+NL+\n    \"Nothing to Undo.\", \"Editor.UndoVertex\")\n  exit\nend\n\ntheView  = av.GetActiveDoc\ntheTheme = theView.GetEditableTheme\nfldShape = theTheme.GetFTab.FindField(\"Shape\")\nr = SELF.Get(0)\n\n' undoLast = MsgBox.YesNo\n'   (\"Do you really want to undo previous edit?\",\"Undo Edit\",TRUE)\nundoLast = TRUE\n\nif (undoLast) then\n  shpUndo = SELF.Get(1)\n  if ((fldShape.GetType = #FIELD_SHAPEPOLY) AND (shpUndo.Is(POLYGON).Not)) then\n    MsgBox.Info(\"Prev
 ious shape edited was a POLYLINE - Nothing to Undo.\",\"Undo Edit\")\n    exit\n  elseif ((fldShape.GetType = #FIELD_SHAPELINE) AND (shpUndo.Is(POLYGON))) then\n    MsgBox.Info(\"Previous shape edited was a POLYGON - Nothing to Undo.\",\"Undo Edit\")\n    exit\n  end\n\n  theTheme.GetFTab.SetValue(fldShape, r, shpUndo)\n  theTheme.GetFTab.Flush\n  theTheme.Invalidate(TRUE)\nend\n\n"
 	SearchStr:	"Edit."
 )
 
-(DocWin.687
-	Owner:	686
+(DocWin.708
+	Owner:	707
 	X:	50
 	Y:	50
 	W:	788
 	H:	474
 )
 
-(CSMgr.688
+(CSMgr.709
 )
 
-(DocAct.689
-	Doc:	686
+(DocAct.710
+	Doc:	707
 )
 
-(SEd.690
+(SEd.711
 	Name:	"Editor.Unselect"
 	Creator:	"adrian"
 	CreationDate:	"Die 14 Apr 2015 20:37:36 CEST"
 	GUIName:	"Script"
-	Win:	691
-	CSMgr:	692
-	DocExts:	693
+	Win:	712
+	CSMgr:	713
+	DocExts:	714
 	Source:	"' uses the built-in function View.ClearSelect\n' 02.01.2026, A. Boehlen\n'###############################\n\ntheView = av.GetActiveDoc\n\nif (theView.Is(view).Not) then\n  MsgBox.Info(\"Start this tool from an active View.\",\"\")\n  return nil\nend\n\n'# unselect features in all themes\nfor each t in theView.GetThemes\n  t.ClearSelection\nend\n\n'# unselect graphics (e.g. text elements)\ntheGraphicsList = theView.GetGraphics\ntheGraphicsList.UnselectAll\n"
 )
 
-(DocWin.691
-	Owner:	690
+(DocWin.712
+	Owner:	711
 	X:	284
 	Y:	131
 	W:	721
 	H:	379
 )
 
-(CSMgr.692
+(CSMgr.713
 )
 
-(DocAct.693
-	Doc:	690
+(DocAct.714
+	Doc:	711
 )
 
-(SEd.694
+(SEd.715
 	Name:	"Ext.Inst"
 	Creator:	"adrian"
 	CreationDate:	"Son 07 Apr 2013 18:56:33 CEST"
 	GUIName:	"Script"
-	Win:	695
-	CSMgr:	696
-	DocExts:	697
+	Win:	716
+	CSMgr:	717
+	DocExts:	718
 	Source:	"'#########################################################################\n'#\n'# Filename:     ExtInst.ave\n'# Author:       Adrian Boehlen\n'# Date:         03.11.2022\n'# Version:      0.4\n'#\n'# Purpose:      installiert die Extension \n'#\n'#########################################################################\n\nif (av.GetProject = nil) then\n  return nil\nend\n\nSack = self '# Der 'Sack' vom makescript, wo alles Benoetigte drin ist\n\nSchaltflaeche = Sack.Get(0)\nviewGUI = av.GetProject.FindGUI( \"View\" )\nif (view
 GUI <> nil) then\n  '# prüfen, ob die Schaltflaeche schon existiert\n  if(viewGUI.GetButtonBar.findbyscript(Schaltflaeche.getclick) = nil) then\n    viewGUI.GetButtonBar.Add( Schaltflaeche, 2)\n  end\nend\n\nav.getproject.AddDialog( Sack.Get(1)) '# Dialog hinzufuegen\n\n\n\n\n"
 )
 
-(DocWin.695
-	Owner:	694
+(DocWin.716
+	Owner:	715
 	X:	237
 	Y:	30
 	W:	936
 	H:	573
 )
 
-(CSMgr.696
+(CSMgr.717
 )
 
-(DocAct.697
-	Doc:	694
+(DocAct.718
+	Doc:	715
 )
 
-(SEd.698
+(SEd.719
 	Name:	"Ext.Make"
 	Creator:	"adrian"
 	CreationDate:	"Son 07 Apr 2013 18:55:14 CEST"
 	GUIName:	"Script"
-	Win:	699
-	CSMgr:	700
-	DocExts:	701
+	Win:	720
+	CSMgr:	721
+	DocExts:	722
 	Source:	"'#########################################################################\n'#\n'# Filename:     Ext.Make.ave\n'# Author:       Adrian Boehlen\n'# Date:         18.01.2026\n'# Version:      0.6\n'#\n'# Purpose:      erstellt die Extension\n'#               Zum Erstellen der Extension NUR dieses Script ausfuehren\n'#\n'#########################################################################\n\n'# Make the extension object \nEditor = Extension.Make(\"$AVHOME\\projects\\editor\\Editor.avx\".AsFileName,\n\"Editor\",av.FindScript(\"
-Ext.Inst\"),av.FindScript(\"Ext.Unin\"), {\"$AVBIN\\avdlog.dll\".AsFileName})\n\nEditor.SetExtVersion(3)\n\n'# Beschreibung (Version jeweils anpassen)\nEditor.SetAbout(\"Editor-Toolbar (v3.3) \")\nEditor.SetUnloadScript(av.FindScript(\"Ext.Unload\"))\n\n'# Schaltflaeche und Dialog hinzufuegen\nSchaltflaeche = ( av.FindGUI( \"View\").GetButtonBar.findbyscript(\"Editor.start\"))  \nEditorDialog = av.FindDialog(\"Editor\")\nEditor.Add( Schaltflaeche)\nEditor.Add(EditorDialog)\n\nfor each aDoc in av.GetProject.GetDocs\n  if (aDoc.Is(SEd)) th
+Ext.Inst\"),av.FindScript(\"Ext.Unin\"), {\"$AVBIN\\avdlog.dll\".AsFileName})\n\nEditor.SetExtVersion(3)\n\n'# Beschreibung (Version jeweils anpassen)\nEditor.SetAbout(\"Editor-Toolbar (v3.4) \")\nEditor.SetUnloadScript(av.FindScript(\"Ext.Unload\"))\n\n'# Schaltflaeche und Dialog hinzufuegen\nSchaltflaeche = ( av.FindGUI( \"View\").GetButtonBar.findbyscript(\"Editor.start\"))  \nEditorDialog = av.FindDialog(\"Editor\")\nEditor.Add( Schaltflaeche)\nEditor.Add(EditorDialog)\n\nfor each aDoc in av.GetProject.GetDocs\n  if (aDoc.Is(SEd)) th
 en\n    if (aDoc.GetName.Contains(\"Editor.\")) then\n      if (aDoc.IsCompiled.Not) then\n        aDoc.Compile\n      end\n      Editor.Add(av.FindScript(aDoc.GetName))\n    end\n  end\nend\n\nEditor.Commit\n"
 	SearchStr:	"unload"
 )
 
-(DocWin.699
-	Owner:	698
-	Open:	1
+(DocWin.720
+	Owner:	719
 	X:	244
 	Y:	25
 	W:	821
 	H:	610
 )
 
-(CSMgr.700
+(CSMgr.721
 )
 
-(DocAct.701
-	Doc:	698
+(DocAct.722
+	Doc:	719
 )
 
-(SEd.702
+(SEd.723
 	Name:	"Ext.Unin"
 	Creator:	"adrian"
 	CreationDate:	"Son 07 Apr 2013 18:56:43 CEST"
 	GUIName:	"Script"
-	Win:	703
-	CSMgr:	704
-	DocExts:	705
+	Win:	724
+	CSMgr:	725
+	DocExts:	726
 	Source:	"'#########################################################################\n'#\n'# Filename:     Ext.Unin.ave\n'# Author:       Adrian Boehlen\n'# Date:         03.11.2022\n'# Version:      0.4\n'#\n'# Purpose:      entfernt die Komponenten beim Deaktivieren der Extension \n'#\n'#########################################################################\n\nif (av.GetProject = nil) then\n  return nil\nend\n\nif (av.GetProject.IsClosing) then\n  return nil\nend\n\nviewGUI = av.GetProject.FindGUI( \"View\" )\n\n'# Schaltflaeche und Di
 alog entfernen\nviewGUI.GetButtonBar.remove(viewGUI.GetButtonBar.findbyscript( \"Editor.start\"))\nav.GetProject.removedialog(\"Editor\")\n"
 )
 
-(DocWin.703
-	Owner:	702
+(DocWin.724
+	Owner:	723
 	X:	80
 	Y:	80
 	W:	931
 	H:	532
 )
 
-(CSMgr.704
+(CSMgr.725
 )
 
-(DocAct.705
-	Doc:	702
+(DocAct.726
+	Doc:	723
 )
 
-(SEd.706
+(SEd.727
 	Name:	"Ext.Unload"
 	Creator:	"adrian"
 	CreationDate:	"Son 07 Apr 2013 18:56:57 CEST"
 	GUIName:	"Script"
-	Win:	707
-	CSMgr:	708
-	DocExts:	709
+	Win:	728
+	CSMgr:	729
+	DocExts:	730
 	Source:	"Dialog.DetachFromExtension(self)\n"
 )
 
-(DocWin.707
-	Owner:	706
+(DocWin.728
+	Owner:	727
 	X:	95
 	Y:	95
 	W:	363
 	H:	245
 )
 
-(CSMgr.708
+(CSMgr.729
 )
 
-(DocAct.709
-	Doc:	706
+(DocAct.730
+	Doc:	727
 )
 
-(LButn.710
+(LButn.731
 	HelpTopic:	"New_button"
 	Update:	"Doc.NewUpdate"
 	Label:	"&New"
 	Click:	"Script.New"
 )
 
-(LButn.711
+(LButn.732
 	HelpTopic:	"Open_button"
 	Update:	"Doc.OpenUpdate"
 	Label:	"&Open"
 	Click:	"Doc.Open"
 )
 
-(LButn.712
+(LButn.733
 	HelpTopic:	"Run_button"
 	Update:	"Script.ActionUpdate"
 	Label:	"&Run"
 	Click:	"Script.Action"
 )
 
-(FN.713
+(FN.734
 	Path:	"$AVEXT/dialog.avx"
 )
 
-(NameDict.714
+(NameDict.735
 )
 
-(NameDict.715
-	Obj:	716
-	Obj:	719
-	Obj:	720
+(NameDict.736
+	Obj:	737
+	Obj:	740
+	Obj:	741
 )
 
-(AVDict.716
+(AVDict.737
 	InternalName:	"Dialog Designer"
-	Key:	717
-	Value:	718
+	Key:	738
+	Value:	739
 )
 
-(AVStr.717
+(AVStr.738
 	S:	"IsVisible"
 )
 
-(Bool.718
+(Bool.739
 	Truth:	1
 )
 
-(AVDict.719
+(AVDict.740
 	InternalName:	"Table of Contents Defaults Dialog"
 )
 
-(AVDict.720
+(AVDict.741
 	InternalName:	"_Thor_"
-	Key:	721
-	Value:	722
+	Key:	742
+	Value:	743
 )
 
-(AVStr.721
+(AVStr.742
 	S:	"DLOGS"
 )
 
-(NameDict.722
+(NameDict.743
 )
 
-(DocGUI.723
+(DocGUI.744
 	Name:	"View"
 	Type:	"View"
 	Modified:	1
 	Visible:	1
-	MenuBar:	724
-	ButnBar:	843
-	Popups:	886
-	ToolBar:	908
+	MenuBar:	745
+	ButnBar:	864
+	Popups:	907
+	ToolBar:	929
 	NewScript:	"View.New"
 	OpenScript:	"Doc.Open"
 	ActionScript:	"Doc.Action"
@@ -6953,150 +7105,21 @@ alog entfernen\nviewGUI.GetButtonBar.remove(viewGUI.GetButtonBar.findbyscript( \
 	OpenUpdateScript:	"Doc.OpenUpdate"
 	ActionUpdateScript:	"Doc.ActionUpdate"
 	Title:	"Views"
-	Icon:	985
+	Icon:	1006
 )
 
-(MenuBar.724
-	Child:	725
-	Child:	742
-	Child:	762
-	Child:	785
-	Child:	808
-	Child:	826
-	Child:	838
-)
-
-(PMenu.725
-	InternalName:	"File"
-	Child:	726
-	Child:	727
-	Child:	728
-	Child:	729
-	Child:	730
-	Child:	731
-	Child:	732
-	Child:	733
-	Child:	734
-	Child:	735
-	Child:	736
-	Child:	737
-	Child:	738
-	Child:	739
-	Child:	740
-	Child:	741
-	Label:	"&File"
-)
-
-(Choice.726
-	Help:	"Closes the active component"
-	HelpTopic:	"Close"
-	Label:	"&Close"
-	Click:	"Project.CloseDoc"
-	Shortcut:	"Keys.None"
-)
-
-(Choice.727
-	Help:	"Closes all components"
-	HelpTopic:	"Close_All"
-	Label:	"Close &All"
-	Click:	"Project.CloseAll"
-	Shortcut:	"Keys.None"
-)
-
-(Space.728
-)
-
-(Choice.729
-	Help:	"Allows you to specify the current working directory"
-	HelpTopic:	"Set_Working_Directory"
-	Label:	"Set &Working Directory..."
-	Click:	"Project.SetProjectWorkDir"
-	Shortcut:	"Keys.None"
-)
-
-(Choice.730
-	Help:	"Saves the current project"
-	HelpTopic:	"Save_Project"
-	Label:	"&Save Project"
-	Click:	"Project.Save"
-	Shortcut:	"Keys.Ctrl+S"
-)
-
-(Choice.731
-	Help:	"Saves the current project with a new name"
-	HelpTopic:	"Save_Project_As"
-	Label:	"Save Project As..."
-	Click:	"Project.SaveAs"
-	Shortcut:	"Keys.None"
-)
-
-(Space.732
-)
-
-(Choice.733
-	Help:	"Displays the Extensions dialog"
-	HelpTopic:	"Extensions"
-	Label:	"Extensions..."
-	Click:	"Appl.GetExtensionWin"
-	Shortcut:	"Keys.None"
-)
-
-(Space.734
-)
-
-(Choice.735
-	Help:	"Prints the view"
-	HelpTopic:	"Print"
-	Label:	"&Print..."
-	Click:	"View.Print"
-	Shortcut:	"Keys.None"
-)
-
-(Choice.736
-	Help:	"Edits the printer and the printing options"
-	HelpTopic:	"Print_Setup"
-	Label:	"P&rint Setup..."
-	Click:	"Project.PrintSetup"
-	Shortcut:	"Keys.None"
-)
-
-(Choice.737
-	Help:	"Exports the view"
-	HelpTopic:	"Export"
-	Update:	"View.HasThemesUpdate"
-	Label:	"&Export..."
-	Click:	"View.ExportDisp"
-	Shortcut:	"Keys.None"
-)
-
-(Space.738
-)
-
-(Choice.739
-	Help:	"Displays the dialog box to delete, edit, and copy data sources"
-	HelpTopic:	"Manage_Sources"
-	Label:	"&Manage Data Sources..."
-	Click:	"View.ManageSources"
-	Shortcut:	"Keys.None"
-)
-
-(Space.740
-)
-
-(Choice.741
-	Help:	"Exits ArcView"
-	HelpTopic:	"Exit"
-	Label:	"E&xit"
-	Click:	"Project.Exit"
-	Shortcut:	"Keys.None"
-)
-
-(PMenu.742
-	InternalName:	"Edit"
-	Child:	743
-	Child:	744
-	Child:	745
+(MenuBar.745
 	Child:	746
+	Child:	763
+	Child:	783
+	Child:	806
+	Child:	829
+	Child:	847
+	Child:	859
+)
+
+(PMenu.746
+	InternalName:	"File"
 	Child:	747
 	Child:	748
 	Child:	749
@@ -7112,165 +7135,116 @@ alog entfernen\nviewGUI.GetButtonBar.remove(viewGUI.GetButtonBar.findbyscript( \
 	Child:	759
 	Child:	760
 	Child:	761
-	Label:	"&Edit"
-)
-
-(Choice.743
-	Help:	"Cuts the active themes to the clipboard"
-	HelpTopic:	"Cut_Themes"
-	Update:	"View.ActiveDeletableThemesUpdate"
-	Label:	"Cut T&hemes"
-	Click:	"View.CutThemes"
-	Shortcut:	"Keys.None"
-)
-
-(Choice.744
-	Help:	"Copies the active themes to the clipboard"
-	HelpTopic:	"Copy_Themes"
-	Update:	"View.ActiveThemesUpdate"
-	Label:	"Cop&y Themes"
-	Click:	"View.CopyThemes"
-	Shortcut:	"Keys.None"
-)
-
-(Choice.745
-	Help:	"Removes the active themes from the view"
-	HelpTopic:	"Delete_Themes"
-	Update:	"View.ActiveDeletableThemesUpdate"
-	Label:	"De&lete Themes"
-	Click:	"View.DeleteThemes"
-	Shortcut:	"Keys.None"
-)
-
-(Space.746
+	Child:	762
+	Label:	"&File"
 )
 
 (Choice.747
-	Disabled:	1
-	Help:	"Undo the last edit to graphics on a view"
-	HelpTopic:	"Undo_Graphic_Edit_on_a_view"
-	Update:	"View.UndoEditUpdate"
-	Label:	"&Undo Graphic Edit"
-	Click:	"View.UndoEdit"
-	Shortcut:	"Keys.Ctrl+Z"
+	Help:	"Closes the active component"
+	HelpTopic:	"Close"
+	Label:	"&Close"
+	Click:	"Project.CloseDoc"
+	Shortcut:	"Keys.None"
 )
 
 (Choice.748
-	Disabled:	1
-	Invisible:	1
-	Help:	"Redo the last edit operation on a theme that was undone"
-	HelpTopic:	"Redo_Feature_Edit_on_a_view"
-	Update:	"View.RedoEditUpdate"
-	Label:	"&Redo Feature Edit"
-	Click:	"View.RedoEdit"
-	Shortcut:	"Keys.Ctrl+Y"
+	Help:	"Closes all components"
+	HelpTopic:	"Close_All"
+	Label:	"Close &All"
+	Click:	"Project.CloseAll"
+	Shortcut:	"Keys.None"
 )
 
 (Space.749
 )
 
 (Choice.750
-	Disabled:	1
-	Help:	"Cuts the selected graphics to the clipboard"
-	HelpTopic:	"Cut_Graphics"
-	Update:	"View.CutUpdate"
-	Label:	"Cu&t Graphics"
-	Click:	"View.CutGraphics"
-	Shortcut:	"Keys.Ctrl+X"
+	Help:	"Allows you to specify the current working directory"
+	HelpTopic:	"Set_Working_Directory"
+	Label:	"Set &Working Directory..."
+	Click:	"Project.SetProjectWorkDir"
+	Shortcut:	"Keys.None"
 )
 
 (Choice.751
-	Disabled:	1
-	Help:	"Copies the selected graphics to the clipboard"
-	HelpTopic:	"Copy_Graphics"
-	Update:	"View.CopyUpdate"
-	Label:	"&Copy Graphics"
-	Click:	"View.CopyGraphics"
-	Shortcut:	"Keys.Ctrl+C"
+	Help:	"Saves the current project"
+	HelpTopic:	"Save_Project"
+	Label:	"&Save Project"
+	Click:	"Project.Save"
+	Shortcut:	"Keys.Ctrl+S"
 )
 
 (Choice.752
-	Disabled:	1
-	Help:	"Removes the selected graphics from the view"
-	HelpTopic:	"Delete_Graphics"
-	Update:	"View.DeleteUpdate"
-	Label:	"&Delete Graphics"
-	Click:	"View.DeleteGraphics"
-	Shortcut:	"Keys.Del"
+	Help:	"Saves the current project with a new name"
+	HelpTopic:	"Save_Project_As"
+	Label:	"Save Project As..."
+	Click:	"Project.SaveAs"
+	Shortcut:	"Keys.None"
 )
 
 (Space.753
 )
 
 (Choice.754
-	Disabled:	1
-	Help:	"Combines the selected polygons"
-	HelpTopic:	"Combine_Graphics"
-	Update:	"View.CombineUpdate"
-	Label:	"Com&bine Graphics"
-	Click:	"View.CombineGraphics"
+	Help:	"Displays the Extensions dialog"
+	HelpTopic:	"Extensions"
+	Label:	"Extensions..."
+	Click:	"Appl.GetExtensionWin"
 	Shortcut:	"Keys.None"
 )
 
-(Choice.755
-	Disabled:	1
-	Help:	"Unions the selected graphics to create a new graphic"
-	HelpTopic:	"Union_Graphics"
-	Update:	"View.UnionUpdate"
-	Label:	"U&nion Graphics"
-	Click:	"View.UnionGraphics"
-	Shortcut:	"Keys.None"
+(Space.755
 )
 
 (Choice.756
-	Disabled:	1
-	Help:	"Subtracts one selected polygon from the other selected polygon"
-	HelpTopic:	"Subtract_Graphics"
-	Update:	"View.SubtractUpdate"
-	Label:	"&Subtract Graphics"
-	Click:	"View.SubtractGraphics"
+	Help:	"Prints the view"
+	HelpTopic:	"Print"
+	Label:	"&Print..."
+	Click:	"View.Print"
 	Shortcut:	"Keys.None"
 )
 
 (Choice.757
-	Disabled:	1
-	Help:	"Creates a new polygon from the area  of overlap between the selected polygons"
-	HelpTopic:	"Intersect_Graphics"
-	Update:	"View.IntersectUpdate"
-	Label:	"&Intersect Graphics"
-	Click:	"View.IntersectGraphics"
+	Help:	"Edits the printer and the printing options"
+	HelpTopic:	"Print_Setup"
+	Label:	"P&rint Setup..."
+	Click:	"Project.PrintSetup"
 	Shortcut:	"Keys.None"
 )
 
-(Space.758
-)
-
-(Choice.759
-	Disabled:	1
-	Help:	"Inserts the contents of the clipboard"
-	HelpTopic:	"Paste"
-	Update:	"View.PasteUpdate"
-	Label:	"&Paste"
-	Click:	"View.Paste"
-	Shortcut:	"Keys.Ctrl+V"
-)
-
-(Space.760
-)
-
-(Choice.761
-	Disabled:	1
-	Help:	"Selects all graphics in the view"
-	HelpTopic:	"Select_All_Graphics"
-	Update:	"View.HasGraphicsUpdate"
-	Label:	"Select &All Graphics"
-	Click:	"Graphic.SelectAll"
+(Choice.758
+	Help:	"Exports the view"
+	HelpTopic:	"Export"
+	Update:	"View.HasThemesUpdate"
+	Label:	"&Export..."
+	Click:	"View.ExportDisp"
 	Shortcut:	"Keys.None"
 )
 
-(PMenu.762
-	InternalName:	"View"
-	Child:	763
+(Space.759
+)
+
+(Choice.760
+	Help:	"Displays the dialog box to delete, edit, and copy data sources"
+	HelpTopic:	"Manage_Sources"
+	Label:	"&Manage Data Sources..."
+	Click:	"View.ManageSources"
+	Shortcut:	"Keys.None"
+)
+
+(Space.761
+)
+
+(Choice.762
+	Help:	"Exits ArcView"
+	HelpTopic:	"Exit"
+	Label:	"E&xit"
+	Click:	"Project.Exit"
+	Shortcut:	"Keys.None"
+)
+
+(PMenu.763
+	InternalName:	"Edit"
 	Child:	764
 	Child:	765
 	Child:	766
@@ -7290,181 +7264,166 @@ alog entfernen\nviewGUI.GetButtonBar.remove(viewGUI.GetButtonBar.findbyscript( \
 	Child:	780
 	Child:	781
 	Child:	782
-	Child:	783
-	Child:	784
-	Label:	"&View"
+	Label:	"&Edit"
 )
 
-(Choice.763
-	Help:	"Displays the dialog box to edit properties of the view"
-	HelpTopic:	"View_Properties"
-	Label:	"&Properties..."
-	Click:	"View.Properties"
+(Choice.764
+	Help:	"Cuts the active themes to the clipboard"
+	HelpTopic:	"Cut_Themes"
+	Update:	"View.ActiveDeletableThemesUpdate"
+	Label:	"Cut T&hemes"
+	Click:	"View.CutThemes"
 	Shortcut:	"Keys.None"
-)
-
-(Space.764
 )
 
 (Choice.765
-	Help:	"Inserts themes into the view"
-	HelpTopic:	"Add_Theme"
-	Label:	"&Add Theme..."
-	Click:	"View.Add"
-	Shortcut:	"Keys.Ctrl+T"
+	Help:	"Copies the active themes to the clipboard"
+	HelpTopic:	"Copy_Themes"
+	Update:	"View.ActiveThemesUpdate"
+	Label:	"Cop&y Themes"
+	Click:	"View.CopyThemes"
+	Shortcut:	"Keys.None"
 )
 
 (Choice.766
-	Disabled:	1
-	Help:	"Displays a dialog box to create a geocoded theme"
-	HelpTopic:	"Geocode_Addresses"
-	Update:	"View.GeocodeUpdate"
-	Label:	"&Geocode Addresses..."
-	Click:	"View.Geocode"
+	Help:	"Removes the active themes from the view"
+	HelpTopic:	"Delete_Themes"
+	Update:	"View.ActiveDeletableThemesUpdate"
+	Label:	"De&lete Themes"
+	Click:	"View.DeleteThemes"
 	Shortcut:	"Keys.None"
 )
 
-(Choice.767
-	Help:	"Displays a dialog box to create an XY or dynamic segmentation event-based theme "
-	HelpTopic:	"Add_Event_Theme"
-	Update:	"View.AddEventUpdate"
-	Label:	"Add &Event Theme..."
-	Click:	"View.AddEvent"
-	Shortcut:	"Keys.None"
+(Space.767
 )
 
 (Choice.768
-	Help:	"Creates a new theme"
-	HelpTopic:	"New_Theme"
-	Label:	"&New Theme..."
-	Click:	"View.NewTheme"
-	Shortcut:	"Keys.None"
+	Disabled:	1
+	Help:	"Undo the last edit to graphics on a view"
+	HelpTopic:	"Undo_Graphic_Edit_on_a_view"
+	Update:	"View.UndoEditUpdate"
+	Label:	"&Undo Graphic Edit"
+	Click:	"View.UndoEdit"
+	Shortcut:	"Keys.Ctrl+Z"
 )
 
 (Choice.769
-	Help:	"Makes all themes visible"
-	HelpTopic:	"Themes_On_Themes_Off"
-	Update:	"View.HasThemesUpdate"
-	Label:	"&Themes On"
-	Click:	"View.ThemesOn"
-	Shortcut:	"Keys.None"
+	Disabled:	1
+	Invisible:	1
+	Help:	"Redo the last edit operation on a theme that was undone"
+	HelpTopic:	"Redo_Feature_Edit_on_a_view"
+	Update:	"View.RedoEditUpdate"
+	Label:	"&Redo Feature Edit"
+	Click:	"View.RedoEdit"
+	Shortcut:	"Keys.Ctrl+Y"
 )
 
-(Choice.770
-	Help:	"Makes all themes invisible"
-	HelpTopic:	"Themes_On_Themes_Off"
-	Update:	"View.HasThemesUpdate"
-	Label:	"T&hemes Off"
-	Click:	"View.ThemesOff"
-	Shortcut:	"Keys.None"
+(Space.770
 )
 
-(Space.771
+(Choice.771
+	Disabled:	1
+	Help:	"Cuts the selected graphics to the clipboard"
+	HelpTopic:	"Cut_Graphics"
+	Update:	"View.CutUpdate"
+	Label:	"Cu&t Graphics"
+	Click:	"View.CutGraphics"
+	Shortcut:	"Keys.Ctrl+X"
 )
 
 (Choice.772
-	Help:	"Create a Layout from the View"
-	HelpTopic:	"Layout_menu_choice"
-	Update:	"View.HasThemesUpdate"
-	Label:	"La&yout..."
-	Click:	"View.Layout"
+	Disabled:	1
+	Help:	"Copies the selected graphics to the clipboard"
+	HelpTopic:	"Copy_Graphics"
+	Update:	"View.CopyUpdate"
+	Label:	"&Copy Graphics"
+	Click:	"View.CopyGraphics"
+	Shortcut:	"Keys.Ctrl+C"
+)
+
+(Choice.773
+	Disabled:	1
+	Help:	"Removes the selected graphics from the view"
+	HelpTopic:	"Delete_Graphics"
+	Update:	"View.DeleteUpdate"
+	Label:	"&Delete Graphics"
+	Click:	"View.DeleteGraphics"
+	Shortcut:	"Keys.Del"
+)
+
+(Space.774
+)
+
+(Choice.775
+	Disabled:	1
+	Help:	"Combines the selected polygons"
+	HelpTopic:	"Combine_Graphics"
+	Update:	"View.CombineUpdate"
+	Label:	"Com&bine Graphics"
+	Click:	"View.CombineGraphics"
 	Shortcut:	"Keys.None"
-)
-
-(Space.773
-)
-
-(Choice.774
-	Help:	"Shows a dialog where you can change the style of the TOC"
-	HelpTopic:	"TOC_Defaults"
-	Update:	"TocDefs.ShowUpdate"
-	Label:	"TOC Style..."
-	Click:	"TocDefs.Show"
-	Shortcut:	"Keys.None"
-)
-
-(Space.775
 )
 
 (Choice.776
-	Help:	"Zooms to the extent of all themes"
-	HelpTopic:	"Zoom_to_Full_Extent"
-	Update:	"View.HasDataUpdate"
-	Label:	"Full E&xtent"
-	Click:	"View.ZoomFullExtent"
+	Disabled:	1
+	Help:	"Unions the selected graphics to create a new graphic"
+	HelpTopic:	"Union_Graphics"
+	Update:	"View.UnionUpdate"
+	Label:	"U&nion Graphics"
+	Click:	"View.UnionGraphics"
 	Shortcut:	"Keys.None"
 )
 
 (Choice.777
-	Help:	"Zooms in on the center of the display"
-	HelpTopic:	"Zoom_In"
-	Update:	"View.HasDataUpdate"
-	Label:	"Zoom &In"
-	Click:	"View.ZoomIn"
+	Disabled:	1
+	Help:	"Subtracts one selected polygon from the other selected polygon"
+	HelpTopic:	"Subtract_Graphics"
+	Update:	"View.SubtractUpdate"
+	Label:	"&Subtract Graphics"
+	Click:	"View.SubtractGraphics"
 	Shortcut:	"Keys.None"
 )
 
 (Choice.778
-	Help:	"Zooms out from the center of the display"
-	HelpTopic:	"Zoom_Out"
-	Update:	"View.HasDataUpdate"
-	Label:	"Zoom &Out"
-	Click:	"View.ZoomOut"
+	Disabled:	1
+	Help:	"Creates a new polygon from the area  of overlap between the selected polygons"
+	HelpTopic:	"Intersect_Graphics"
+	Update:	"View.IntersectUpdate"
+	Label:	"&Intersect Graphics"
+	Click:	"View.IntersectGraphics"
 	Shortcut:	"Keys.None"
 )
 
-(Choice.779
-	Help:	"Zooms to the extent of active themes"
-	HelpTopic:	"Zoom_to_Active_Theme"
-	Update:	"View.ActiveThemesUpdate"
-	Label:	"&Zoom To Themes"
-	Click:	"View.ZoomToThemes"
-	Shortcut:	"Keys.None"
+(Space.779
 )
 
 (Choice.780
-	Help:	"Zooms to the extent of the selected features"
-	HelpTopic:	"Zoom_to_Selected"
-	Update:	"View.SelectableThemesUpdate"
-	Label:	"Zoom To &Selected"
-	Click:	"View.ZoomToSelected"
-	Shortcut:	"Keys.None"
-)
-
-(Choice.781
 	Disabled:	1
-	Help:	"Goes back to the previous extent you were viewing"
-	HelpTopic:	"Zoom_Previous"
-	Update:	"View.UndoZoomUpdate"
-	Label:	"Zoom Pre&vious"
-	Click:	"View.UndoZoom"
-	Shortcut:	"Keys.None"
+	Help:	"Inserts the contents of the clipboard"
+	HelpTopic:	"Paste"
+	Update:	"View.PasteUpdate"
+	Label:	"&Paste"
+	Click:	"View.Paste"
+	Shortcut:	"Keys.Ctrl+V"
 )
 
-(Space.782
+(Space.781
 )
 
-(Choice.783
-	Help:	"Finds features in the active themes using the text you enter"
-	HelpTopic:	"Find"
-	Update:	"View.TabularThemesUpdate"
-	Label:	"&Find..."
-	Click:	"View.Find"
-	Shortcut:	"Keys.Ctrl+F"
-)
-
-(Choice.784
+(Choice.782
 	Disabled:	1
-	Help:	"Locates an address in the active, matchable theme"
-	HelpTopic:	"Locate_Address"
-	Update:	"View.LocateUpdate"
-	Label:	"&Locate Address..."
-	Click:	"View.Locate"
+	Help:	"Selects all graphics in the view"
+	HelpTopic:	"Select_All_Graphics"
+	Update:	"View.HasGraphicsUpdate"
+	Label:	"Select &All Graphics"
+	Click:	"Graphic.SelectAll"
 	Shortcut:	"Keys.None"
 )
 
-(PMenu.785
-	InternalName:	"Theme"
+(PMenu.783
+	InternalName:	"View"
+	Child:	784
+	Child:	785
 	Child:	786
 	Child:	787
 	Child:	788
@@ -7485,58 +7444,70 @@ alog entfernen\nviewGUI.GetButtonBar.remove(viewGUI.GetButtonBar.findbyscript( \
 	Child:	803
 	Child:	804
 	Child:	805
-	Child:	806
-	Child:	807
-	Label:	"&Theme"
+	Label:	"&View"
 )
 
-(Choice.786
-	Help:	"Displays the dialog box to edit properties of the active theme"
-	HelpTopic:	"Theme_Properties"
-	Update:	"View.ActiveThemesUpdate"
+(Choice.784
+	Help:	"Displays the dialog box to edit properties of the view"
+	HelpTopic:	"View_Properties"
 	Label:	"&Properties..."
-	Click:	"View.ThemeProperties"
+	Click:	"View.Properties"
 	Shortcut:	"Keys.None"
 )
 
-(Space.787
+(Space.785
+)
+
+(Choice.786
+	Help:	"Inserts themes into the view"
+	HelpTopic:	"Add_Theme"
+	Label:	"&Add Theme..."
+	Click:	"View.Add"
+	Shortcut:	"Keys.Ctrl+T"
+)
+
+(Choice.787
+	Disabled:	1
+	Help:	"Displays a dialog box to create a geocoded theme"
+	HelpTopic:	"Geocode_Addresses"
+	Update:	"View.GeocodeUpdate"
+	Label:	"&Geocode Addresses..."
+	Click:	"View.Geocode"
+	Shortcut:	"Keys.None"
 )
 
 (Choice.788
-	Help:	"Starts or stops editing of shapefile"
-	HelpTopic:	"Start_Stop_Editing_in_a_view"
-	Update:	"View.ToggleEditingUpdate"
-	Label:	"Start &Editing"
-	Click:	"View.ToggleEditing"
+	Help:	"Displays a dialog box to create an XY or dynamic segmentation event-based theme "
+	HelpTopic:	"Add_Event_Theme"
+	Update:	"View.AddEventUpdate"
+	Label:	"Add &Event Theme..."
+	Click:	"View.AddEvent"
 	Shortcut:	"Keys.None"
 )
 
 (Choice.789
-	Disabled:	1
-	Help:	"Save edits to the source shapefile"
-	HelpTopic:	"Save_edits_theme"
-	Update:	"View.SaveEditsUpdate"
-	Label:	"Save Ed&its"
-	Click:	"View.SaveEdits"
+	Help:	"Creates a new theme"
+	HelpTopic:	"New_Theme"
+	Label:	"&New Theme..."
+	Click:	"View.NewTheme"
 	Shortcut:	"Keys.None"
 )
 
 (Choice.790
-	Disabled:	1
-	Help:	"Saves edits to a new shapefile"
-	HelpTopic:	"Save_edits_as_theme"
-	Update:	"View.SaveEditsUpdate"
-	Label:	"Save E&dits As..."
-	Click:	"View.SaveEditsAs"
+	Help:	"Makes all themes visible"
+	HelpTopic:	"Themes_On_Themes_Off"
+	Update:	"View.HasThemesUpdate"
+	Label:	"&Themes On"
+	Click:	"View.ThemesOn"
 	Shortcut:	"Keys.None"
 )
 
 (Choice.791
-	Help:	"Converts a theme to a shapefile"
-	HelpTopic:	"Convert_to_Shapefile"
-	Update:	"View.ExportUpdate"
-	Label:	"Convert to &Shapefile..."
-	Click:	"View.Export"
+	Help:	"Makes all themes invisible"
+	HelpTopic:	"Themes_On_Themes_Off"
+	Update:	"View.HasThemesUpdate"
+	Label:	"T&hemes Off"
+	Click:	"View.ThemesOff"
 	Shortcut:	"Keys.None"
 )
 
@@ -7544,129 +7515,109 @@ alog entfernen\nviewGUI.GetButtonBar.remove(viewGUI.GetButtonBar.findbyscript( \
 )
 
 (Choice.793
-	Help:	"Displays the legends of the active themes"
-	HelpTopic:	"Edit_Legend"
-	Update:	"View.ActiveThemesUpdate"
-	Label:	"Edit &Legend..."
-	Click:	"View.EditLegendClick"
+	Help:	"Create a Layout from the View"
+	HelpTopic:	"Layout_menu_choice"
+	Update:	"View.HasThemesUpdate"
+	Label:	"La&yout..."
+	Click:	"View.Layout"
 	Shortcut:	"Keys.None"
 )
 
-(Choice.794
-	Help:	"Shows or hides the active themes' legends"
-	HelpTopic:	"Hide_show_Legend"
-	Update:	"View.ActiveThemesUpdate"
-	Label:	"&Hide/Show Legend"
-	Click:	"View.ToggleLegend"
+(Space.794
+)
+
+(Choice.795
+	Help:	"Shows a dialog where you can change the style of the TOC"
+	HelpTopic:	"TOC_Defaults"
+	Update:	"TocDefs.ShowUpdate"
+	Label:	"TOC Style..."
+	Click:	"TocDefs.Show"
 	Shortcut:	"Keys.None"
 )
 
-(Space.795
+(Space.796
 )
 
-(Choice.796
-	Disabled:	1
-	Help:	"Displays the Re-match dialog for re-matching addresses"
-	HelpTopic:	"Re_match_Addresses"
-	Update:	"View.EditMatchUpdate"
-	Label:	"&Re-match Addresses..."
-	Click:	"View.EditMatch"
+(Choice.797
+	Help:	"Zooms to the extent of all themes"
+	HelpTopic:	"Zoom_to_Full_Extent"
+	Update:	"View.HasDataUpdate"
+	Label:	"Full E&xtent"
+	Click:	"View.ZoomFullExtent"
 	Shortcut:	"Keys.None"
-)
-
-(Space.797
 )
 
 (Choice.798
-	Help:	"Labels features in active, visible themes"
-	HelpTopic:	"Auto_label"
-	Update:	"View.LabelThemesUpdate"
-	Label:	"&Auto-label..."
-	Click:	"View.LabelThemes"
-	Shortcut:	"Keys.Ctrl+L"
+	Help:	"Zooms in on the center of the display"
+	HelpTopic:	"Zoom_In"
+	Update:	"View.HasDataUpdate"
+	Label:	"Zoom &In"
+	Click:	"View.ZoomIn"
+	Shortcut:	"Keys.None"
 )
 
 (Choice.799
-	Disabled:	1
-	Help:	"Removes any labels from active themes"
-	HelpTopic:	"Remove_Labels"
-	Update:	"View.RemoveThemeLabelsUpdate"
-	Label:	"Rem&ove Labels"
-	Click:	"View.RemoveThemeLabels"
-	Shortcut:	"Keys.Ctrl+R"
+	Help:	"Zooms out from the center of the display"
+	HelpTopic:	"Zoom_Out"
+	Update:	"View.HasDataUpdate"
+	Label:	"Zoom &Out"
+	Click:	"View.ZoomOut"
+	Shortcut:	"Keys.None"
 )
 
 (Choice.800
-	Disabled:	1
-	Help:	"Removes the overlapping labels from active themes, if they are still green."
-	HelpTopic:	"Remove_Overlapping_Labels"
-	Update:	"View.RemoveOverlapThemeLabelsUpdate"
-	Label:	"Remove Overlappi&ng Labels"
-	Click:	"View.RemoveOverlapThemeLabels"
+	Help:	"Zooms to the extent of active themes"
+	HelpTopic:	"Zoom_to_Active_Theme"
+	Update:	"View.ActiveThemesUpdate"
+	Label:	"&Zoom To Themes"
+	Click:	"View.ZoomToThemes"
 	Shortcut:	"Keys.None"
 )
 
 (Choice.801
-	Disabled:	1
-	Help:	"Converts selected overlapping labels to symbol of selected good label"
-	HelpTopic:	"Convert_Overlapping_Labels"
-	Update:	"View.ConvertOverlapLabelsUpdate"
-	Label:	"&Convert Overlapping Labels"
-	Click:	"View.ConvertOverlapLabels"
-	Shortcut:	"Keys.Ctrl+O"
-)
-
-(Space.802
-)
-
-(Choice.803
-	Help:	"Opens the tables of the active themes"
-	HelpTopic:	"Open_Theme_Table"
-	Update:	"View.TabularThemesUpdate"
-	Label:	"&Table..."
-	Click:	"View.ShowTable"
+	Help:	"Zooms to the extent of the selected features"
+	HelpTopic:	"Zoom_to_Selected"
+	Update:	"View.SelectableThemesUpdate"
+	Label:	"Zoom To &Selected"
+	Click:	"View.ZoomToSelected"
 	Shortcut:	"Keys.None"
+)
+
+(Choice.802
+	Help:	"Goes back to the previous extent you were viewing"
+	HelpTopic:	"Zoom_Previous"
+	Update:	"View.UndoZoomUpdate"
+	Label:	"Zoom Pre&vious"
+	Click:	"View.UndoZoom"
+	Shortcut:	"Keys.None"
+)
+
+(Space.803
 )
 
 (Choice.804
-	Help:	"Displays the Query Builder to select features with a logical expression"
-	HelpTopic:	"Query_Builder"
-	Update:	"View.AttributeThemesUpdate"
-	Label:	"&Query..."
-	Click:	"View.Query"
-	Shortcut:	"Keys.Ctrl+Q"
+	Help:	"Finds features in the active themes using the text you enter"
+	HelpTopic:	"Find"
+	Update:	"View.TabularThemesUpdate"
+	Label:	"&Find..."
+	Click:	"View.Find"
+	Shortcut:	"Keys.Ctrl+F"
 )
 
 (Choice.805
-	Help:	"Selects features in the active themes using another theme's features"
-	HelpTopic:	"Select_By_Theme"
-	Update:	"View.SelectableThemesUpdate"
-	Label:	"Select &By Theme..."
-	Click:	"View.SelectByTheme"
-	Shortcut:	"Keys.None"
-)
-
-(Choice.806
 	Disabled:	1
-	Help:	"Creates buffers around features"
-	HelpTopic:	"Create_Buffer_Choice"
-	Update:	"WizardBuffer.OpenDialogUpdate"
-	Label:	"Create Buffers..."
-	Click:	"WizardBuffer.OpenDialog"
+	Help:	"Locates an address in the active, matchable theme"
+	HelpTopic:	"Locate_Address"
+	Update:	"View.LocateUpdate"
+	Label:	"&Locate Address..."
+	Click:	"View.Locate"
 	Shortcut:	"Keys.None"
 )
 
-(Choice.807
-	Help:	"Unselects the selected features of all active themes"
-	HelpTopic:	"Clear_Selected_Features"
-	Update:	"View.AttributeThemesUpdate"
-	Label:	"Clear Selected &Features"
-	Click:	"View.ClearSelect"
-	Shortcut:	"Keys.None"
-)
-
-(PMenu.808
-	InternalName:	"Graphics"
+(PMenu.806
+	InternalName:	"Theme"
+	Child:	807
+	Child:	808
 	Child:	809
 	Child:	810
 	Child:	811
@@ -7676,16 +7627,216 @@ alog entfernen\nviewGUI.GetButtonBar.remove(viewGUI.GetButtonBar.findbyscript( \
 	Child:	815
 	Child:	816
 	Child:	817
+	Child:	818
+	Child:	819
 	Child:	820
 	Child:	821
 	Child:	822
 	Child:	823
 	Child:	824
 	Child:	825
-	Label:	"&Graphics"
+	Child:	826
+	Child:	827
+	Child:	828
+	Label:	"&Theme"
+)
+
+(Choice.807
+	Help:	"Displays the dialog box to edit properties of the active theme"
+	HelpTopic:	"Theme_Properties"
+	Update:	"View.ActiveThemesUpdate"
+	Label:	"&Properties..."
+	Click:	"View.ThemeProperties"
+	Shortcut:	"Keys.None"
+)
+
+(Space.808
 )
 
 (Choice.809
+	Help:	"Starts or stops editing of shapefile"
+	HelpTopic:	"Start_Stop_Editing_in_a_view"
+	Update:	"View.ToggleEditingUpdate"
+	Label:	"Start &Editing"
+	Click:	"View.ToggleEditing"
+	Shortcut:	"Keys.None"
+)
+
+(Choice.810
+	Disabled:	1
+	Help:	"Save edits to the source shapefile"
+	HelpTopic:	"Save_edits_theme"
+	Update:	"View.SaveEditsUpdate"
+	Label:	"Save Ed&its"
+	Click:	"View.SaveEdits"
+	Shortcut:	"Keys.None"
+)
+
+(Choice.811
+	Disabled:	1
+	Help:	"Saves edits to a new shapefile"
+	HelpTopic:	"Save_edits_as_theme"
+	Update:	"View.SaveEditsUpdate"
+	Label:	"Save E&dits As..."
+	Click:	"View.SaveEditsAs"
+	Shortcut:	"Keys.None"
+)
+
+(Choice.812
+	Help:	"Converts a theme to a shapefile"
+	HelpTopic:	"Convert_to_Shapefile"
+	Update:	"View.ExportUpdate"
+	Label:	"Convert to &Shapefile..."
+	Click:	"View.Export"
+	Shortcut:	"Keys.None"
+)
+
+(Space.813
+)
+
+(Choice.814
+	Help:	"Displays the legends of the active themes"
+	HelpTopic:	"Edit_Legend"
+	Update:	"View.ActiveThemesUpdate"
+	Label:	"Edit &Legend..."
+	Click:	"View.EditLegendClick"
+	Shortcut:	"Keys.None"
+)
+
+(Choice.815
+	Help:	"Shows or hides the active themes' legends"
+	HelpTopic:	"Hide_show_Legend"
+	Update:	"View.ActiveThemesUpdate"
+	Label:	"&Hide/Show Legend"
+	Click:	"View.ToggleLegend"
+	Shortcut:	"Keys.None"
+)
+
+(Space.816
+)
+
+(Choice.817
+	Disabled:	1
+	Help:	"Displays the Re-match dialog for re-matching addresses"
+	HelpTopic:	"Re_match_Addresses"
+	Update:	"View.EditMatchUpdate"
+	Label:	"&Re-match Addresses..."
+	Click:	"View.EditMatch"
+	Shortcut:	"Keys.None"
+)
+
+(Space.818
+)
+
+(Choice.819
+	Help:	"Labels features in active, visible themes"
+	HelpTopic:	"Auto_label"
+	Update:	"View.LabelThemesUpdate"
+	Label:	"&Auto-label..."
+	Click:	"View.LabelThemes"
+	Shortcut:	"Keys.Ctrl+L"
+)
+
+(Choice.820
+	Disabled:	1
+	Help:	"Removes any labels from active themes"
+	HelpTopic:	"Remove_Labels"
+	Update:	"View.RemoveThemeLabelsUpdate"
+	Label:	"Rem&ove Labels"
+	Click:	"View.RemoveThemeLabels"
+	Shortcut:	"Keys.Ctrl+R"
+)
+
+(Choice.821
+	Disabled:	1
+	Help:	"Removes the overlapping labels from active themes, if they are still green."
+	HelpTopic:	"Remove_Overlapping_Labels"
+	Update:	"View.RemoveOverlapThemeLabelsUpdate"
+	Label:	"Remove Overlappi&ng Labels"
+	Click:	"View.RemoveOverlapThemeLabels"
+	Shortcut:	"Keys.None"
+)
+
+(Choice.822
+	Disabled:	1
+	Help:	"Converts selected overlapping labels to symbol of selected good label"
+	HelpTopic:	"Convert_Overlapping_Labels"
+	Update:	"View.ConvertOverlapLabelsUpdate"
+	Label:	"&Convert Overlapping Labels"
+	Click:	"View.ConvertOverlapLabels"
+	Shortcut:	"Keys.Ctrl+O"
+)
+
+(Space.823
+)
+
+(Choice.824
+	Help:	"Opens the tables of the active themes"
+	HelpTopic:	"Open_Theme_Table"
+	Update:	"View.TabularThemesUpdate"
+	Label:	"&Table..."
+	Click:	"View.ShowTable"
+	Shortcut:	"Keys.None"
+)
+
+(Choice.825
+	Help:	"Displays the Query Builder to select features with a logical expression"
+	HelpTopic:	"Query_Builder"
+	Update:	"View.AttributeThemesUpdate"
+	Label:	"&Query..."
+	Click:	"View.Query"
+	Shortcut:	"Keys.Ctrl+Q"
+)
+
+(Choice.826
+	Help:	"Selects features in the active themes using another theme's features"
+	HelpTopic:	"Select_By_Theme"
+	Update:	"View.SelectableThemesUpdate"
+	Label:	"Select &By Theme..."
+	Click:	"View.SelectByTheme"
+	Shortcut:	"Keys.None"
+)
+
+(Choice.827
+	Disabled:	1
+	Help:	"Creates buffers around features"
+	HelpTopic:	"Create_Buffer_Choice"
+	Update:	"WizardBuffer.OpenDialogUpdate"
+	Label:	"Create Buffers..."
+	Click:	"WizardBuffer.OpenDialog"
+	Shortcut:	"Keys.None"
+)
+
+(Choice.828
+	Help:	"Unselects the selected features of all active themes"
+	HelpTopic:	"Clear_Selected_Features"
+	Update:	"View.AttributeThemesUpdate"
+	Label:	"Clear Selected &Features"
+	Click:	"View.ClearSelect"
+	Shortcut:	"Keys.None"
+)
+
+(PMenu.829
+	InternalName:	"Graphics"
+	Child:	830
+	Child:	831
+	Child:	832
+	Child:	833
+	Child:	834
+	Child:	835
+	Child:	836
+	Child:	837
+	Child:	838
+	Child:	841
+	Child:	842
+	Child:	843
+	Child:	844
+	Child:	845
+	Child:	846
+	Label:	"&Graphics"
+)
+
+(Choice.830
 	Disabled:	1
 	Help:	"Displays the property editor for the selected graphic"
 	HelpTopic:	"Graphic_Properties"
@@ -7695,10 +7846,10 @@ alog entfernen\nviewGUI.GetButtonBar.remove(viewGUI.GetButtonBar.findbyscript( \
 	Shortcut:	"Keys.None"
 )
 
-(Space.810
+(Space.831
 )
 
-(Choice.811
+(Choice.832
 	Help:	"Shows a dialog where you can set the default values for the label and text tools"
 	HelpTopic:	"Default_settings_for_text_and_label_tools"
 	Label:	"&Text and Label Defaults..."
@@ -7706,10 +7857,10 @@ alog entfernen\nviewGUI.GetButtonBar.remove(viewGUI.GetButtonBar.findbyscript( \
 	Shortcut:	"Keys.None"
 )
 
-(Space.812
+(Space.833
 )
 
-(Choice.813
+(Choice.834
 	Disabled:	1
 	Help:	"Displays a dialog box to adjust size and position of selected graphic"
 	HelpTopic:	"Size_and_Position"
@@ -7719,7 +7870,7 @@ alog entfernen\nviewGUI.GetButtonBar.remove(viewGUI.GetButtonBar.findbyscript( \
 	Shortcut:	"Keys.None"
 )
 
-(Choice.814
+(Choice.835
 	Disabled:	1
 	Help:	"Aligns the selected graphics"
 	HelpTopic:	"Align"
@@ -7729,10 +7880,10 @@ alog entfernen\nviewGUI.GetButtonBar.remove(viewGUI.GetButtonBar.findbyscript( \
 	Shortcut:	"Keys.Ctrl+A"
 )
 
-(Space.815
+(Space.836
 )
 
-(Choice.816
+(Choice.837
 	Disabled:	1
 	Help:	"Moves selected graphics in front of other graphics"
 	HelpTopic:	"Bring_to_Front_on_a_view"
@@ -7742,7 +7893,7 @@ alog entfernen\nviewGUI.GetButtonBar.remove(viewGUI.GetButtonBar.findbyscript( \
 	Shortcut:	"Keys.None"
 )
 
-(Choice.817
+(Choice.838
 	Disabled:	1
 	Help:	"Moves selected graphics behind other graphics"
 	HelpTopic:	"Send_to_Back_on_a_view"
@@ -7752,7 +7903,7 @@ alog entfernen\nviewGUI.GetButtonBar.remove(viewGUI.GetButtonBar.findbyscript( \
 	Shortcut:	"Keys.None"
 )
 
-(Choice.820
+(Choice.841
 	Disabled:	1
 	Help:	"Groups selected graphics"
 	HelpTopic:	"Group_on_a_view"
@@ -7762,7 +7913,7 @@ alog entfernen\nviewGUI.GetButtonBar.remove(viewGUI.GetButtonBar.findbyscript( \
 	Shortcut:	"Keys.Ctrl+G"
 )
 
-(Choice.821
+(Choice.842
 	Disabled:	1
 	Help:	"Ungroups selected graphics"
 	HelpTopic:	"Ungroup_on_a_view"
@@ -7772,10 +7923,10 @@ alog entfernen\nviewGUI.GetButtonBar.remove(viewGUI.GetButtonBar.findbyscript( \
 	Shortcut:	"Keys.Ctrl+U"
 )
 
-(Space.822
+(Space.843
 )
 
-(Choice.823
+(Choice.844
 	Disabled:	1
 	Help:	"Associates selected graphics with active themes"
 	HelpTopic:	"Attach_Graphics"
@@ -7785,7 +7936,7 @@ alog entfernen\nviewGUI.GetButtonBar.remove(viewGUI.GetButtonBar.findbyscript( \
 	Shortcut:	"Keys.None"
 )
 
-(Choice.824
+(Choice.845
 	Disabled:	1
 	Help:	"Removes association between graphics and active themes"
 	HelpTopic:	"Detach_Graphics"
@@ -7795,24 +7946,24 @@ alog entfernen\nviewGUI.GetButtonBar.remove(viewGUI.GetButtonBar.findbyscript( \
 	Shortcut:	"Keys.None"
 )
 
-(Space.825
+(Space.846
 )
 
-(PMenu.826
+(PMenu.847
 	InternalName:	"Window"
-	Child:	827
-	Child:	828
-	Child:	829
-	Child:	830
-	Child:	831
-	Child:	833
-	Child:	835
-	Child:	836
-	Child:	837
+	Child:	848
+	Child:	849
+	Child:	850
+	Child:	851
+	Child:	852
+	Child:	854
+	Child:	856
+	Child:	857
+	Child:	858
 	Label:	"&Window"
 )
 
-(Choice.827
+(Choice.848
 	Help:	"Arranges windows as non-overlapping tiles"
 	HelpTopic:	"Tile"
 	Label:	"&Tile"
@@ -7820,7 +7971,7 @@ alog entfernen\nviewGUI.GetButtonBar.remove(viewGUI.GetButtonBar.findbyscript( \
 	Shortcut:	"Keys.None"
 )
 
-(Choice.828
+(Choice.849
 	Help:	"Arranges windows"
 	HelpTopic:	"Cascade"
 	Label:	"&Cascade"
@@ -7828,7 +7979,7 @@ alog entfernen\nviewGUI.GetButtonBar.remove(viewGUI.GetButtonBar.findbyscript( \
 	Shortcut:	"Keys.None"
 )
 
-(Choice.829
+(Choice.850
 	Help:	"Arranges iconified windows"
 	HelpTopic:	"Arrange_Icons"
 	Label:	"&Arrange Icons"
@@ -7836,10 +7987,10 @@ alog entfernen\nviewGUI.GetButtonBar.remove(viewGUI.GetButtonBar.findbyscript( \
 	Shortcut:	"Keys.None"
 )
 
-(Space.830
+(Space.851
 )
 
-(Choice.831
+(Choice.852
 	Help:	"Shows the symbol window"
 	HelpTopic:	"Show_Symbol_Window"
 	Label:	"Show Symbol Window..."
@@ -7847,46 +7998,46 @@ alog entfernen\nviewGUI.GetButtonBar.remove(viewGUI.GetButtonBar.findbyscript( \
 	Shortcut:	"Keys.Ctrl+P"
 )
 
-(Space.833
-	ObjectTag:	834
+(Space.854
+	ObjectTag:	855
 	Update:	"WindowMenuUpdate"
 )
 
-(AVStr.834
+(AVStr.855
 	S:	"editor.apr Editor View1"
 )
 
-(Choice.835
+(Choice.856
 	Help:	"Activates editor.apr"
 	Label:	"&1 editor.apr"
 	Click:	"WindowActivate"
 	Shortcut:	"Keys.None"
 )
 
-(Choice.836
+(Choice.857
 	Help:	"Activates Editor"
 	Label:	"&2 Editor"
 	Click:	"WindowActivate"
 	Shortcut:	"Keys.None"
 )
 
-(Choice.837
+(Choice.858
 	Help:	"Activates View1"
 	Label:	"&3 View1"
 	Click:	"WindowActivate"
 	Shortcut:	"Keys.None"
 )
 
-(PMenu.838
+(PMenu.859
 	InternalName:	"Help"
-	Child:	839
-	Child:	840
-	Child:	841
-	Child:	842
+	Child:	860
+	Child:	861
+	Child:	862
+	Child:	863
 	Label:	"&Help"
 )
 
-(Choice.839
+(Choice.860
 	Help:	"Displays the dialog for browsing and searching ArcView's help system"
 	HelpTopic:	"Help_on_Help_Topics"
 	Label:	"Help &Topics..."
@@ -7894,7 +8045,7 @@ alog entfernen\nviewGUI.GetButtonBar.remove(viewGUI.GetButtonBar.findbyscript( \
 	Shortcut:	"Keys.None"
 )
 
-(Choice.840
+(Choice.861
 	Help:	"Provides instructions for how to obtain help from ArcView"
 	HelpTopic:	"Help_on_How_to_Get_Help"
 	Label:	"&How to Get Help..."
@@ -7902,10 +8053,10 @@ alog entfernen\nviewGUI.GetButtonBar.remove(viewGUI.GetButtonBar.findbyscript( \
 	Shortcut:	"Keys.None"
 )
 
-(Space.841
+(Space.862
 )
 
-(Choice.842
+(Choice.863
 	Help:	"Provides information about ArcView"
 	HelpTopic:	"About"
 	Label:	"&About ArcView..."
@@ -7913,69 +8064,69 @@ alog entfernen\nviewGUI.GetButtonBar.remove(viewGUI.GetButtonBar.findbyscript( \
 	Shortcut:	"Keys.None"
 )
 
-(ButnBar.843
-	Child:	844
-	Child:	846
-	Child:	847
-	Child:	849
-	Child:	851
-	Child:	852
-	Child:	854
-	Child:	856
-	Child:	858
-	Child:	859
-	Child:	861
-	Child:	863
+(ButnBar.864
 	Child:	865
-	Child:	866
+	Child:	867
 	Child:	868
 	Child:	870
 	Child:	872
-	Child:	874
-	Child:	876
-	Child:	878
+	Child:	873
+	Child:	875
+	Child:	877
 	Child:	879
-	Child:	881
-	Child:	883
+	Child:	880
+	Child:	882
 	Child:	884
+	Child:	886
+	Child:	887
+	Child:	889
+	Child:	891
+	Child:	893
+	Child:	895
+	Child:	897
+	Child:	899
+	Child:	900
+	Child:	902
+	Child:	904
+	Child:	905
 )
 
-(Butn.844
+(Butn.865
 	Help:	"Save Project//Saves the current project"
 	HelpTopic:	"Save_Project"
-	Icon:	845
+	Icon:	866
 	Click:	"Project.Save"
 )
 
-(AVIcon.845
+(AVIcon.866
 	Name:	"Save"
 	Res:	"Icons.Save"
 
 )
 
-(Space.846
+(Space.867
 )
 
-(Butn.847
+(Butn.868
 	Help:	"Add Theme//Inserts themes into the view"
 	HelpTopic:	"Add_Theme"
-	Icon:	848
+	Icon:	869
 	Click:	"View.Add"
 )
 
-(AVIcon.848
+(AVIcon.869
 	Name:	"AddTheme"
 	Res:	"Icons.AddTheme"
 
 )
 
-(Butn.849
+(Butn.870
 	Help:	"Start Editor toolbar//"
-	Icon:	850
+	Icon:	871
 	Click:	"Editor.start"
 )
 
-(AVIcon.850
+(AVIcon.871
 	Name:	"start_editing2.bmp"
 	Data:	4e442049 6d616765 00010016 00170000 
 	Data:	0228d8d8 d8d8d8d8 d8d8d8d8 d8d8d8d8 
@@ -8081,262 +8232,261 @@ alog entfernen\nviewGUI.GetButtonBar.remove(viewGUI.GetButtonBar.findbyscript( \
 	Data:	0000
 )
 
-(Space.851
+(Space.872
 )
 
-(Butn.852
+(Butn.873
 	Help:	"Theme Properties//Displays the dialog box to edit properties of the active theme"
 	HelpTopic:	"Theme_Properties"
 	Update:	"View.ActiveThemesUpdate"
-	Icon:	853
+	Icon:	874
 	Click:	"View.ThemeProperties"
 )
 
-(AVIcon.853
+(AVIcon.874
 	Name:	"Props"
 	Res:	"Icons.Props"
 
 )
 
-(Butn.854
+(Butn.875
 	Help:	"Edit Legend//Displays the legends of the active themes"
 	HelpTopic:	"Edit_Legend"
 	Update:	"View.ActiveThemesUpdate"
-	Icon:	855
+	Icon:	876
 	Click:	"View.EditLegendClick"
 )
 
-(AVIcon.855
+(AVIcon.876
 	Name:	"Legend"
 	Res:	"Icons.Legend"
 
 )
 
-(Butn.856
+(Butn.877
 	Help:	"Open Theme Table//Opens the tables of the active themes"
 	HelpTopic:	"Open_Theme_Table"
 	Update:	"View.TabularThemesUpdate"
-	Icon:	857
+	Icon:	878
 	Click:	"View.ShowTable"
 )
 
-(AVIcon.857
+(AVIcon.878
 	Name:	"Table"
 	Res:	"Icons.Table"
 
 )
 
-(Space.858
+(Space.879
 )
 
-(Butn.859
+(Butn.880
 	Help:	"Find//Finds features in the active themes using the text you enter"
 	HelpTopic:	"Find"
 	Update:	"View.TabularThemesUpdate"
-	Icon:	860
+	Icon:	881
 	Click:	"View.Find"
 )
 
-(AVIcon.860
+(AVIcon.881
 	Name:	"Find"
 	Res:	"Icons.Find"
 
 )
 
-(Butn.861
+(Butn.882
 	Disabled:	1
 	Help:	"Locate Address//Locates an address in the active, matchable theme"
 	HelpTopic:	"Locate_Address"
 	Update:	"View.LocateUpdate"
-	Icon:	862
+	Icon:	883
 	Click:	"View.Locate"
 )
 
-(AVIcon.862
+(AVIcon.883
 	Name:	"AddMatch"
 	Res:	"Icons.AddMatch"
 
 )
 
-(Butn.863
+(Butn.884
 	Help:	"Query Builder//Displays the Query Builder to select features with a logical expression"
 	HelpTopic:	"Query_Builder"
 	Update:	"View.AttributeThemesUpdate"
-	Icon:	864
+	Icon:	885
 	Click:	"View.Query"
 )
 
-(AVIcon.864
+(AVIcon.885
 	Name:	"QueryBuilder"
 	Res:	"Icons.QueryBuilder"
 
 )
 
-(Space.865
+(Space.886
 )
 
-(Butn.866
+(Butn.887
 	Help:	"Zoom to Full Extent//Zooms to the extent of all themes"
 	HelpTopic:	"Zoom_to_Full_Extent"
 	Update:	"View.HasDataUpdate"
-	Icon:	867
+	Icon:	888
 	Click:	"View.ZoomFullExtent"
 )
 
-(AVIcon.867
+(AVIcon.888
 	Name:	"ZoomView"
 	Res:	"Icons.ZoomView"
 
 )
 
-(Butn.868
+(Butn.889
 	Help:	"Zoom to Active Theme(s)//Zooms to the extent of active themes"
 	HelpTopic:	"Zoom_to_Active_Theme"
 	Update:	"View.ActiveThemesUpdate"
-	Icon:	869
+	Icon:	890
 	Click:	"View.ZoomToThemes"
 )
 
-(AVIcon.869
+(AVIcon.890
 	Name:	"ZoomTheme"
 	Res:	"Icons.ZoomTheme"
 
 )
 
-(Butn.870
+(Butn.891
 	Help:	"Zoom to Selected//Zooms to the extent of the selected features"
 	HelpTopic:	"Zoom_to_Selected"
 	Update:	"View.SelectableThemesUpdate"
-	Icon:	871
+	Icon:	892
 	Click:	"View.ZoomToSelected"
 )
 
-(AVIcon.871
+(AVIcon.892
 	Name:	"ZoomToSelected"
 	Res:	"Icons.ZoomToSelected"
 
 )
 
-(Butn.872
+(Butn.893
 	Help:	"Zoom In//Zooms in on the center of the display"
 	HelpTopic:	"Zoom_In"
 	Update:	"View.HasDataUpdate"
-	Icon:	873
+	Icon:	894
 	Click:	"View.ZoomIn"
 )
 
-(AVIcon.873
+(AVIcon.894
 	Name:	"ZoomIn"
 	Res:	"Icons.ZoomIn"
 
 )
 
-(Butn.874
+(Butn.895
 	Help:	"Zoom Out//Zooms out from the center of the display"
 	HelpTopic:	"Zoom_Out"
 	Update:	"View.HasDataUpdate"
-	Icon:	875
+	Icon:	896
 	Click:	"View.ZoomOut"
 )
 
-(AVIcon.875
+(AVIcon.896
 	Name:	"ZoomOut"
 	Res:	"Icons.ZoomOut"
 
 )
 
-(Butn.876
-	Disabled:	1
+(Butn.897
 	Help:	"Zoom to Previous Extent//Goes back to the previous extent you were viewing"
 	HelpTopic:	"Zoom_Previous"
 	Update:	"View.UndoZoomUpdate"
-	Icon:	877
+	Icon:	898
 	Click:	"View.UndoZoom"
 )
 
-(AVIcon.877
+(AVIcon.898
 	Name:	"ZoomPrevious"
 	Res:	"Icons.ZoomPrevious"
 
 )
 
-(Space.878
+(Space.899
 )
 
-(Butn.879
+(Butn.900
 	Disabled:	1
 	Help:	"Select Features Using Graphic//Selects features in active themes using selected graphics"
 	HelpTopic:	"Select_Features_Using_Graphic"
 	Update:	"View.SpatialSelectUpdate"
-	Icon:	880
+	Icon:	901
 	Click:	"View.SpatialSelect"
 )
 
-(AVIcon.880
+(AVIcon.901
 	Name:	"SpatialSelect"
 	Res:	"Icons.SpatialSelect"
 
 )
 
-(Butn.881
+(Butn.902
 	Help:	"Clear Selected Features//Unselects the selected features of all active themes"
 	HelpTopic:	"Clear_Selected_Features"
 	Update:	"View.AttributeThemesUpdate"
-	Icon:	882
+	Icon:	903
 	Click:	"View.ClearSelect"
 )
 
-(AVIcon.882
+(AVIcon.903
 	Name:	"SelectNone"
 	Res:	"Icons.SelectNone"
 
 )
 
-(Space.883
+(Space.904
 )
 
-(Butn.884
+(Butn.905
 	Help:	"Help//Gets help about the next button, tool, or menu choice you click"
 	HelpTopic:	"Help_button"
-	Icon:	885
+	Icon:	906
 	Click:	"Help.Tool"
 )
 
-(AVIcon.885
+(AVIcon.906
 	Name:	"HelpTool"
 	Res:	"Icons.HelpTool"
 
 )
 
-(PopupSet.886
-	Child:	887
+(PopupSet.907
+	Child:	908
 )
 
-(Popup.887
-	Child:	888
-	Child:	889
-	Child:	890
-	Child:	891
-	Child:	892
-	Child:	893
-	Child:	894
-	Child:	895
-	Child:	896
-	Child:	897
-	Child:	898
-	Child:	899
-	Child:	900
-	Child:	901
-	Child:	902
-	Child:	903
-	Child:	904
-	Child:	905
-	Child:	906
-	Child:	907
+(Popup.908
+	Child:	909
+	Child:	910
+	Child:	911
+	Child:	912
+	Child:	913
+	Child:	914
+	Child:	915
+	Child:	916
+	Child:	917
+	Child:	918
+	Child:	919
+	Child:	920
+	Child:	921
+	Child:	922
+	Child:	923
+	Child:	924
+	Child:	925
+	Child:	926
+	Child:	927
+	Child:	928
 	Label:	"Menu"
 )
 
-(Choice.888
+(Choice.909
 	Disabled:	1
 	Invisible:	1
 	Help:	"Deletes the last entered point on the line or polygon being drawn"
@@ -8346,7 +8496,8 @@ alog entfernen\nviewGUI.GetButtonBar.remove(viewGUI.GetButtonBar.findbyscript( \
 	Shortcut:	"Keys.None"
 )
 
-(Choice.889
+(Choice.910
+	Disabled:	1
 	Help:	"Undo the last edit to features in a theme"
 	HelpTopic:	"Undo_Feature_Edit_on_a_view"
 	Update:	"View.UndoEditUpdate"
@@ -8355,7 +8506,7 @@ alog entfernen\nviewGUI.GetButtonBar.remove(viewGUI.GetButtonBar.findbyscript( \
 	Shortcut:	"Keys.None"
 )
 
-(Choice.890
+(Choice.911
 	Disabled:	1
 	Help:	"Redo the last edit operation on a theme that was undone"
 	Update:	"View.RedoEditUpdate"
@@ -8364,10 +8515,10 @@ alog entfernen\nviewGUI.GetButtonBar.remove(viewGUI.GetButtonBar.findbyscript( \
 	Shortcut:	"Keys.None"
 )
 
-(Space.891
+(Space.912
 )
 
-(Choice.892
+(Choice.913
 	Help:	"Turns general snapping on"
 	Update:	"View.ToggleGeneralSnapUpdate"
 	Label:	"Enable General Snapping"
@@ -8375,7 +8526,7 @@ alog entfernen\nviewGUI.GetButtonBar.remove(viewGUI.GetButtonBar.findbyscript( \
 	Shortcut:	"Keys.None"
 )
 
-(Choice.893
+(Choice.914
 	Help:	"Turns interactive snapping on"
 	Update:	"View.ToggleInteractiveSnapUpdate"
 	Label:	"Enable Interactive Snapping"
@@ -8383,7 +8534,7 @@ alog entfernen\nviewGUI.GetButtonBar.remove(viewGUI.GetButtonBar.findbyscript( \
 	Shortcut:	"Keys.None"
 )
 
-(Choice.894
+(Choice.915
 	Help:	"Turns snap tolerance cursor off"
 	Update:	"View.ToggleTolCursorUpdate"
 	Label:	"Hide Snap Tolerance Cursor"
@@ -8391,10 +8542,10 @@ alog entfernen\nviewGUI.GetButtonBar.remove(viewGUI.GetButtonBar.findbyscript( \
 	Shortcut:	"Keys.None"
 )
 
-(Space.895
+(Space.916
 )
 
-(Choice.896
+(Choice.917
 	Disabled:	1
 	Invisible:	1
 	Help:	"Snaps the next entered point to the nearest vertex within the user tolerance"
@@ -8404,7 +8555,7 @@ alog entfernen\nviewGUI.GetButtonBar.remove(viewGUI.GetButtonBar.findbyscript( \
 	Shortcut:	"Keys.None"
 )
 
-(Choice.897
+(Choice.918
 	Disabled:	1
 	Invisible:	1
 	Help:	"Snaps the next entered point to the nearest line segment"
@@ -8414,7 +8565,7 @@ alog entfernen\nviewGUI.GetButtonBar.remove(viewGUI.GetButtonBar.findbyscript( \
 	Shortcut:	"Keys.None"
 )
 
-(Choice.898
+(Choice.919
 	Disabled:	1
 	Invisible:	1
 	Help:	"Snaps the next entered point to the nearest node common to two or more features"
@@ -8424,7 +8575,7 @@ alog entfernen\nviewGUI.GetButtonBar.remove(viewGUI.GetButtonBar.findbyscript( \
 	Shortcut:	"Keys.None"
 )
 
-(Choice.899
+(Choice.920
 	Disabled:	1
 	Invisible:	1
 	Help:	"Snaps the next entered point to the nearest endpoint of an existing line"
@@ -8434,10 +8585,10 @@ alog entfernen\nviewGUI.GetButtonBar.remove(viewGUI.GetButtonBar.findbyscript( \
 	Shortcut:	"Keys.None"
 )
 
-(Space.900
+(Space.921
 )
 
-(Choice.901
+(Choice.922
 	Help:	"Unselects the selected features in all active themes"
 	Update:	"View.AttributeThemesUpdate"
 	Label:	"Clear Selection"
@@ -8445,7 +8596,7 @@ alog entfernen\nviewGUI.GetButtonBar.remove(viewGUI.GetButtonBar.findbyscript( \
 	Shortcut:	"Keys.None"
 )
 
-(Choice.902
+(Choice.923
 	Help:	"Zooms in at point where you click to bring up popup menu"
 	Update:	"View.HasDataUpdate"
 	Label:	"Zoom In"
@@ -8453,7 +8604,7 @@ alog entfernen\nviewGUI.GetButtonBar.remove(viewGUI.GetButtonBar.findbyscript( \
 	Shortcut:	"Keys.None"
 )
 
-(Choice.903
+(Choice.924
 	Help:	"Zooms out from point where you click to bring up popup menu"
 	Update:	"View.HasDataUpdate"
 	Label:	"Zoom Out"
@@ -8461,7 +8612,7 @@ alog entfernen\nviewGUI.GetButtonBar.remove(viewGUI.GetButtonBar.findbyscript( \
 	Shortcut:	"Keys.None"
 )
 
-(Choice.904
+(Choice.925
 	Help:	"Zooms to the extent of the selected features"
 	Update:	"View.SelectableThemesUpdate"
 	Label:	"Zoom to Selected"
@@ -8469,7 +8620,7 @@ alog entfernen\nviewGUI.GetButtonBar.remove(viewGUI.GetButtonBar.findbyscript( \
 	Shortcut:	"Keys.None"
 )
 
-(Choice.905
+(Choice.926
 	Help:	"Centers display on point where you click to bring up popup"
 	Update:	"View.HasDataUpdate"
 	Label:	"Pan"
@@ -8477,10 +8628,10 @@ alog entfernen\nviewGUI.GetButtonBar.remove(viewGUI.GetButtonBar.findbyscript( \
 	Shortcut:	"Keys.None"
 )
 
-(Space.906
+(Space.927
 )
 
-(Choice.907
+(Choice.928
 	Help:	"Opens the shape properties window for editing vertex locations"
 	Update:	"ShapeWin.PopUp Update"
 	Label:	"Shape Properties"
@@ -8488,187 +8639,8 @@ alog entfernen\nviewGUI.GetButtonBar.remove(viewGUI.GetButtonBar.findbyscript( \
 	Shortcut:	"Keys.None"
 )
 
-(ToolBar.908
-	Child:	909
-	Child:	911
-	Child:	913
-	Child:	915
-	Child:	917
-	Child:	919
-	Child:	921
-	Child:	923
-	Child:	925
-	Child:	927
-	Child:	929
-	Child:	948
-	Child:	961
-	Child:	980
-)
-
-(Tool.909
-	Help:	"Identify//Provides information about a feature"
-	HelpTopic:	"Identify_tool"
-	Update:	"View.IdentifyUpdate"
-	Icon:	910
-	Cursor:	"Cursors.ID"
-	Apply:	"View.Identify"
-)
-
-(AVIcon.910
-	Name:	"ID"
-	Res:	"Icons.ID"
-
-)
-
-(Tool.911
-	Help:	"Pointer//Selects, moves, and resizes graphics"
-	HelpTopic:	"Pointer_tool"
-	Update:	"View.HasDataUpdate"
-	Icon:	912
-	Cursor:	"Cursors.Select"
-	Apply:	"View.Select"
-	Click:	"View.SelectTool"
-)
-
-(AVIcon.912
-	Name:	"Select"
-	Res:	"Icons.Select"
-
-)
-
-(Tool.913
-	Disabled:	1
-	Help:	"Vertex Edit//Adds, moves, and deletes vertices of features and graphics"
-	HelpTopic:	"Vertex_Edit_tool"
-	Update:	"View.SelectToEditUpdate"
-	Icon:	914
-	Cursor:	"Cursors.SelectEdit"
-	Apply:	"View.SelectToEdit"
-	Click:	"View.SelectToEditTool"
-)
-
-(AVIcon.914
-	Name:	"SelectEdit"
-	Res:	"Icons.SelectEdit"
-
-)
-
-(Tool.915
-	Help:	"Select Feature//Selects features in the active themes by pointing or dragging"
-	HelpTopic:	"Select_Feature_tool"
-	Update:	"View.SelectableThemesUpdate"
-	Icon:	916
-	Cursor:	"Cursors.Default"
-	Apply:	"View.SelectPoint"
-)
-
-(AVIcon.916
-	Name:	"FeatureSelect"
-	Res:	"Icons.FeatureSelect"
-
-)
-
-(Tool.917
-	Help:	"Zoom In//Zooms in at a point you click or zooms in on a rectangle you drag"
-	HelpTopic:	"Zoom_In_tool"
-	Update:	"View.HasDataUpdate"
-	Icon:	918
-	Cursor:	"Cursors.ZoomIn"
-	Apply:	"View.ZoomInTool"
-)
-
-(AVIcon.918
-	Name:	"ZoomInTool"
-	Res:	"Icons.ZoomInTool"
-
-)
-
-(Tool.919
-	Help:	"Zoom Out//Zooms out from a point you click or zooms out to include a rectangle you drag"
-	HelpTopic:	"Zoom_Out_tool"
-	Update:	"View.HasDataUpdate"
-	Icon:	920
-	Cursor:	"Cursors.ZoomOut"
-	Apply:	"View.ZoomOutTool"
-)
-
-(AVIcon.920
-	Name:	"ZoomOutTool"
-	Res:	"Icons.ZoomOutTool"
-
-)
-
-(Tool.921
-	Help:	"Pan//Drags the display in the direction you move the cursor"
-	HelpTopic:	"Pan_tool"
-	Update:	"View.HasDataUpdate"
-	Icon:	922
-	Cursor:	"Cursors.Pan"
-	Apply:	"View.Pan"
-)
-
-(AVIcon.922
-	Name:	"Pan"
-	Res:	"Icons.Pan"
-
-)
-
-(Tool.923
-	Help:	"Measure//Measures distance"
-	HelpTopic:	"Measure_tool"
-	Update:	"View.HasDataUpdate"
-	Icon:	924
-	Cursor:	"Cursors.Measure"
-	Apply:	"View.Measure"
-)
-
-(AVIcon.924
-	Name:	"Measure"
-	Res:	"Icons.Measure"
-
-)
-
-(Tool.925
-	Disabled:	1
-	Help:	"Hot Link//Follows a hot link in the active themes"
-	HelpTopic:	"Hot_Link_tool"
-	Update:	"View.HotLinkUpdate"
-	Icon:	926
-	Cursor:	"Cursors.Media"
-	Apply:	"View.HotLink"
-)
-
-(AVIcon.926
-	Name:	"Media"
-	Res:	"Icons.Media"
-
-)
-
-(Tool.927
-	Disabled:	1
-	Help:	"Area of Interest//Sets the view's Area Of Interest for library-based themes"
-	HelpTopic:	"Area_Of_Interest_tool"
-	Update:	"View.AOIToolUpdate"
-	Icon:	928
-	Cursor:	"Cursors.Default"
-	Apply:	"View.AOITool"
-)
-
-(AVIcon.928
-	Name:	"AOI"
-	Res:	"Icons.AOI"
-
-)
-
-(ToolMenu.929
-	Disabled:	1
-	Help:	"Label//Labels a feature in the active theme with data from its table"
-	HelpTopic:	"Label_Tool"
-	Update:	"View.LabelToolUpdate"
-	Icon:	930
-	Cursor:	"Cursors.Tag"
-	Apply:	"View.LabelTool"
-	Child:	931
+(ToolBar.929
+	Child:	930
 	Child:	932
 	Child:	934
 	Child:	936
@@ -8677,512 +8649,681 @@ alog entfernen\nviewGUI.GetButtonBar.remove(viewGUI.GetButtonBar.findbyscript( \
 	Child:	942
 	Child:	944
 	Child:	946
+	Child:	948
+	Child:	950
+	Child:	969
+	Child:	982
+	Child:	1001
 )
 
-(AVIcon.930
-	Name:	"Tag"
-	Res:	"Icons.Tag"
-
+(Tool.930
+	Help:	"Identify//Provides information about a feature"
+	HelpTopic:	"Identify_tool"
+	Update:	"View.IdentifyUpdate"
+	Icon:	931
+	Cursor:	"Cursors.ID"
+	Apply:	"View.Identify"
 )
 
-(Tool.931
-	Disabled:	1
-	Help:	"Label//Labels a feature in the active theme with data from its table"
-	HelpTopic:	"Label_Tool"
-	Update:	"View.LabelToolUpdate"
-	Icon:	930
-	Cursor:	"Cursors.Tag"
-	Apply:	"View.LabelTool"
+(AVIcon.931
+	Name:	"ID"
+	Res:	"Icons.ID"
+
 )
 
 (Tool.932
-	Disabled:	1
-	Help:	"Callout Label//Click on a feature and drag in the direction you want the label to appear"
-	HelpTopic:	"Label_Tool"
-	Update:	"View.CalloutUpdate"
+	Help:	"Pointer//Selects, moves, and resizes graphics"
+	HelpTopic:	"Pointer_tool"
+	Update:	"View.HasDataUpdate"
 	Icon:	933
-	Cursor:	"Cursors.Tag"
-	Apply:	"View.CalloutLabelTool"
+	Cursor:	"Cursors.Select"
+	Apply:	"View.Select"
+	Click:	"View.SelectTool"
 )
 
 (AVIcon.933
-	Name:	"CallOutLabel1"
-	Res:	"Icons.CallOutLabel1"
+	Name:	"Select"
+	Res:	"Icons.Select"
 
 )
 
 (Tool.934
 	Disabled:	1
-	Help:	"Bullet Leader Label//Click on a feature and drag in the direction you want the label to appear"
-	HelpTopic:	"Label_Tool"
-	Update:	"View.CalloutUpdate"
+	Help:	"Vertex Edit//Adds, moves, and deletes vertices of features and graphics"
+	HelpTopic:	"Vertex_Edit_tool"
+	Update:	"View.SelectToEditUpdate"
 	Icon:	935
-	Cursor:	"Cursors.Tag"
-	Apply:	"View.BulletLeaderLabelTool"
+	Cursor:	"Cursors.SelectEdit"
+	Apply:	"View.SelectToEdit"
+	Click:	"View.SelectToEditTool"
 )
 
 (AVIcon.935
-	Name:	"CallOutLabel2"
-	Res:	"Icons.CallOutLabel2"
+	Name:	"SelectEdit"
+	Res:	"Icons.SelectEdit"
 
 )
 
 (Tool.936
-	Disabled:	1
-	Help:	"Banner Label//Click on a feature you want to label"
-	HelpTopic:	"Label_Tool"
-	Update:	"View.CalloutUpdate"
+	Help:	"Select Feature//Selects features in the active themes by pointing or dragging"
+	HelpTopic:	"Select_Feature_tool"
+	Update:	"View.SelectableThemesUpdate"
 	Icon:	937
-	Cursor:	"Cursors.Tag"
-	Apply:	"View.ShadowBoxLabelTool"
+	Cursor:	"Cursors.Default"
+	Apply:	"View.SelectPoint"
 )
 
 (AVIcon.937
-	Name:	"CallOutLabel3"
-	Res:	"Icons.CallOutLabel3"
+	Name:	"FeatureSelect"
+	Res:	"Icons.FeatureSelect"
 
 )
 
 (Tool.938
-	Disabled:	1
-	Help:	"U.S. Interstate//Click where you want to place a highway shield"
-	HelpTopic:	"Label_Tool"
-	Update:	"View.CalloutUpdate"
+	Help:	"Zoom In//Zooms in at a point you click or zooms in on a rectangle you drag"
+	HelpTopic:	"Zoom_In_tool"
+	Update:	"View.HasDataUpdate"
 	Icon:	939
-	Cursor:	"Cursors.Tag"
-	Apply:	"View.Highway1 Apply"
+	Cursor:	"Cursors.ZoomIn"
+	Apply:	"View.ZoomInTool"
 )
 
 (AVIcon.939
-	Name:	"BW US Interstate"
-	Res:	"Icons.BW US Interstate"
+	Name:	"ZoomInTool"
+	Res:	"Icons.ZoomInTool"
 
 )
 
 (Tool.940
-	Disabled:	1
-	Help:	"U.S. Route//Click where you want to place a highway shield"
-	HelpTopic:	"Label_Tool"
-	Update:	"View.CalloutUpdate"
+	Help:	"Zoom Out//Zooms out from a point you click or zooms out to include a rectangle you drag"
+	HelpTopic:	"Zoom_Out_tool"
+	Update:	"View.HasDataUpdate"
 	Icon:	941
-	Cursor:	"Cursors.Tag"
-	Apply:	"View.Highway2 Apply"
+	Cursor:	"Cursors.ZoomOut"
+	Apply:	"View.ZoomOutTool"
 )
 
 (AVIcon.941
-	Name:	"USRoute"
-	Res:	"Icons.USRoute"
+	Name:	"ZoomOutTool"
+	Res:	"Icons.ZoomOutTool"
 
 )
 
 (Tool.942
-	Disabled:	1
-	Help:	"Generic State Hwy//Click where you want to place a highway shield"
-	HelpTopic:	"Label_Tool"
-	Update:	"View.CalloutUpdate"
+	Help:	"Pan//Drags the display in the direction you move the cursor"
+	HelpTopic:	"Pan_tool"
+	Update:	"View.HasDataUpdate"
 	Icon:	943
-	Cursor:	"Cursors.Tag"
-	Apply:	"View.Highway3 Apply"
+	Cursor:	"Cursors.Pan"
+	Apply:	"View.Pan"
 )
 
 (AVIcon.943
-	Name:	"GenericStateHighway"
-	Res:	"Icons.GenericStateHighway"
+	Name:	"Pan"
+	Res:	"Icons.Pan"
 
 )
 
 (Tool.944
-	Disabled:	1
-	Help:	"Generic Square Hwy//Click where you want to place a highway shield"
-	HelpTopic:	"Label_Tool"
-	Update:	"View.CalloutUpdate"
+	Help:	"Measure//Measures distance"
+	HelpTopic:	"Measure_tool"
+	Update:	"View.HasDataUpdate"
 	Icon:	945
-	Cursor:	"Cursors.Tag"
-	Apply:	"View.Highway4 Apply"
+	Cursor:	"Cursors.Measure"
+	Apply:	"View.Measure"
 )
 
 (AVIcon.945
-	Name:	"GenericHighway1"
-	Res:	"Icons.GenericHighway1"
+	Name:	"Measure"
+	Res:	"Icons.Measure"
 
 )
 
 (Tool.946
 	Disabled:	1
+	Help:	"Hot Link//Follows a hot link in the active themes"
+	HelpTopic:	"Hot_Link_tool"
+	Update:	"View.HotLinkUpdate"
+	Icon:	947
+	Cursor:	"Cursors.Media"
+	Apply:	"View.HotLink"
+)
+
+(AVIcon.947
+	Name:	"Media"
+	Res:	"Icons.Media"
+
+)
+
+(Tool.948
+	Disabled:	1
+	Help:	"Area of Interest//Sets the view's Area Of Interest for library-based themes"
+	HelpTopic:	"Area_Of_Interest_tool"
+	Update:	"View.AOIToolUpdate"
+	Icon:	949
+	Cursor:	"Cursors.Default"
+	Apply:	"View.AOITool"
+)
+
+(AVIcon.949
+	Name:	"AOI"
+	Res:	"Icons.AOI"
+
+)
+
+(ToolMenu.950
+	Help:	"Label//Labels a feature in the active theme with data from its table"
+	HelpTopic:	"Label_Tool"
+	Update:	"View.LabelToolUpdate"
+	Icon:	951
+	Cursor:	"Cursors.Tag"
+	Apply:	"View.LabelTool"
+	Child:	952
+	Child:	953
+	Child:	955
+	Child:	957
+	Child:	959
+	Child:	961
+	Child:	963
+	Child:	965
+	Child:	967
+)
+
+(AVIcon.951
+	Name:	"Tag"
+	Res:	"Icons.Tag"
+
+)
+
+(Tool.952
+	Help:	"Label//Labels a feature in the active theme with data from its table"
+	HelpTopic:	"Label_Tool"
+	Update:	"View.LabelToolUpdate"
+	Icon:	951
+	Cursor:	"Cursors.Tag"
+	Apply:	"View.LabelTool"
+)
+
+(Tool.953
+	Help:	"Callout Label//Click on a feature and drag in the direction you want the label to appear"
+	HelpTopic:	"Label_Tool"
+	Update:	"View.CalloutUpdate"
+	Icon:	954
+	Cursor:	"Cursors.Tag"
+	Apply:	"View.CalloutLabelTool"
+)
+
+(AVIcon.954
+	Name:	"CallOutLabel1"
+	Res:	"Icons.CallOutLabel1"
+
+)
+
+(Tool.955
+	Help:	"Bullet Leader Label//Click on a feature and drag in the direction you want the label to appear"
+	HelpTopic:	"Label_Tool"
+	Update:	"View.CalloutUpdate"
+	Icon:	956
+	Cursor:	"Cursors.Tag"
+	Apply:	"View.BulletLeaderLabelTool"
+)
+
+(AVIcon.956
+	Name:	"CallOutLabel2"
+	Res:	"Icons.CallOutLabel2"
+
+)
+
+(Tool.957
+	Help:	"Banner Label//Click on a feature you want to label"
+	HelpTopic:	"Label_Tool"
+	Update:	"View.CalloutUpdate"
+	Icon:	958
+	Cursor:	"Cursors.Tag"
+	Apply:	"View.ShadowBoxLabelTool"
+)
+
+(AVIcon.958
+	Name:	"CallOutLabel3"
+	Res:	"Icons.CallOutLabel3"
+
+)
+
+(Tool.959
+	Help:	"U.S. Interstate//Click where you want to place a highway shield"
+	HelpTopic:	"Label_Tool"
+	Update:	"View.CalloutUpdate"
+	Icon:	960
+	Cursor:	"Cursors.Tag"
+	Apply:	"View.Highway1 Apply"
+)
+
+(AVIcon.960
+	Name:	"BW US Interstate"
+	Res:	"Icons.BW US Interstate"
+
+)
+
+(Tool.961
+	Help:	"U.S. Route//Click where you want to place a highway shield"
+	HelpTopic:	"Label_Tool"
+	Update:	"View.CalloutUpdate"
+	Icon:	962
+	Cursor:	"Cursors.Tag"
+	Apply:	"View.Highway2 Apply"
+)
+
+(AVIcon.962
+	Name:	"USRoute"
+	Res:	"Icons.USRoute"
+
+)
+
+(Tool.963
+	Help:	"Generic State Hwy//Click where you want to place a highway shield"
+	HelpTopic:	"Label_Tool"
+	Update:	"View.CalloutUpdate"
+	Icon:	964
+	Cursor:	"Cursors.Tag"
+	Apply:	"View.Highway3 Apply"
+)
+
+(AVIcon.964
+	Name:	"GenericStateHighway"
+	Res:	"Icons.GenericStateHighway"
+
+)
+
+(Tool.965
+	Help:	"Generic Square Hwy//Click where you want to place a highway shield"
+	HelpTopic:	"Label_Tool"
+	Update:	"View.CalloutUpdate"
+	Icon:	966
+	Cursor:	"Cursors.Tag"
+	Apply:	"View.Highway4 Apply"
+)
+
+(AVIcon.966
+	Name:	"GenericHighway1"
+	Res:	"Icons.GenericHighway1"
+
+)
+
+(Tool.967
 	Help:	"Generic Oval Hwy//Click where you want to place a highway shield"
 	Update:	"View.CalloutUpdate"
-	Icon:	947
+	Icon:	968
 	Cursor:	"Cursors.Tag"
 	Apply:	"View.Highway5 Apply"
 )
 
-(AVIcon.947
+(AVIcon.968
 	Name:	"GenericHighway2"
 	Res:	"Icons.GenericHighway2"
 
 )
 
-(ToolMenu.948
+(ToolMenu.969
 	Help:	"Text//Creates text on the display"
 	HelpTopic:	"Text_tool"
 	Update:	"View.TextToolUpdate"
-	Icon:	949
+	Icon:	970
 	Cursor:	"Cursors.Text"
 	Apply:	"View.TextTool"
 	Click:	"SymWin.DisplayFontPanel"
-	Child:	950
-	Child:	951
-	Child:	953
-	Child:	955
-	Child:	957
-	Child:	959
+	Child:	971
+	Child:	972
+	Child:	974
+	Child:	976
+	Child:	978
+	Child:	980
 )
 
-(AVIcon.949
+(AVIcon.970
 	Name:	"Text"
 	Res:	"Icons.Text"
 
 )
 
-(Tool.950
+(Tool.971
 	Help:	"Text//Creates text on the display"
 	HelpTopic:	"Text_tool"
 	Update:	"View.TextToolUpdate"
-	Icon:	949
+	Icon:	970
 	Cursor:	"Cursors.Text"
 	Apply:	"View.TextTool"
 	Click:	"SymWin.DisplayFontPanel"
 )
 
-(Tool.951
+(Tool.972
 	Help:	"Callout Text//Click and drag to where you want your text to appear, then enter the text"
 	HelpTopic:	"Text_tool"
 	Update:	"View.TextToolUpdate"
-	Icon:	952
+	Icon:	973
 	Cursor:	"Cursors.Bullseye"
 	Apply:	"View.CalloutTextTool"
 )
 
-(AVIcon.952
+(AVIcon.973
 	Name:	"CallOutText1"
 	Res:	"Icons.CallOutText1"
 
 )
 
-(Tool.953
+(Tool.974
 	Help:	"Bullet Leader Text//Click and drag to where you want your text to appear, then enter the text"
 	HelpTopic:	"Text_tool"
 	Update:	"View.TextToolUpdate"
-	Icon:	954
+	Icon:	975
 	Cursor:	"Cursors.Bullseye"
 	Apply:	"View.BulletLeaderTextTool"
 )
 
-(AVIcon.954
+(AVIcon.975
 	Name:	"CallOutText2"
 	Res:	"Icons.CallOutText2"
 
 )
 
-(Tool.955
+(Tool.976
 	Help:	"Banner Text//Click where you want your label to appear and enter your text"
 	HelpTopic:	"Text_tool"
 	Update:	"View.TextToolUpdate"
-	Icon:	956
+	Icon:	977
 	Cursor:	"Cursors.Bullseye"
 	Apply:	"View.ShadowBoxTextTool"
 )
 
-(AVIcon.956
+(AVIcon.977
 	Name:	"CallOutText3"
 	Res:	"Icons.CallOutText3"
 
 )
 
-(Tool.957
+(Tool.978
 	Help:	"Drop-Shadow Text//Click where you want your text to appear and enter your text"
 	HelpTopic:	"Text_tool"
 	Update:	"View.TextToolUpdate"
-	Icon:	958
+	Icon:	979
 	Cursor:	"Cursors.Target"
 	Apply:	"View.CreateDropShadowText"
 )
 
-(AVIcon.958
+(AVIcon.979
 	Name:	"DropShadowText"
 	Res:	"Icons.DropShadowText"
 
 )
 
-(Tool.959
+(Tool.980
 	Help:	"Spline Text//Adds text that is aligned to a splined baseline"
 	HelpTopic:	"Text_tool"
 	Update:	"View.TextToolUpdate"
-	Icon:	960
+	Icon:	981
 	Cursor:	"Cursors.Bullseye"
 	Apply:	"View.SplineText"
 )
 
-(AVIcon.960
+(AVIcon.981
 	Name:	"TextAligned"
 	Res:	"Icons.TextAligned"
 
 )
 
-(ToolMenu.961
-	Help:	"Draw Rectangle//Creates a rectangle on the display"
-	HelpTopic:	"Draw_tool"
-	Update:	"View.PolyToolUpdate"
-	Icon:	962
-	Cursor:	"Cursors.CrossHair"
-	Apply:	"View.RectTool"
-	Click:	"SymWin.DisplayFillPanel"
-	Child:	963
-	Child:	965
-	Child:	967
-	Child:	969
-	Child:	970
-	Child:	972
-	Child:	974
-	Child:	976
-	Child:	978
-)
-
-(AVIcon.962
-	Name:	"Rect"
-	Res:	"Icons.Rect"
-
-)
-
-(Tool.963
-	Help:	"Draw Point//Creates a point on the display"
-	HelpTopic:	"Draw_tool"
-	Update:	"View.PointToolUpdate"
-	Icon:	964
-	Cursor:	"Cursors.CrossHair"
-	Apply:	"View.PointTool"
-	Click:	"SymWin.DisplayMarkerPanel"
-)
-
-(AVIcon.964
-	Name:	"Point"
-	Res:	"Icons.Point"
-
-)
-
-(Tool.965
-	Help:	"Draw Straight Line//Creates a line on the display"
-	HelpTopic:	"Draw_tool"
-	Update:	"View.GraphicToolUpdate"
-	Icon:	966
-	Cursor:	"Cursors.CrossHair"
-	Apply:	"View.LineTool"
-	Click:	"SymWin.DisplayPenPanel"
-)
-
-(AVIcon.966
-	Name:	"SelectLine"
-	Res:	"Icons.SelectLine"
-
-)
-
-(Tool.967
+(ToolMenu.982
 	Help:	"Draw Line//Creates a line with two or more points on the display"
 	HelpTopic:	"Draw_tool"
 	Update:	"View.PolyLineToolUpdate"
-	Icon:	968
+	Icon:	983
 	Cursor:	"Cursors.CrossHair"
 	Apply:	"View.PolyLineTool"
 	Click:	"SymWin.DisplayPenPanel"
+	Child:	984
+	Child:	986
+	Child:	988
+	Child:	989
+	Child:	991
+	Child:	993
+	Child:	995
+	Child:	997
+	Child:	999
 )
 
-(AVIcon.968
+(AVIcon.983
 	Name:	"Lines"
 	Res:	"Icons.Lines"
 
 )
 
-(Tool.969
+(Tool.984
+	Help:	"Draw Point//Creates a point on the display"
+	HelpTopic:	"Draw_tool"
+	Update:	"View.PointToolUpdate"
+	Icon:	985
+	Cursor:	"Cursors.CrossHair"
+	Apply:	"View.PointTool"
+	Click:	"SymWin.DisplayMarkerPanel"
+)
+
+(AVIcon.985
+	Name:	"Point"
+	Res:	"Icons.Point"
+
+)
+
+(Tool.986
+	Help:	"Draw Straight Line//Creates a line on the display"
+	HelpTopic:	"Draw_tool"
+	Update:	"View.GraphicToolUpdate"
+	Icon:	987
+	Cursor:	"Cursors.CrossHair"
+	Apply:	"View.LineTool"
+	Click:	"SymWin.DisplayPenPanel"
+)
+
+(AVIcon.987
+	Name:	"SelectLine"
+	Res:	"Icons.SelectLine"
+
+)
+
+(Tool.988
+	Help:	"Draw Line//Creates a line with two or more points on the display"
+	HelpTopic:	"Draw_tool"
+	Update:	"View.PolyLineToolUpdate"
+	Icon:	983
+	Cursor:	"Cursors.CrossHair"
+	Apply:	"View.PolyLineTool"
+	Click:	"SymWin.DisplayPenPanel"
+)
+
+(Tool.989
 	Help:	"Draw Rectangle//Creates a rectangle on the display"
 	HelpTopic:	"Draw_tool"
 	Update:	"View.PolyToolUpdate"
-	Icon:	962
+	Icon:	990
 	Cursor:	"Cursors.CrossHair"
 	Apply:	"View.RectTool"
 	Click:	"SymWin.DisplayFillPanel"
 )
 
-(Tool.970
+(AVIcon.990
+	Name:	"Rect"
+	Res:	"Icons.Rect"
+
+)
+
+(Tool.991
 	Help:	"Draw Circle//Creates a circle on the display"
 	HelpTopic:	"Draw_tool"
 	Update:	"View.PolyToolUpdate"
-	Icon:	971
+	Icon:	992
 	Cursor:	"Cursors.CrossHair"
 	Apply:	"View.CircleTool"
 	Click:	"SymWin.DisplayFillPanel"
 )
 
-(AVIcon.971
+(AVIcon.992
 	Name:	"Disk"
 	Res:	"Icons.Disk"
 
 )
 
-(Tool.972
+(Tool.993
 	Help:	"Draw Polygon//Creates a polygon on the display"
 	HelpTopic:	"Draw_tool"
 	Update:	"View.PolyToolUpdate"
-	Icon:	973
+	Icon:	994
 	Cursor:	"Cursors.CrossHair"
 	Apply:	"View.PolyTool"
 	Click:	"SymWin.DisplayFillPanel"
 )
 
-(AVIcon.973
+(AVIcon.994
 	Name:	"Poly"
 	Res:	"Icons.Poly"
 
 )
 
-(Tool.974
+(Tool.995
 	Disabled:	1
 	Help:	"Draw Line to Split Feature//Creates a line to split line features"
 	HelpTopic:	"Draw_tool"
 	Update:	"View.SplitLineToolUpdate"
-	Icon:	975
+	Icon:	996
 	Cursor:	"Cursors.CrossHair"
 	Apply:	"View.SplitTool"
 )
 
-(AVIcon.975
+(AVIcon.996
 	Name:	"SplitLine"
 	Res:	"Icons.SplitLine"
 
 )
 
-(Tool.976
+(Tool.997
 	Disabled:	1
 	Help:	"Draw Line to Split Polygon//Creates a line to split polygon features"
 	HelpTopic:	"Draw_tool"
 	Update:	"View.SplitPolyToolUpdate"
-	Icon:	977
+	Icon:	998
 	Cursor:	"Cursors.CrossHair"
 	Apply:	"View.SplitTool"
 )
 
-(AVIcon.977
+(AVIcon.998
 	Name:	"SplitPoly"
 	Res:	"Icons.SplitPoly"
 
 )
 
-(Tool.978
+(Tool.999
 	Disabled:	1
 	Help:	"Draw Line to Append Polygon//Appends a new polygon adjacent to other polygons"
 	HelpTopic:	"Draw_tool"
 	Update:	"View.AutoCompleteUpdate"
-	Icon:	979
+	Icon:	1000
 	Cursor:	"Cursors.CrossHair"
 	Apply:	"View.AutoCompleteTool"
 )
 
-(AVIcon.979
+(AVIcon.1000
 	Name:	"AutoComplete"
 	Res:	"Icons.AutoComplete"
 
 )
 
-(ToolMenu.980
+(ToolMenu.1001
 	Disabled:	1
 	Invisible:	1
 	Help:	"Snap//Sets the general snapping tolerance for the editable theme"
 	HelpTopic:	"Snap_tools"
 	Update:	"View.SnapToolUpdate"
-	Icon:	981
+	Icon:	1002
 	Cursor:	"Cursors.Default"
 	Apply:	"View.SnapTool"
-	Child:	982
-	Child:	983
+	Child:	1003
+	Child:	1004
 )
 
-(AVIcon.981
+(AVIcon.1002
 	Name:	"SnapTool"
 	Res:	"Icons.SnapTool"
 
 )
 
-(Tool.982
+(Tool.1003
 	Disabled:	1
 	Invisible:	1
 	Help:	"Snap//Sets the general snapping tolerance for the editable theme"
 	HelpTopic:	"Snap_tools"
 	Update:	"View.SnapToolUpdate"
-	Icon:	981
+	Icon:	1002
 	Cursor:	"Cursors.Default"
 	Apply:	"View.SnapTool"
 )
 
-(Tool.983
+(Tool.1004
 	Disabled:	1
 	Invisible:	1
 	Help:	"Snap//Sets the interactive snapping tolerance for the editable theme"
 	HelpTopic:	"Snap_tools"
 	Update:	"View.InteractiveSnapToolUpdate"
-	Icon:	984
+	Icon:	1005
 	Cursor:	"Cursors.Default"
 	Apply:	"View.InteractiveSnapTool"
 )
 
-(AVIcon.984
+(AVIcon.1005
 	Name:	"SnapFeatureTool"
 	Res:	"Icons.SnapFeatureTool"
 
 )
 
-(AVIcon.985
+(AVIcon.1006
 	Name:	"Icon"
 	Res:	"View.Icon"
 
 )
 
-(FN.1682
+(FN.1700
 	Path:	"z:/home/adrian/av/av_gis30/arcview/projects/editor"
 )
 
-(TClr.1683
+(TClr.1701
 	Red:	0xffff
 	Green:	0xffff
 )
 
-(AVStr.1684
+(AVStr.1702
 	S:	"View"
 )
 
-(AVStr.1685
+(AVStr.1703
 	S:	"Table"
 )
 
-(AVStr.1686
+(AVStr.1704
 	S:	"Chart"
 )
 
-(AVStr.1687
+(AVStr.1705
 	S:	"Layout"
 )
 
-(AVStr.1688
+(AVStr.1706
 	S:	"Script"
 )
 
-(AVStr.1689
+(AVStr.1707
 	S:	"Project"
 )
 
-(AVStr.1690
+(AVStr.1708
 	S:	"Appl"
 )
 
-(AVStr.1691
+(AVStr.1709
 	S:	"DialogEditor"
 )
 
