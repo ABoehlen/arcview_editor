@@ -1,5 +1,5 @@
 ' uses the built-in function View.SelectToEditTool
-' 22.01.2023, A. Boehlen
+' 05.12.2026, A. Boehlen
 '###############################
 
 theView = av.GetActiveDoc

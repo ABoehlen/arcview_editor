@@ -76,7 +76,7 @@
 	Roots:	230
 	Roots:	231
 	Version:	32
-	About:	"Editor-Toolbar (v3.4) "
+	About:	"Editor-Toolbar (v3.5) "
 	UnloadScript:	232
 	InstallScript:	233
 	UninstallScript:	234
@@ -197,8 +197,8 @@
 
 (AVDLog.4
 	Name:	"Editor"
-	X:	116
-	Y:	90
+	X:	126
+	Y:	134
 	W:	870
 	H:	40
 	ConstrainedControlNames:	5
@@ -2044,8 +2044,8 @@
 )
 
 (AVIcon.148
-	Name:	"Classify"
-	Res:	"Icons.Classify"
+	Name:	"Legend"
+	Res:	"Icons.Legend"
 
 )
 
@@ -2239,14 +2239,14 @@ earStatus\n      av.ShowMsg(\"Can't delete any more vertices\")\n      exit \n  
 	Name:	"Editor.EditAttributes"
 	SourceCode:	"'Author  : Georg A.Zelenin, Odessa(UKRAINE)\n'          Position:GIS programmer.  \n'          Municipality Dpt.on Land Resources and Parcels Control\n'          (tel/fax.(0482) 373 076 )\n'    \n'Script Class: Simple User Edit Interface - \"One Click Editors\". \n'Script Name:  View_CorrFeatureAttr\n'\n'Title:   Single-Click Themes Attributes Edits directly from the View.\n'    .                    \n'Topics:  Pick Up (Click) on the Feature ( Polygon,PolyLine,Point) \n'         wich Atributes row you wish to edit. Scri
 pt Tool unfolds-Open \n'         the MultiInput Box, where each attribute Field looks like \n'         editable text line.\n'         Each Input Box contains up to 20 lines (total Screen)\n'         and automatically gives new portion of the data if number of \n'         the DB fields are more then 20 (Cadastre DB e.c.t.),  \n'  \n'      For a Numeric/String Fiels only.\n'       \n'Usage: \n'      Preparation step \n'          a) Attach the compiled Script on Tool/Apply button in a View environment.\n'      Usage steps
-: \n'          1) Click on the feature, Attributes you wish to edit by this Tool.\n'          2) Makes your Edits in the Open MultiInput Box, press OK (Save Edits)or\n'             Cancel (Discard Edits.)\n\n' ###############################\n' REV: 18.01.2026, A. Boehlen\n' - The shape field will not be displayed\n' - Refresh view after closing the attribute editor\n' - Use this tool as an alternate identify tool by clicking on a non editable feature.\n'   It will then be possible to copy attribute values (not possi
-ble by the identify tool)\n'   In this case you will be informed that the theme is read-only.\n' ###############################\n\n\ntheView     = av.GetActiveDoc\n\nif (theView.Is(view).Not) then\n  MsgBox.Info(\"Start this tool from an active View.\",\"\")\n  return nil\nend\n\ntheDisplay  = theView.getDisplay\npt =          theDisplay.ReturnUserPoint\ntheThemes =   theView.getActiveThemes      \nfor each t in theThemes\n  if (t.CanSelect) then\n    t.SelectByPoint(pt,#VTAB_SELTYPE_NEW )\n  end\nend\n\ntheTheme = theView.GetActi
-veThemes.Get(0)\ntheEditTheme = theView.GetEditableTheme\n\n'numThemes=theThemes.Count \n'if (numThemes=1) then        \n'  theTheme = theThemes.get(0)\n'elseif (numThemes>1) then\n'  MsgBox.Error(\"Too many (\"+numThemes.AsString+\") Active Themes...\",\"Make Active single Editable Theme !\")\n'else\n'  exit\n'end\n\ntheScale    = theView.ReturnScale\n\ntheName     = theTheme.getName\ntheFTab     = theTheme.getFtab\ntotFields   = theFTab.getFields\n\nnf =          (totFields.count-1)\nc =           20\n\nres = nf mod c\nn = (nf - res
-) / c\nb = (n*c) + res\n         \nfor each i in 0..n \n  from = i*c\n  to   = ((i+1)*c-1)\n  if (to > nf) then\n    to = from + res\n  end\n\n  nmFields    = {}\n  valFields   = {}\n  lstFields   = {}\n\n  ' read fields and ignore Shape field\n  for each j in from..to\n    f = totFields.Get(j)\n    if (f.getName=\"Shape\") then\n      continue\n    end\n    lstFields.Add(f)\n  end\n\n  '...try aligned left fields by spaces             \n\n  maxl = 1      \n  for each f in lstFields \n    nmf =  f.getName\n    lnf =  nmf.count\n    maxl 
-= (maxl max lnf)\n  end\n\n  for each f in lstFields\n    fnm  = f.getName\n    fout = fnm\n    dspace = (maxl - fnm.count)\n    if (dspace>0 ) then\n      buff=\"\"\n      for each i in 0..dspace\n        buff = buff + 160.AsChar\n      end\n      fout = fnm + buff\n    end\n    nmFields.Add(fout)  \n  end\n\n  numSel = theFTab.getNumSelRecords \n\n  if (numSel = 0) then return nil end\n  if (numSel > 1) then\n    MsgBox.Info(\"Please click on exactly one feature\",\"Too much features\")\n    return nil\n  end\n\n  for each sel in theFT
-ab.getSelection\n    for each f in lstFields\n      val = theFtab.ReturnValueString(f,sel)\n      if (val=\"\") then\n        val = \" \"\n      end\n      valFields.Add(val)\n    end   \n  end\n\n  if (theEditTheme = nil) then\n    theTitle = \"READ ONLY - do not edit.\"\n  else\n    theTitle = \"\"\n  end\n  \n  valUserSettings = MsgBox.MultiInput(theTitle, \"Edit Attributes\", nmFields, valFields)\n\n  if (valUserSettings.count = 0) then\n    theTheme.ClearSelection\n    exit\n  end  \n\n  for each i in 0..(lstFields.count-1)\n    f = ls
-tFields.get(i)\n    v = valUserSettings.get(i)\n\n    if (f.getName=\"Shape\") then\n      continue\n    end\n    fType = f.getType\n    aType = fType.AsString.AsTokens(\"_\").get(1)\n\n    if ((aType = \"LONG\") or (aType = \"DOUBLE\") or (aType = \"DECIMAL\") or (aType=  \"FLOAT\")) then    \n      if (v.IsNumber) then\n        val = v.AsNumber\n      end               \n    elseif (aType=\"DATE\") then\n      val = v.AsDate\n    elseif (aType=\"CHAR\") then\n      val = v\n    end\n\n    ' set values if theme is editable\n    for each sel 
-in theFTab.getSelection\n      if (theEditTheme = nil) then\n        theTheme.ClearSelection\n        exit\n      else\n        theFTab.SetValue(f,sel,val)\n      end\n    end    \n  end\nend'...if>20\n\n'# clear selection and refresh view\ntheTheme.ClearSelection\n\nfor each thm in theView.GetThemes\n  thm.Invalidate (TRUE)\nend\n\ntheView.InvalidateTOC( nil )\ntheView.Invalidate\n\nSystem.RefreshWindows\n\n"
+: \n'          1) Click on the feature, Attributes you wish to edit by this Tool.\n'          2) Makes your Edits in the Open MultiInput Box, press OK (Save Edits)or\n'             Cancel (Discard Edits.)\n\n' ###############################\n' REV: 06.12.2026, A. Boehlen\n' - The shape field will not be displayed\n' - The field alias instead of the field name is shown\n' - Refresh view after closing the attribute editor\n' - Use this tool as an alternate identify tool by clicking on a non editable feature.\n'   It wi
+ll then be possible to copy attribute values (not possible by the identify tool)\n'   In this case you will be informed that the theme is read-only.\n' ###############################\n\n\ntheView     = av.GetActiveDoc\n\nif (theView.Is(view).Not) then\n  MsgBox.Info(\"Start this tool from an active View.\",\"\")\n  return nil\nend\n\ntheDisplay  = theView.getDisplay\npt =          theDisplay.ReturnUserPoint\ntheThemes =   theView.getActiveThemes      \nfor each t in theThemes\n  if (t.CanSelect) then\n    t.SelectByPoint(pt,#V
+TAB_SELTYPE_NEW )\n  end\nend\n\ntheTheme = theView.GetActiveThemes.Get(0)\ntheEditTheme = theView.GetEditableTheme\n\ntheScale    = theView.ReturnScale\n\ntheName     = theTheme.getName\ntheFTab     = theTheme.getFtab\ntotFields   = theFTab.getFields\n\nnf =          (totFields.count-1)\nc =           20\n\nres = nf mod c\nn = (nf - res) / c\nb = (n*c) + res\n         \nfor each i in 0..n \n  from = i*c\n  to   = ((i+1)*c-1)\n  if (to > nf) then\n    to = from + res\n  end\n\n  nmFields    = {}\n  valFields   = {}\n  lstFields   = {}\n
+\n  ' read fields and ignore Shape field\n  for each j in from..to\n    f = totFields.Get(j)\n    if (f.getName=\"Shape\") then\n      continue\n    end\n    lstFields.Add(f)\n  end\n\n  '...try aligned left fields by spaces             \n\n  maxl = 1      \n  for each f in lstFields \n    nmf =  f.getName\n    lnf =  nmf.count\n    maxl = (maxl max lnf)\n  end\n\n  ' Show the field aliases\n  for each f in lstFields\n    fnm  = f.getAlias\n    fout = fnm\n    dspace = (maxl - fnm.count)\n    if (dspace>0 ) then\n      buff=\"\"\n      
+for each i in 0..dspace\n        buff = buff + 160.AsChar\n      end\n      fout = fnm + buff\n    end\n    nmFields.Add(fout)  \n  end\n\n  numSel = theFTab.getNumSelRecords \n\n  if (numSel = 0) then return nil end\n  if (numSel > 1) then\n    MsgBox.Info(\"Please click on exactly one feature\",\"Too much features\")\n    return nil\n  end\n\n  for each sel in theFTab.getSelection\n    for each f in lstFields\n      val = theFtab.ReturnValueString(f,sel)\n      if (val=\"\") then\n        val = \" \"\n      end\n      valFields.Add(va
+l)\n    end   \n  end\n\n  ' Show warning if the theme ist not in the edit mode\n  if (theEditTheme = nil) then\n    theTitle = \"                 ...::: READ ONLY - do not edit :::...\"\n  else\n    theTitle = \"\"\n  end\n  \n  valUserSettings = MsgBox.MultiInput(theTitle, \"Edit Attributes\", nmFields, valFields)\n\n  if (valUserSettings.count = 0) then\n    theTheme.ClearSelection\n    exit\n  end  \n\n  for each i in 0..(lstFields.count-1)\n    f = lstFields.get(i)\n    v = valUserSettings.get(i)\n\n    if (f.getName=\"Shape\") the
+n\n      continue\n    end\n    fType = f.getType\n    aType = fType.AsString.AsTokens(\"_\").get(1)\n\n    if ((aType = \"LONG\") or (aType = \"DOUBLE\") or (aType = \"DECIMAL\") or (aType=  \"FLOAT\")) then    \n      if (v.IsNumber) then\n        val = v.AsNumber\n      end               \n    elseif (aType=\"DATE\") then\n      val = v.AsDate\n    elseif (aType=\"CHAR\") then\n      val = v\n    end\n\n    ' set values if theme is editable\n    for each sel in theFTab.getSelection\n      if (theEditTheme = nil) then\n        theTheme.C
+learSelection\n        exit\n      else\n        theFTab.SetValue(f,sel,val)\n      end\n    end    \n  end\nend'...if>20\n\n'# clear selection and refresh view\ntheTheme.ClearSelection\n\nfor each thm in theView.GetThemes\n  thm.Invalidate (TRUE)\nend\n\ntheView.InvalidateTOC( nil )\ntheView.Invalidate\n\nSystem.RefreshWindows\n\n"
 )
 
 (Script.178
@@ -2463,20 +2463,20 @@ Value = theVTab.ReturnValue(feld, rec)\n      if (theValue.IsNumber) then\n     
 
 (Script.208
 	Name:	"Editor.ShapeProperties"
-	SourceCode:	"' uses the built-in function View.ShapeWinPopUp Open\n' 05.12.2026, A. Boehlen\n'###############################\n\ntheView = av.GetActiveDoc\n\nif (theView.Is(view).Not) then\n  MsgBox.Warning(\"Start this tool from an active View.\",\"\")\n  return nil\nend\n\ntheTheme = theView.GetEditableTheme\n\nif (theTheme = nil) then\n  MsgBox.Info(\"Start an Edit Session.\",\"No Theme in Edit Mode\")\n  return nil\nend\n\nif (av.Run(\"Editor.SubCheckTheme\", {theTheme, \"polyline-or-polygon\", \"true\", \"1\"}) = nil) then\n  return nil\nend\n\nthedial
-og=av.finddialog(\"ShapeWin\")\nif (thedialog.isopen) then\n  if ((thedialog.getobjecttag.is(list)) and (thedialog.getobjecttag.get(0).is(FTAB)) ) then\n    theFtab=thedialog.getobjecttag.get(0)\n\n    if (theTheme.getftab<>theFtab) then\n  \n    else\n      theFtab=thedialog.getobjecttag.get(0)\n      shpfld=theFtab.findfield(\"shape\")\n      therec=thedialog.getobjecttag.get(1)\n      theoldshp=thedialog.getobjecttag.get(2)\n      theFtab.BeginTransaction\n      theFtab.setvalue(shpfld,therec,theoldshp)\n      theFtab.End
-Transaction\n      theView.getdisplay.invalidaterect(theoldshp.returnextent)\n    end\n    \n  end\n\n  thedialog.findbyname(\"ShapeList\").definefromlist({})\n  thedialog.setobjecttag(NIL)\n  thedialog.close\n\n  ';''''''''''''''''''''''''''\n  \nend\n  thedialog.open\n"
+	SourceCode:	"' uses the built-in function View.ShapeWinPopUp Open\n' 06.12.2026, A. Boehlen\n'###############################\n\ntheView = av.GetActiveDoc\n\nif (theView.Is(view).Not) then\n  MsgBox.Warning(\"Start this tool from an active View.\",\"\")\n  return nil\nend\n\ntheTheme = theView.GetEditableTheme\n\nif (theTheme = nil) then\n  MsgBox.Info(\"Start an Edit Session.\",\"No Theme in Edit Mode\")\n  return nil\nend\n\nif (av.Run(\"Editor.SubCheckTheme\", {theTheme, \"point-or-polyline-or-polygon\", \"true\", \"1\"}) = nil) then\n  return nil\nend
+\n\ntheDialog=av.findDialog(\"ShapeWin\")\nif (theDialog.isOpen) then\n  if ((theDialog.getObjectTag.is(list)) and (theDialog.getObjecttag.get(0).is(FTAB)) ) then\n    theFtab = theDialog.getObjectTag.get(0)\n\n    if (theTheme.getFtab = theFtab) then\n      theFtab = theDialog.getObjectTag.get(0)\n      shpfld = theFtab.findField(\"Shape\")\n      theRec = theDialog.getObjectTag.get(1)\n      theOldShp = theDialog.getObjectTag.get(2)\n      theFtab.BeginTransaction\n      theFtab.setValue(shpfld,theRec,theOldShp)\n      the
+Ftab.EndTransaction\n      theView.getDisplay.invalidateRect(theOldShp.returnExtent)\n    end    \n  end\n\n  theDialog.findByName(\"ShapeList\").defineFromList({})\n  theDialog.setObjectTag(NIL)\n  theDialog.close  \nend\n\ntheDialog.open\n"
 )
 
 (Script.209
 	Name:	"Editor.ShapePropertiesTool"
-	SourceCode:	"' uses the built-in function View.SelectToEditTool\n' 22.01.2023, A. Boehlen\n'###############################\n\ntheView = av.GetActiveDoc\n\nif (theView.Is(view).Not) then\n  MsgBox.Warning(\"Start this tool from an active View.\",\"\")\n  return nil\nend\n\ntheView.SetSelectMode(#GRAPHICS_SELECT_VERTEX)"
+	SourceCode:	"' uses the built-in function View.SelectToEditTool\n' 05.12.2026, A. Boehlen\n'###############################\n\ntheView = av.GetActiveDoc\n\nif (theView.Is(view).Not) then\n  MsgBox.Warning(\"Start this tool from an active View.\",\"\")\n  return nil\nend\n\ntheView.SetSelectMode(#GRAPHICS_SELECT_VERTEX)"
 )
 
 (Script.210
 	Name:	"Editor.ShapePropertiesUpdate"
 	SourceCode:	"theView = av.GetActiveDoc\ntheTheme = theView.GetEditableTheme\ngCount = theView.GetGraphics.GetSelected.Count\ngcount.setformat(\"d\")\nif (gcount=1) then\n    thegraphic=theView.GetGraphics.GetSelected.get(0)\n    if (thegraphic.is(GraphicGroup)) then\n      gcount=2\n    end\nelseif (theTheme<>NIL) then\n  gCount = theTheme.GetFTab.GetSelection.Count\nelseif (theView.getactivethemes.count = 1) then\n  if (theView.getactivethemes.get(0).is(Ftheme)) then\n    gCount = theView.getactivethemes.get(0).GetFTab.GetSelection.C
-ount\n  end\nend  \n\n\ntheExt = Extension.GetExtensions.Get(\"Shape Properties Dialog, ver.1.0\")\n\nif ((gCount = 1) and (theExt <> nil)) then\n  SELF.SetEnabled(true)\nelse\n  SELF.SetEnabled(false)\nend\n\n\n\n\n"
+ount\n  end\nend  \n\n\ntheExt = Extension.GetExtensions.Get(\"Shape Properties Dialog, ver.1.0\")\n\nif ((gCount = 1) and (theExt <> nil)) then\n  SELF.SetEnabled(true)\nelse\n  SELF.SetEnabled(false)\nend\n"
 )
 
 (Script.211

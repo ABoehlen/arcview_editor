@@ -101,21 +101,21 @@
 	Scripts:	735
 	Prefs:	736
 	GUI:	744
-	WorkDir:	1700
+	WorkDir:	1703
 	WinX:	3
 	WinY:	2
 	WinW:	1362
 	WinH:	763
 	SerialNumber:	"899941126318"
-	SelColor:	1701
-	GUINames:	1702
-	GUINames:	1703
-	GUINames:	1704
+	SelColor:	1704
 	GUINames:	1705
 	GUINames:	1706
 	GUINames:	1707
 	GUINames:	1708
 	GUINames:	1709
+	GUINames:	1710
+	GUINames:	1711
+	GUINames:	1712
 	TocWidthScale:	1.00000000000000
 )
 
@@ -258,7 +258,7 @@ able must not have more than 20 Fields (because of the limitation of AV's MultiI
 (FTheme.22
 	Name:	"Polygon.shp"
 	Source:	23
-	Flags:	0x06
+	Flags:	0x07
 	Legend:	35
 	Threshold:	48
 	View:	49
@@ -313,7 +313,7 @@ able must not have more than 20 Fields (because of the limitation of AV's MultiI
 (Field.28
 	Name:	"Id"
 	Btab:	27
-	Alias:	"Id"
+	Alias:	"ganz langer Aliasname"
 	Visible:	1
 	Type:	9
 	Order:	-1
@@ -498,10 +498,10 @@ able must not have more than 20 Fields (because of the limitation of AV's MultiI
 )
 
 (MapDpy.57
-	Left:	-1.58456628510847
-	Bottom:	0.23415359664317
-	Top:	2.08408792396937
-	Right:	-0.48324334903438
+	Left:	599194.85354412498000
+	Bottom:	199718.42294988764000
+	Top:	200270.66103392150000
+	Right:	599849.69860896876000
 	Scale:	58
 	FrameTop:	4.48958333333333
 	FrameRight:	5.64583333333333
@@ -511,7 +511,7 @@ able must not have more than 20 Fields (because of the limitation of AV's MultiI
 )
 
 (Numb.58
-	N:	2.42688795327255
+	N:	0.00812979666404
 )
 
 (PageDpy.59
@@ -531,8 +531,8 @@ able must not have more than 20 Fields (because of the limitation of AV's MultiI
 )
 
 (PointD.61
-	x:	-2.17991981799045
-	y:	1.88235494627951
+	x:	599192.98329790030000
+	y:	200233.50348302364000
 )
 
 (Numb.62
@@ -541,7 +541,7 @@ able must not have more than 20 Fields (because of the limitation of AV's MultiI
 (FTheme.63
 	Name:	"Polyline.shp"
 	Source:	64
-	Flags:	0x07
+	Flags:	0x06
 	Legend:	75
 	Threshold:	84
 	View:	49
@@ -1134,7 +1134,7 @@ able must not have more than 20 Fields (because of the limitation of AV's MultiI
 	Name:	"Editor"
 	Creator:	"adrian"
 	CreationDate:	"Sam 06 Apr 2013 14:57:19 CEST"
-	Comments:	"Version 3.4"
+	Comments:	"Version 3.5"
 	GUIName:	"DialogEditor"
 	Win:	149
 	CSMgr:	150
@@ -3070,8 +3070,8 @@ able must not have more than 20 Fields (because of the limitation of AV's MultiI
 )
 
 (AVIcon.284
-	Name:	"Classify"
-	Res:	"Icons.Classify"
+	Name:	"Legend"
+	Res:	"Icons.Legend"
 
 )
 
@@ -3096,8 +3096,8 @@ able must not have more than 20 Fields (because of the limitation of AV's MultiI
 
 (AVDLog.288
 	Name:	"Editor"
-	X:	116
-	Y:	90
+	X:	126
+	Y:	134
 	W:	870
 	H:	40
 	ConstrainedControlNames:	289
@@ -4943,8 +4943,8 @@ able must not have more than 20 Fields (because of the limitation of AV's MultiI
 )
 
 (AVIcon.432
-	Name:	"Classify"
-	Res:	"Icons.Classify"
+	Name:	"Legend"
+	Res:	"Icons.Legend"
 
 )
 
@@ -5377,14 +5377,14 @@ earStatus\n      av.ShowMsg(\"Can't delete any more vertices\")\n      exit \n  
 	DocExts:	498
 	Source:	"'Author  : Georg A.Zelenin, Odessa(UKRAINE)\n'          Position:GIS programmer.  \n'          Municipality Dpt.on Land Resources and Parcels Control\n'          (tel/fax.(0482) 373 076 )\n'    \n'Script Class: Simple User Edit Interface - \"One Click Editors\". \n'Script Name:  View_CorrFeatureAttr\n'\n'Title:   Single-Click Themes Attributes Edits directly from the View.\n'    .                    \n'Topics:  Pick Up (Click) on the Feature ( Polygon,PolyLine,Point) \n'         wich Atributes row you wish to edit. Scri
 pt Tool unfolds-Open \n'         the MultiInput Box, where each attribute Field looks like \n'         editable text line.\n'         Each Input Box contains up to 20 lines (total Screen)\n'         and automatically gives new portion of the data if number of \n'         the DB fields are more then 20 (Cadastre DB e.c.t.),  \n'  \n'      For a Numeric/String Fiels only.\n'       \n'Usage: \n'      Preparation step \n'          a) Attach the compiled Script on Tool/Apply button in a View environment.\n'      Usage steps
-: \n'          1) Click on the feature, Attributes you wish to edit by this Tool.\n'          2) Makes your Edits in the Open MultiInput Box, press OK (Save Edits)or\n'             Cancel (Discard Edits.)\n\n' ###############################\n' REV: 18.01.2026, A. Boehlen\n' - The shape field will not be displayed\n' - Refresh view after closing the attribute editor\n' - Use this tool as an alternate identify tool by clicking on a non editable feature.\n'   It will then be possible to copy attribute values (not possi
-ble by the identify tool)\n'   In this case you will be informed that the theme is read-only.\n' ###############################\n\n\ntheView     = av.GetActiveDoc\n\nif (theView.Is(view).Not) then\n  MsgBox.Info(\"Start this tool from an active View.\",\"\")\n  return nil\nend\n\ntheDisplay  = theView.getDisplay\npt =          theDisplay.ReturnUserPoint\ntheThemes =   theView.getActiveThemes      \nfor each t in theThemes\n  if (t.CanSelect) then\n    t.SelectByPoint(pt,#VTAB_SELTYPE_NEW )\n  end\nend\n\ntheTheme = theView.GetActi
-veThemes.Get(0)\ntheEditTheme = theView.GetEditableTheme\n\n'numThemes=theThemes.Count \n'if (numThemes=1) then        \n'  theTheme = theThemes.get(0)\n'elseif (numThemes>1) then\n'  MsgBox.Error(\"Too many (\"+numThemes.AsString+\") Active Themes...\",\"Make Active single Editable Theme !\")\n'else\n'  exit\n'end\n\ntheScale    = theView.ReturnScale\n\ntheName     = theTheme.getName\ntheFTab     = theTheme.getFtab\ntotFields   = theFTab.getFields\n\nnf =          (totFields.count-1)\nc =           20\n\nres = nf mod c\nn = (nf - res
-) / c\nb = (n*c) + res\n         \nfor each i in 0..n \n  from = i*c\n  to   = ((i+1)*c-1)\n  if (to > nf) then\n    to = from + res\n  end\n\n  nmFields    = {}\n  valFields   = {}\n  lstFields   = {}\n\n  ' read fields and ignore Shape field\n  for each j in from..to\n    f = totFields.Get(j)\n    if (f.getName=\"Shape\") then\n      continue\n    end\n    lstFields.Add(f)\n  end\n\n  '...try aligned left fields by spaces             \n\n  maxl = 1      \n  for each f in lstFields \n    nmf =  f.getName\n    lnf =  nmf.count\n    maxl 
-= (maxl max lnf)\n  end\n\n  for each f in lstFields\n    fnm  = f.getName\n    fout = fnm\n    dspace = (maxl - fnm.count)\n    if (dspace>0 ) then\n      buff=\"\"\n      for each i in 0..dspace\n        buff = buff + 160.AsChar\n      end\n      fout = fnm + buff\n    end\n    nmFields.Add(fout)  \n  end\n\n  numSel = theFTab.getNumSelRecords \n\n  if (numSel = 0) then return nil end\n  if (numSel > 1) then\n    MsgBox.Info(\"Please click on exactly one feature\",\"Too much features\")\n    return nil\n  end\n\n  for each sel in theFT
-ab.getSelection\n    for each f in lstFields\n      val = theFtab.ReturnValueString(f,sel)\n      if (val=\"\") then\n        val = \" \"\n      end\n      valFields.Add(val)\n    end   \n  end\n\n  if (theEditTheme = nil) then\n    theTitle = \"READ ONLY - do not edit.\"\n  else\n    theTitle = \"\"\n  end\n  \n  valUserSettings = MsgBox.MultiInput(theTitle, \"Edit Attributes\", nmFields, valFields)\n\n  if (valUserSettings.count = 0) then\n    theTheme.ClearSelection\n    exit\n  end  \n\n  for each i in 0..(lstFields.count-1)\n    f = ls
-tFields.get(i)\n    v = valUserSettings.get(i)\n\n    if (f.getName=\"Shape\") then\n      continue\n    end\n    fType = f.getType\n    aType = fType.AsString.AsTokens(\"_\").get(1)\n\n    if ((aType = \"LONG\") or (aType = \"DOUBLE\") or (aType = \"DECIMAL\") or (aType=  \"FLOAT\")) then    \n      if (v.IsNumber) then\n        val = v.AsNumber\n      end               \n    elseif (aType=\"DATE\") then\n      val = v.AsDate\n    elseif (aType=\"CHAR\") then\n      val = v\n    end\n\n    ' set values if theme is editable\n    for each sel 
-in theFTab.getSelection\n      if (theEditTheme = nil) then\n        theTheme.ClearSelection\n        exit\n      else\n        theFTab.SetValue(f,sel,val)\n      end\n    end    \n  end\nend'...if>20\n\n'# clear selection and refresh view\ntheTheme.ClearSelection\n\nfor each thm in theView.GetThemes\n  thm.Invalidate (TRUE)\nend\n\ntheView.InvalidateTOC( nil )\ntheView.Invalidate\n\nSystem.RefreshWindows\n\n"
+: \n'          1) Click on the feature, Attributes you wish to edit by this Tool.\n'          2) Makes your Edits in the Open MultiInput Box, press OK (Save Edits)or\n'             Cancel (Discard Edits.)\n\n' ###############################\n' REV: 06.12.2026, A. Boehlen\n' - The shape field will not be displayed\n' - The field alias instead of the field name is shown\n' - Refresh view after closing the attribute editor\n' - Use this tool as an alternate identify tool by clicking on a non editable feature.\n'   It wi
+ll then be possible to copy attribute values (not possible by the identify tool)\n'   In this case you will be informed that the theme is read-only.\n' ###############################\n\n\ntheView     = av.GetActiveDoc\n\nif (theView.Is(view).Not) then\n  MsgBox.Info(\"Start this tool from an active View.\",\"\")\n  return nil\nend\n\ntheDisplay  = theView.getDisplay\npt =          theDisplay.ReturnUserPoint\ntheThemes =   theView.getActiveThemes      \nfor each t in theThemes\n  if (t.CanSelect) then\n    t.SelectByPoint(pt,#V
+TAB_SELTYPE_NEW )\n  end\nend\n\ntheTheme = theView.GetActiveThemes.Get(0)\ntheEditTheme = theView.GetEditableTheme\n\ntheScale    = theView.ReturnScale\n\ntheName     = theTheme.getName\ntheFTab     = theTheme.getFtab\ntotFields   = theFTab.getFields\n\nnf =          (totFields.count-1)\nc =           20\n\nres = nf mod c\nn = (nf - res) / c\nb = (n*c) + res\n         \nfor each i in 0..n \n  from = i*c\n  to   = ((i+1)*c-1)\n  if (to > nf) then\n    to = from + res\n  end\n\n  nmFields    = {}\n  valFields   = {}\n  lstFields   = {}\n
+\n  ' read fields and ignore Shape field\n  for each j in from..to\n    f = totFields.Get(j)\n    if (f.getName=\"Shape\") then\n      continue\n    end\n    lstFields.Add(f)\n  end\n\n  '...try aligned left fields by spaces             \n\n  maxl = 1      \n  for each f in lstFields \n    nmf =  f.getName\n    lnf =  nmf.count\n    maxl = (maxl max lnf)\n  end\n\n  ' Show the field aliases\n  for each f in lstFields\n    fnm  = f.getAlias\n    fout = fnm\n    dspace = (maxl - fnm.count)\n    if (dspace>0 ) then\n      buff=\"\"\n      
+for each i in 0..dspace\n        buff = buff + 160.AsChar\n      end\n      fout = fnm + buff\n    end\n    nmFields.Add(fout)  \n  end\n\n  numSel = theFTab.getNumSelRecords \n\n  if (numSel = 0) then return nil end\n  if (numSel > 1) then\n    MsgBox.Info(\"Please click on exactly one feature\",\"Too much features\")\n    return nil\n  end\n\n  for each sel in theFTab.getSelection\n    for each f in lstFields\n      val = theFtab.ReturnValueString(f,sel)\n      if (val=\"\") then\n        val = \" \"\n      end\n      valFields.Add(va
+l)\n    end   \n  end\n\n  ' Show warning if the theme ist not in the edit mode\n  if (theEditTheme = nil) then\n    theTitle = \"                 ...::: READ ONLY - do not edit :::...\"\n  else\n    theTitle = \"\"\n  end\n  \n  valUserSettings = MsgBox.MultiInput(theTitle, \"Edit Attributes\", nmFields, valFields)\n\n  if (valUserSettings.count = 0) then\n    theTheme.ClearSelection\n    exit\n  end  \n\n  for each i in 0..(lstFields.count-1)\n    f = lstFields.get(i)\n    v = valUserSettings.get(i)\n\n    if (f.getName=\"Shape\") the
+n\n      continue\n    end\n    fType = f.getType\n    aType = fType.AsString.AsTokens(\"_\").get(1)\n\n    if ((aType = \"LONG\") or (aType = \"DOUBLE\") or (aType = \"DECIMAL\") or (aType=  \"FLOAT\")) then    \n      if (v.IsNumber) then\n        val = v.AsNumber\n      end               \n    elseif (aType=\"DATE\") then\n      val = v.AsDate\n    elseif (aType=\"CHAR\") then\n      val = v\n    end\n\n    ' set values if theme is editable\n    for each sel in theFTab.getSelection\n      if (theEditTheme = nil) then\n        theTheme.C
+learSelection\n        exit\n      else\n        theFTab.SetValue(f,sel,val)\n      end\n    end    \n  end\nend'...if>20\n\n'# clear selection and refresh view\ntheTheme.ClearSelection\n\nfor each thm in theView.GetThemes\n  thm.Invalidate (TRUE)\nend\n\ntheView.InvalidateTOC( nil )\ntheView.Invalidate\n\nSystem.RefreshWindows\n\n"
 	SearchStr:	"select"
 )
 
@@ -6255,15 +6255,15 @@ Value = theVTab.ReturnValue(feld, rec)\n      if (theValue.IsNumber) then\n     
 	Win:	620
 	CSMgr:	621
 	DocExts:	622
-	Source:	"' uses the built-in function View.ShapeWinPopUp Open\n' 05.12.2026, A. Boehlen\n'###############################\n\ntheView = av.GetActiveDoc\n\nif (theView.Is(view).Not) then\n  MsgBox.Warning(\"Start this tool from an active View.\",\"\")\n  return nil\nend\n\ntheTheme = theView.GetEditableTheme\n\nif (theTheme = nil) then\n  MsgBox.Info(\"Start an Edit Session.\",\"No Theme in Edit Mode\")\n  return nil\nend\n\nif (av.Run(\"Editor.SubCheckTheme\", {theTheme, \"polyline-or-polygon\", \"true\", \"1\"}) = nil) then\n  return nil\nend\n\nthedial
-og=av.finddialog(\"ShapeWin\")\nif (thedialog.isopen) then\n  if ((thedialog.getobjecttag.is(list)) and (thedialog.getobjecttag.get(0).is(FTAB)) ) then\n    theFtab=thedialog.getobjecttag.get(0)\n\n    if (theTheme.getftab<>theFtab) then\n  \n    else\n      theFtab=thedialog.getobjecttag.get(0)\n      shpfld=theFtab.findfield(\"shape\")\n      therec=thedialog.getobjecttag.get(1)\n      theoldshp=thedialog.getobjecttag.get(2)\n      theFtab.BeginTransaction\n      theFtab.setvalue(shpfld,therec,theoldshp)\n      theFtab.End
-Transaction\n      theView.getdisplay.invalidaterect(theoldshp.returnextent)\n    end\n    \n  end\n\n  thedialog.findbyname(\"ShapeList\").definefromlist({})\n  thedialog.setobjecttag(NIL)\n  thedialog.close\n\n  ';''''''''''''''''''''''''''\n  \nend\n  thedialog.open\n"
+	Source:	"' uses the built-in function View.ShapeWinPopUp Open\n' 06.12.2026, A. Boehlen\n'###############################\n\ntheView = av.GetActiveDoc\n\nif (theView.Is(view).Not) then\n  MsgBox.Warning(\"Start this tool from an active View.\",\"\")\n  return nil\nend\n\ntheTheme = theView.GetEditableTheme\n\nif (theTheme = nil) then\n  MsgBox.Info(\"Start an Edit Session.\",\"No Theme in Edit Mode\")\n  return nil\nend\n\nif (av.Run(\"Editor.SubCheckTheme\", {theTheme, \"point-or-polyline-or-polygon\", \"true\", \"1\"}) = nil) then\n  return nil\nend
+\n\ntheDialog=av.findDialog(\"ShapeWin\")\nif (theDialog.isOpen) then\n  if ((theDialog.getObjectTag.is(list)) and (theDialog.getObjecttag.get(0).is(FTAB)) ) then\n    theFtab = theDialog.getObjectTag.get(0)\n\n    if (theTheme.getFtab = theFtab) then\n      theFtab = theDialog.getObjectTag.get(0)\n      shpfld = theFtab.findField(\"Shape\")\n      theRec = theDialog.getObjectTag.get(1)\n      theOldShp = theDialog.getObjectTag.get(2)\n      theFtab.BeginTransaction\n      theFtab.setValue(shpfld,theRec,theOldShp)\n      the
+Ftab.EndTransaction\n      theView.getDisplay.invalidateRect(theOldShp.returnExtent)\n    end    \n  end\n\n  theDialog.findByName(\"ShapeList\").defineFromList({})\n  theDialog.setObjectTag(NIL)\n  theDialog.close  \nend\n\ntheDialog.open\n"
 )
 
 (DocWin.620
 	Owner:	619
-	X:	91
-	Y:	50
+	X:	299
+	Y:	48
 	W:	964
 	H:	550
 )
@@ -6283,15 +6283,15 @@ Transaction\n      theView.getdisplay.invalidaterect(theoldshp.returnextent)\n  
 	Win:	624
 	CSMgr:	625
 	DocExts:	626
-	Source:	"' uses the built-in function View.SelectToEditTool\n' 22.01.2023, A. Boehlen\n'###############################\n\ntheView = av.GetActiveDoc\n\nif (theView.Is(view).Not) then\n  MsgBox.Warning(\"Start this tool from an active View.\",\"\")\n  return nil\nend\n\ntheView.SetSelectMode(#GRAPHICS_SELECT_VERTEX)"
+	Source:	"' uses the built-in function View.SelectToEditTool\n' 05.12.2026, A. Boehlen\n'###############################\n\ntheView = av.GetActiveDoc\n\nif (theView.Is(view).Not) then\n  MsgBox.Warning(\"Start this tool from an active View.\",\"\")\n  return nil\nend\n\ntheView.SetSelectMode(#GRAPHICS_SELECT_VERTEX)"
 )
 
 (DocWin.624
 	Owner:	623
-	X:	20
-	Y:	20
-	W:	363
-	H:	245
+	X:	600
+	Y:	93
+	W:	720
+	H:	392
 )
 
 (CSMgr.625
@@ -6310,15 +6310,15 @@ Transaction\n      theView.getdisplay.invalidaterect(theoldshp.returnextent)\n  
 	CSMgr:	629
 	DocExts:	630
 	Source:	"theView = av.GetActiveDoc\ntheTheme = theView.GetEditableTheme\ngCount = theView.GetGraphics.GetSelected.Count\ngcount.setformat(\"d\")\nif (gcount=1) then\n    thegraphic=theView.GetGraphics.GetSelected.get(0)\n    if (thegraphic.is(GraphicGroup)) then\n      gcount=2\n    end\nelseif (theTheme<>NIL) then\n  gCount = theTheme.GetFTab.GetSelection.Count\nelseif (theView.getactivethemes.count = 1) then\n  if (theView.getactivethemes.get(0).is(Ftheme)) then\n    gCount = theView.getactivethemes.get(0).GetFTab.GetSelection.C
-ount\n  end\nend  \n\n\ntheExt = Extension.GetExtensions.Get(\"Shape Properties Dialog, ver.1.0\")\n\nif ((gCount = 1) and (theExt <> nil)) then\n  SELF.SetEnabled(true)\nelse\n  SELF.SetEnabled(false)\nend\n\n\n\n\n"
+ount\n  end\nend  \n\n\ntheExt = Extension.GetExtensions.Get(\"Shape Properties Dialog, ver.1.0\")\n\nif ((gCount = 1) and (theExt <> nil)) then\n  SELF.SetEnabled(true)\nelse\n  SELF.SetEnabled(false)\nend\n"
 )
 
 (DocWin.628
 	Owner:	627
 	X:	35
 	Y:	35
-	W:	363
-	H:	245
+	W:	913
+	H:	465
 )
 
 (CSMgr.629
@@ -6951,7 +6951,7 @@ GUI <> nil) then\n  '# prüfen, ob die Schaltflaeche schon existiert\n  if(viewGU
 	CSMgr:	721
 	DocExts:	722
 	Source:	"'#########################################################################\n'#\n'# Filename:     Ext.Make.ave\n'# Author:       Adrian Boehlen\n'# Date:         18.01.2026\n'# Version:      0.6\n'#\n'# Purpose:      erstellt die Extension\n'#               Zum Erstellen der Extension NUR dieses Script ausfuehren\n'#\n'#########################################################################\n\n'# Make the extension object \nEditor = Extension.Make(\"$AVHOME\\projects\\editor\\Editor.avx\".AsFileName,\n\"Editor\",av.FindScript(\"
-Ext.Inst\"),av.FindScript(\"Ext.Unin\"), {\"$AVBIN\\avdlog.dll\".AsFileName})\n\nEditor.SetExtVersion(3)\n\n'# Beschreibung (Version jeweils anpassen)\nEditor.SetAbout(\"Editor-Toolbar (v3.4) \")\nEditor.SetUnloadScript(av.FindScript(\"Ext.Unload\"))\n\n'# Schaltflaeche und Dialog hinzufuegen\nSchaltflaeche = ( av.FindGUI( \"View\").GetButtonBar.findbyscript(\"Editor.start\"))  \nEditorDialog = av.FindDialog(\"Editor\")\nEditor.Add( Schaltflaeche)\nEditor.Add(EditorDialog)\n\nfor each aDoc in av.GetProject.GetDocs\n  if (aDoc.Is(SEd)) th
+Ext.Inst\"),av.FindScript(\"Ext.Unin\"), {\"$AVBIN\\avdlog.dll\".AsFileName})\n\nEditor.SetExtVersion(3)\n\n'# Beschreibung (Version jeweils anpassen)\nEditor.SetAbout(\"Editor-Toolbar (v3.5) \")\nEditor.SetUnloadScript(av.FindScript(\"Ext.Unload\"))\n\n'# Schaltflaeche und Dialog hinzufuegen\nSchaltflaeche = ( av.FindGUI( \"View\").GetButtonBar.findbyscript(\"Editor.start\"))  \nEditorDialog = av.FindDialog(\"Editor\")\nEditor.Add( Schaltflaeche)\nEditor.Add(EditorDialog)\n\nfor each aDoc in av.GetProject.GetDocs\n  if (aDoc.Is(SEd)) th
 en\n    if (aDoc.GetName.Contains(\"Editor.\")) then\n      if (aDoc.IsCompiled.Not) then\n        aDoc.Compile\n      end\n      Editor.Add(av.FindScript(aDoc.GetName))\n    end\n  end\nend\n\nEditor.Commit\n"
 	SearchStr:	"unload"
 )
@@ -7054,26 +7054,26 @@ alog entfernen\nviewGUI.GetButtonBar.remove(viewGUI.GetButtonBar.findbyscript( \
 
 (NameDict.736
 	Obj:	737
-	Obj:	740
+	Obj:	738
 	Obj:	741
 )
 
 (AVDict.737
-	InternalName:	"Dialog Designer"
-	Key:	738
-	Value:	739
+	InternalName:	"Table of Contents Defaults Dialog"
 )
 
-(AVStr.738
+(AVDict.738
+	InternalName:	"Dialog Designer"
+	Key:	739
+	Value:	740
+)
+
+(AVStr.739
 	S:	"IsVisible"
 )
 
-(Bool.739
+(Bool.740
 	Truth:	1
-)
-
-(AVDict.740
-	InternalName:	"Table of Contents Defaults Dialog"
 )
 
 (AVDict.741
@@ -7095,9 +7095,9 @@ alog entfernen\nviewGUI.GetButtonBar.remove(viewGUI.GetButtonBar.findbyscript( \
 	Modified:	1
 	Visible:	1
 	MenuBar:	745
-	ButnBar:	864
-	Popups:	907
-	ToolBar:	929
+	ButnBar:	865
+	Popups:	908
+	ToolBar:	930
 	NewScript:	"View.New"
 	OpenScript:	"Doc.Open"
 	ActionScript:	"Doc.Action"
@@ -7105,7 +7105,7 @@ alog entfernen\nviewGUI.GetButtonBar.remove(viewGUI.GetButtonBar.findbyscript( \
 	OpenUpdateScript:	"Doc.OpenUpdate"
 	ActionUpdateScript:	"Doc.ActionUpdate"
 	Title:	"Views"
-	Icon:	1006
+	Icon:	1007
 )
 
 (MenuBar.745
@@ -7115,7 +7115,7 @@ alog entfernen\nviewGUI.GetButtonBar.remove(viewGUI.GetButtonBar.findbyscript( \
 	Child:	806
 	Child:	829
 	Child:	847
-	Child:	859
+	Child:	860
 )
 
 (PMenu.746
@@ -7584,6 +7584,7 @@ alog entfernen\nviewGUI.GetButtonBar.remove(viewGUI.GetButtonBar.findbyscript( \
 )
 
 (Choice.802
+	Disabled:	1
 	Help:	"Goes back to the previous extent you were viewing"
 	HelpTopic:	"Zoom_Previous"
 	Update:	"View.UndoZoomUpdate"
@@ -7960,6 +7961,7 @@ alog entfernen\nviewGUI.GetButtonBar.remove(viewGUI.GetButtonBar.findbyscript( \
 	Child:	856
 	Child:	857
 	Child:	858
+	Child:	859
 	Label:	"&Window"
 )
 
@@ -8004,7 +8006,7 @@ alog entfernen\nviewGUI.GetButtonBar.remove(viewGUI.GetButtonBar.findbyscript( \
 )
 
 (AVStr.855
-	S:	"editor.apr Editor View1"
+	S:	"editor.apr Editor Editor.ShapeProperties View1"
 )
 
 (Choice.856
@@ -8022,22 +8024,29 @@ alog entfernen\nviewGUI.GetButtonBar.remove(viewGUI.GetButtonBar.findbyscript( \
 )
 
 (Choice.858
-	Help:	"Activates View1"
-	Label:	"&3 View1"
+	Help:	"Activates Editor.ShapeProperties"
+	Label:	"&3 Editor.ShapeProperties"
 	Click:	"WindowActivate"
 	Shortcut:	"Keys.None"
 )
 
-(PMenu.859
+(Choice.859
+	Help:	"Activates View1"
+	Label:	"&4 View1"
+	Click:	"WindowActivate"
+	Shortcut:	"Keys.None"
+)
+
+(PMenu.860
 	InternalName:	"Help"
-	Child:	860
 	Child:	861
 	Child:	862
 	Child:	863
+	Child:	864
 	Label:	"&Help"
 )
 
-(Choice.860
+(Choice.861
 	Help:	"Displays the dialog for browsing and searching ArcView's help system"
 	HelpTopic:	"Help_on_Help_Topics"
 	Label:	"Help &Topics..."
@@ -8045,7 +8054,7 @@ alog entfernen\nviewGUI.GetButtonBar.remove(viewGUI.GetButtonBar.findbyscript( \
 	Shortcut:	"Keys.None"
 )
 
-(Choice.861
+(Choice.862
 	Help:	"Provides instructions for how to obtain help from ArcView"
 	HelpTopic:	"Help_on_How_to_Get_Help"
 	Label:	"&How to Get Help..."
@@ -8053,10 +8062,10 @@ alog entfernen\nviewGUI.GetButtonBar.remove(viewGUI.GetButtonBar.findbyscript( \
 	Shortcut:	"Keys.None"
 )
 
-(Space.862
+(Space.863
 )
 
-(Choice.863
+(Choice.864
 	Help:	"Provides information about ArcView"
 	HelpTopic:	"About"
 	Label:	"&About ArcView..."
@@ -8064,69 +8073,69 @@ alog entfernen\nviewGUI.GetButtonBar.remove(viewGUI.GetButtonBar.findbyscript( \
 	Shortcut:	"Keys.None"
 )
 
-(ButnBar.864
-	Child:	865
-	Child:	867
+(ButnBar.865
+	Child:	866
 	Child:	868
-	Child:	870
-	Child:	872
+	Child:	869
+	Child:	871
 	Child:	873
-	Child:	875
-	Child:	877
-	Child:	879
+	Child:	874
+	Child:	876
+	Child:	878
 	Child:	880
-	Child:	882
-	Child:	884
-	Child:	886
+	Child:	881
+	Child:	883
+	Child:	885
 	Child:	887
-	Child:	889
-	Child:	891
-	Child:	893
-	Child:	895
-	Child:	897
-	Child:	899
+	Child:	888
+	Child:	890
+	Child:	892
+	Child:	894
+	Child:	896
+	Child:	898
 	Child:	900
-	Child:	902
-	Child:	904
+	Child:	901
+	Child:	903
 	Child:	905
+	Child:	906
 )
 
-(Butn.865
+(Butn.866
 	Help:	"Save Project//Saves the current project"
 	HelpTopic:	"Save_Project"
-	Icon:	866
+	Icon:	867
 	Click:	"Project.Save"
 )
 
-(AVIcon.866
+(AVIcon.867
 	Name:	"Save"
 	Res:	"Icons.Save"
 
 )
 
-(Space.867
+(Space.868
 )
 
-(Butn.868
+(Butn.869
 	Help:	"Add Theme//Inserts themes into the view"
 	HelpTopic:	"Add_Theme"
-	Icon:	869
+	Icon:	870
 	Click:	"View.Add"
 )
 
-(AVIcon.869
+(AVIcon.870
 	Name:	"AddTheme"
 	Res:	"Icons.AddTheme"
 
 )
 
-(Butn.870
+(Butn.871
 	Help:	"Start Editor toolbar//"
-	Icon:	871
+	Icon:	872
 	Click:	"Editor.start"
 )
 
-(AVIcon.871
+(AVIcon.872
 	Name:	"start_editing2.bmp"
 	Data:	4e442049 6d616765 00010016 00170000 
 	Data:	0228d8d8 d8d8d8d8 d8d8d8d8 d8d8d8d8 
@@ -8232,238 +8241,238 @@ alog entfernen\nviewGUI.GetButtonBar.remove(viewGUI.GetButtonBar.findbyscript( \
 	Data:	0000
 )
 
-(Space.872
+(Space.873
 )
 
-(Butn.873
+(Butn.874
 	Help:	"Theme Properties//Displays the dialog box to edit properties of the active theme"
 	HelpTopic:	"Theme_Properties"
 	Update:	"View.ActiveThemesUpdate"
-	Icon:	874
+	Icon:	875
 	Click:	"View.ThemeProperties"
 )
 
-(AVIcon.874
+(AVIcon.875
 	Name:	"Props"
 	Res:	"Icons.Props"
 
 )
 
-(Butn.875
+(Butn.876
 	Help:	"Edit Legend//Displays the legends of the active themes"
 	HelpTopic:	"Edit_Legend"
 	Update:	"View.ActiveThemesUpdate"
-	Icon:	876
+	Icon:	877
 	Click:	"View.EditLegendClick"
 )
 
-(AVIcon.876
+(AVIcon.877
 	Name:	"Legend"
 	Res:	"Icons.Legend"
 
 )
 
-(Butn.877
+(Butn.878
 	Help:	"Open Theme Table//Opens the tables of the active themes"
 	HelpTopic:	"Open_Theme_Table"
 	Update:	"View.TabularThemesUpdate"
-	Icon:	878
+	Icon:	879
 	Click:	"View.ShowTable"
 )
 
-(AVIcon.878
+(AVIcon.879
 	Name:	"Table"
 	Res:	"Icons.Table"
 
 )
 
-(Space.879
+(Space.880
 )
 
-(Butn.880
+(Butn.881
 	Help:	"Find//Finds features in the active themes using the text you enter"
 	HelpTopic:	"Find"
 	Update:	"View.TabularThemesUpdate"
-	Icon:	881
+	Icon:	882
 	Click:	"View.Find"
 )
 
-(AVIcon.881
+(AVIcon.882
 	Name:	"Find"
 	Res:	"Icons.Find"
 
 )
 
-(Butn.882
+(Butn.883
 	Disabled:	1
 	Help:	"Locate Address//Locates an address in the active, matchable theme"
 	HelpTopic:	"Locate_Address"
 	Update:	"View.LocateUpdate"
-	Icon:	883
+	Icon:	884
 	Click:	"View.Locate"
 )
 
-(AVIcon.883
+(AVIcon.884
 	Name:	"AddMatch"
 	Res:	"Icons.AddMatch"
 
 )
 
-(Butn.884
+(Butn.885
 	Help:	"Query Builder//Displays the Query Builder to select features with a logical expression"
 	HelpTopic:	"Query_Builder"
 	Update:	"View.AttributeThemesUpdate"
-	Icon:	885
+	Icon:	886
 	Click:	"View.Query"
 )
 
-(AVIcon.885
+(AVIcon.886
 	Name:	"QueryBuilder"
 	Res:	"Icons.QueryBuilder"
 
 )
 
-(Space.886
+(Space.887
 )
 
-(Butn.887
+(Butn.888
 	Help:	"Zoom to Full Extent//Zooms to the extent of all themes"
 	HelpTopic:	"Zoom_to_Full_Extent"
 	Update:	"View.HasDataUpdate"
-	Icon:	888
+	Icon:	889
 	Click:	"View.ZoomFullExtent"
 )
 
-(AVIcon.888
+(AVIcon.889
 	Name:	"ZoomView"
 	Res:	"Icons.ZoomView"
 
 )
 
-(Butn.889
+(Butn.890
 	Help:	"Zoom to Active Theme(s)//Zooms to the extent of active themes"
 	HelpTopic:	"Zoom_to_Active_Theme"
 	Update:	"View.ActiveThemesUpdate"
-	Icon:	890
+	Icon:	891
 	Click:	"View.ZoomToThemes"
 )
 
-(AVIcon.890
+(AVIcon.891
 	Name:	"ZoomTheme"
 	Res:	"Icons.ZoomTheme"
 
 )
 
-(Butn.891
+(Butn.892
 	Help:	"Zoom to Selected//Zooms to the extent of the selected features"
 	HelpTopic:	"Zoom_to_Selected"
 	Update:	"View.SelectableThemesUpdate"
-	Icon:	892
+	Icon:	893
 	Click:	"View.ZoomToSelected"
 )
 
-(AVIcon.892
+(AVIcon.893
 	Name:	"ZoomToSelected"
 	Res:	"Icons.ZoomToSelected"
 
 )
 
-(Butn.893
+(Butn.894
 	Help:	"Zoom In//Zooms in on the center of the display"
 	HelpTopic:	"Zoom_In"
 	Update:	"View.HasDataUpdate"
-	Icon:	894
+	Icon:	895
 	Click:	"View.ZoomIn"
 )
 
-(AVIcon.894
+(AVIcon.895
 	Name:	"ZoomIn"
 	Res:	"Icons.ZoomIn"
 
 )
 
-(Butn.895
+(Butn.896
 	Help:	"Zoom Out//Zooms out from the center of the display"
 	HelpTopic:	"Zoom_Out"
 	Update:	"View.HasDataUpdate"
-	Icon:	896
+	Icon:	897
 	Click:	"View.ZoomOut"
 )
 
-(AVIcon.896
+(AVIcon.897
 	Name:	"ZoomOut"
 	Res:	"Icons.ZoomOut"
 
 )
 
-(Butn.897
+(Butn.898
+	Disabled:	1
 	Help:	"Zoom to Previous Extent//Goes back to the previous extent you were viewing"
 	HelpTopic:	"Zoom_Previous"
 	Update:	"View.UndoZoomUpdate"
-	Icon:	898
+	Icon:	899
 	Click:	"View.UndoZoom"
 )
 
-(AVIcon.898
+(AVIcon.899
 	Name:	"ZoomPrevious"
 	Res:	"Icons.ZoomPrevious"
 
 )
 
-(Space.899
+(Space.900
 )
 
-(Butn.900
+(Butn.901
 	Disabled:	1
 	Help:	"Select Features Using Graphic//Selects features in active themes using selected graphics"
 	HelpTopic:	"Select_Features_Using_Graphic"
 	Update:	"View.SpatialSelectUpdate"
-	Icon:	901
+	Icon:	902
 	Click:	"View.SpatialSelect"
 )
 
-(AVIcon.901
+(AVIcon.902
 	Name:	"SpatialSelect"
 	Res:	"Icons.SpatialSelect"
 
 )
 
-(Butn.902
+(Butn.903
 	Help:	"Clear Selected Features//Unselects the selected features of all active themes"
 	HelpTopic:	"Clear_Selected_Features"
 	Update:	"View.AttributeThemesUpdate"
-	Icon:	903
+	Icon:	904
 	Click:	"View.ClearSelect"
 )
 
-(AVIcon.903
+(AVIcon.904
 	Name:	"SelectNone"
 	Res:	"Icons.SelectNone"
 
 )
 
-(Space.904
+(Space.905
 )
 
-(Butn.905
+(Butn.906
 	Help:	"Help//Gets help about the next button, tool, or menu choice you click"
 	HelpTopic:	"Help_button"
-	Icon:	906
+	Icon:	907
 	Click:	"Help.Tool"
 )
 
-(AVIcon.906
+(AVIcon.907
 	Name:	"HelpTool"
 	Res:	"Icons.HelpTool"
 
 )
 
-(PopupSet.907
-	Child:	908
+(PopupSet.908
+	Child:	909
 )
 
-(Popup.908
-	Child:	909
+(Popup.909
 	Child:	910
 	Child:	911
 	Child:	912
@@ -8483,10 +8492,11 @@ alog entfernen\nviewGUI.GetButtonBar.remove(viewGUI.GetButtonBar.findbyscript( \
 	Child:	926
 	Child:	927
 	Child:	928
+	Child:	929
 	Label:	"Menu"
 )
 
-(Choice.909
+(Choice.910
 	Disabled:	1
 	Invisible:	1
 	Help:	"Deletes the last entered point on the line or polygon being drawn"
@@ -8496,7 +8506,7 @@ alog entfernen\nviewGUI.GetButtonBar.remove(viewGUI.GetButtonBar.findbyscript( \
 	Shortcut:	"Keys.None"
 )
 
-(Choice.910
+(Choice.911
 	Disabled:	1
 	Help:	"Undo the last edit to features in a theme"
 	HelpTopic:	"Undo_Feature_Edit_on_a_view"
@@ -8506,7 +8516,7 @@ alog entfernen\nviewGUI.GetButtonBar.remove(viewGUI.GetButtonBar.findbyscript( \
 	Shortcut:	"Keys.None"
 )
 
-(Choice.911
+(Choice.912
 	Disabled:	1
 	Help:	"Redo the last edit operation on a theme that was undone"
 	Update:	"View.RedoEditUpdate"
@@ -8515,10 +8525,10 @@ alog entfernen\nviewGUI.GetButtonBar.remove(viewGUI.GetButtonBar.findbyscript( \
 	Shortcut:	"Keys.None"
 )
 
-(Space.912
+(Space.913
 )
 
-(Choice.913
+(Choice.914
 	Help:	"Turns general snapping on"
 	Update:	"View.ToggleGeneralSnapUpdate"
 	Label:	"Enable General Snapping"
@@ -8526,7 +8536,7 @@ alog entfernen\nviewGUI.GetButtonBar.remove(viewGUI.GetButtonBar.findbyscript( \
 	Shortcut:	"Keys.None"
 )
 
-(Choice.914
+(Choice.915
 	Help:	"Turns interactive snapping on"
 	Update:	"View.ToggleInteractiveSnapUpdate"
 	Label:	"Enable Interactive Snapping"
@@ -8534,7 +8544,7 @@ alog entfernen\nviewGUI.GetButtonBar.remove(viewGUI.GetButtonBar.findbyscript( \
 	Shortcut:	"Keys.None"
 )
 
-(Choice.915
+(Choice.916
 	Help:	"Turns snap tolerance cursor off"
 	Update:	"View.ToggleTolCursorUpdate"
 	Label:	"Hide Snap Tolerance Cursor"
@@ -8542,10 +8552,10 @@ alog entfernen\nviewGUI.GetButtonBar.remove(viewGUI.GetButtonBar.findbyscript( \
 	Shortcut:	"Keys.None"
 )
 
-(Space.916
+(Space.917
 )
 
-(Choice.917
+(Choice.918
 	Disabled:	1
 	Invisible:	1
 	Help:	"Snaps the next entered point to the nearest vertex within the user tolerance"
@@ -8555,7 +8565,7 @@ alog entfernen\nviewGUI.GetButtonBar.remove(viewGUI.GetButtonBar.findbyscript( \
 	Shortcut:	"Keys.None"
 )
 
-(Choice.918
+(Choice.919
 	Disabled:	1
 	Invisible:	1
 	Help:	"Snaps the next entered point to the nearest line segment"
@@ -8565,7 +8575,7 @@ alog entfernen\nviewGUI.GetButtonBar.remove(viewGUI.GetButtonBar.findbyscript( \
 	Shortcut:	"Keys.None"
 )
 
-(Choice.919
+(Choice.920
 	Disabled:	1
 	Invisible:	1
 	Help:	"Snaps the next entered point to the nearest node common to two or more features"
@@ -8575,7 +8585,7 @@ alog entfernen\nviewGUI.GetButtonBar.remove(viewGUI.GetButtonBar.findbyscript( \
 	Shortcut:	"Keys.None"
 )
 
-(Choice.920
+(Choice.921
 	Disabled:	1
 	Invisible:	1
 	Help:	"Snaps the next entered point to the nearest endpoint of an existing line"
@@ -8585,10 +8595,10 @@ alog entfernen\nviewGUI.GetButtonBar.remove(viewGUI.GetButtonBar.findbyscript( \
 	Shortcut:	"Keys.None"
 )
 
-(Space.921
+(Space.922
 )
 
-(Choice.922
+(Choice.923
 	Help:	"Unselects the selected features in all active themes"
 	Update:	"View.AttributeThemesUpdate"
 	Label:	"Clear Selection"
@@ -8596,7 +8606,7 @@ alog entfernen\nviewGUI.GetButtonBar.remove(viewGUI.GetButtonBar.findbyscript( \
 	Shortcut:	"Keys.None"
 )
 
-(Choice.923
+(Choice.924
 	Help:	"Zooms in at point where you click to bring up popup menu"
 	Update:	"View.HasDataUpdate"
 	Label:	"Zoom In"
@@ -8604,7 +8614,7 @@ alog entfernen\nviewGUI.GetButtonBar.remove(viewGUI.GetButtonBar.findbyscript( \
 	Shortcut:	"Keys.None"
 )
 
-(Choice.924
+(Choice.925
 	Help:	"Zooms out from point where you click to bring up popup menu"
 	Update:	"View.HasDataUpdate"
 	Label:	"Zoom Out"
@@ -8612,7 +8622,7 @@ alog entfernen\nviewGUI.GetButtonBar.remove(viewGUI.GetButtonBar.findbyscript( \
 	Shortcut:	"Keys.None"
 )
 
-(Choice.925
+(Choice.926
 	Help:	"Zooms to the extent of the selected features"
 	Update:	"View.SelectableThemesUpdate"
 	Label:	"Zoom to Selected"
@@ -8620,7 +8630,7 @@ alog entfernen\nviewGUI.GetButtonBar.remove(viewGUI.GetButtonBar.findbyscript( \
 	Shortcut:	"Keys.None"
 )
 
-(Choice.926
+(Choice.927
 	Help:	"Centers display on point where you click to bring up popup"
 	Update:	"View.HasDataUpdate"
 	Label:	"Pan"
@@ -8628,10 +8638,10 @@ alog entfernen\nviewGUI.GetButtonBar.remove(viewGUI.GetButtonBar.findbyscript( \
 	Shortcut:	"Keys.None"
 )
 
-(Space.927
+(Space.928
 )
 
-(Choice.928
+(Choice.929
 	Help:	"Opens the shape properties window for editing vertex locations"
 	Update:	"ShapeWin.PopUp Update"
 	Label:	"Shape Properties"
@@ -8639,691 +8649,701 @@ alog entfernen\nviewGUI.GetButtonBar.remove(viewGUI.GetButtonBar.findbyscript( \
 	Shortcut:	"Keys.None"
 )
 
-(ToolBar.929
-	Child:	930
-	Child:	932
-	Child:	934
-	Child:	936
-	Child:	938
-	Child:	940
-	Child:	942
-	Child:	944
-	Child:	946
-	Child:	948
-	Child:	950
-	Child:	969
-	Child:	982
-	Child:	1001
+(ToolBar.930
+	Child:	931
+	Child:	933
+	Child:	935
+	Child:	937
+	Child:	939
+	Child:	941
+	Child:	943
+	Child:	945
+	Child:	947
+	Child:	949
+	Child:	951
+	Child:	970
+	Child:	983
+	Child:	1002
 )
 
-(Tool.930
+(Tool.931
 	Help:	"Identify//Provides information about a feature"
 	HelpTopic:	"Identify_tool"
 	Update:	"View.IdentifyUpdate"
-	Icon:	931
+	Icon:	932
 	Cursor:	"Cursors.ID"
 	Apply:	"View.Identify"
 )
 
-(AVIcon.931
+(AVIcon.932
 	Name:	"ID"
 	Res:	"Icons.ID"
 
 )
 
-(Tool.932
+(Tool.933
 	Help:	"Pointer//Selects, moves, and resizes graphics"
 	HelpTopic:	"Pointer_tool"
 	Update:	"View.HasDataUpdate"
-	Icon:	933
+	Icon:	934
 	Cursor:	"Cursors.Select"
 	Apply:	"View.Select"
 	Click:	"View.SelectTool"
 )
 
-(AVIcon.933
+(AVIcon.934
 	Name:	"Select"
 	Res:	"Icons.Select"
 
 )
 
-(Tool.934
+(Tool.935
 	Disabled:	1
 	Help:	"Vertex Edit//Adds, moves, and deletes vertices of features and graphics"
 	HelpTopic:	"Vertex_Edit_tool"
 	Update:	"View.SelectToEditUpdate"
-	Icon:	935
+	Icon:	936
 	Cursor:	"Cursors.SelectEdit"
 	Apply:	"View.SelectToEdit"
 	Click:	"View.SelectToEditTool"
 )
 
-(AVIcon.935
+(AVIcon.936
 	Name:	"SelectEdit"
 	Res:	"Icons.SelectEdit"
 
 )
 
-(Tool.936
+(Tool.937
 	Help:	"Select Feature//Selects features in the active themes by pointing or dragging"
 	HelpTopic:	"Select_Feature_tool"
 	Update:	"View.SelectableThemesUpdate"
-	Icon:	937
+	Icon:	938
 	Cursor:	"Cursors.Default"
 	Apply:	"View.SelectPoint"
 )
 
-(AVIcon.937
+(AVIcon.938
 	Name:	"FeatureSelect"
 	Res:	"Icons.FeatureSelect"
 
 )
 
-(Tool.938
+(Tool.939
 	Help:	"Zoom In//Zooms in at a point you click or zooms in on a rectangle you drag"
 	HelpTopic:	"Zoom_In_tool"
 	Update:	"View.HasDataUpdate"
-	Icon:	939
+	Icon:	940
 	Cursor:	"Cursors.ZoomIn"
 	Apply:	"View.ZoomInTool"
 )
 
-(AVIcon.939
+(AVIcon.940
 	Name:	"ZoomInTool"
 	Res:	"Icons.ZoomInTool"
 
 )
 
-(Tool.940
+(Tool.941
 	Help:	"Zoom Out//Zooms out from a point you click or zooms out to include a rectangle you drag"
 	HelpTopic:	"Zoom_Out_tool"
 	Update:	"View.HasDataUpdate"
-	Icon:	941
+	Icon:	942
 	Cursor:	"Cursors.ZoomOut"
 	Apply:	"View.ZoomOutTool"
 )
 
-(AVIcon.941
+(AVIcon.942
 	Name:	"ZoomOutTool"
 	Res:	"Icons.ZoomOutTool"
 
 )
 
-(Tool.942
+(Tool.943
 	Help:	"Pan//Drags the display in the direction you move the cursor"
 	HelpTopic:	"Pan_tool"
 	Update:	"View.HasDataUpdate"
-	Icon:	943
+	Icon:	944
 	Cursor:	"Cursors.Pan"
 	Apply:	"View.Pan"
 )
 
-(AVIcon.943
+(AVIcon.944
 	Name:	"Pan"
 	Res:	"Icons.Pan"
 
 )
 
-(Tool.944
+(Tool.945
 	Help:	"Measure//Measures distance"
 	HelpTopic:	"Measure_tool"
 	Update:	"View.HasDataUpdate"
-	Icon:	945
+	Icon:	946
 	Cursor:	"Cursors.Measure"
 	Apply:	"View.Measure"
 )
 
-(AVIcon.945
+(AVIcon.946
 	Name:	"Measure"
 	Res:	"Icons.Measure"
 
 )
 
-(Tool.946
+(Tool.947
 	Disabled:	1
 	Help:	"Hot Link//Follows a hot link in the active themes"
 	HelpTopic:	"Hot_Link_tool"
 	Update:	"View.HotLinkUpdate"
-	Icon:	947
+	Icon:	948
 	Cursor:	"Cursors.Media"
 	Apply:	"View.HotLink"
 )
 
-(AVIcon.947
+(AVIcon.948
 	Name:	"Media"
 	Res:	"Icons.Media"
 
 )
 
-(Tool.948
+(Tool.949
 	Disabled:	1
 	Help:	"Area of Interest//Sets the view's Area Of Interest for library-based themes"
 	HelpTopic:	"Area_Of_Interest_tool"
 	Update:	"View.AOIToolUpdate"
-	Icon:	949
+	Icon:	950
 	Cursor:	"Cursors.Default"
 	Apply:	"View.AOITool"
 )
 
-(AVIcon.949
+(AVIcon.950
 	Name:	"AOI"
 	Res:	"Icons.AOI"
 
 )
 
-(ToolMenu.950
+(ToolMenu.951
+	Disabled:	1
 	Help:	"Label//Labels a feature in the active theme with data from its table"
 	HelpTopic:	"Label_Tool"
 	Update:	"View.LabelToolUpdate"
-	Icon:	951
+	Icon:	952
 	Cursor:	"Cursors.Tag"
 	Apply:	"View.LabelTool"
-	Child:	952
 	Child:	953
-	Child:	955
-	Child:	957
-	Child:	959
-	Child:	961
-	Child:	963
-	Child:	965
-	Child:	967
+	Child:	954
+	Child:	956
+	Child:	958
+	Child:	960
+	Child:	962
+	Child:	964
+	Child:	966
+	Child:	968
 )
 
-(AVIcon.951
+(AVIcon.952
 	Name:	"Tag"
 	Res:	"Icons.Tag"
 
 )
 
-(Tool.952
+(Tool.953
+	Disabled:	1
 	Help:	"Label//Labels a feature in the active theme with data from its table"
 	HelpTopic:	"Label_Tool"
 	Update:	"View.LabelToolUpdate"
-	Icon:	951
+	Icon:	952
 	Cursor:	"Cursors.Tag"
 	Apply:	"View.LabelTool"
 )
 
-(Tool.953
+(Tool.954
+	Disabled:	1
 	Help:	"Callout Label//Click on a feature and drag in the direction you want the label to appear"
 	HelpTopic:	"Label_Tool"
 	Update:	"View.CalloutUpdate"
-	Icon:	954
+	Icon:	955
 	Cursor:	"Cursors.Tag"
 	Apply:	"View.CalloutLabelTool"
 )
 
-(AVIcon.954
+(AVIcon.955
 	Name:	"CallOutLabel1"
 	Res:	"Icons.CallOutLabel1"
 
 )
 
-(Tool.955
+(Tool.956
+	Disabled:	1
 	Help:	"Bullet Leader Label//Click on a feature and drag in the direction you want the label to appear"
 	HelpTopic:	"Label_Tool"
 	Update:	"View.CalloutUpdate"
-	Icon:	956
+	Icon:	957
 	Cursor:	"Cursors.Tag"
 	Apply:	"View.BulletLeaderLabelTool"
 )
 
-(AVIcon.956
+(AVIcon.957
 	Name:	"CallOutLabel2"
 	Res:	"Icons.CallOutLabel2"
 
 )
 
-(Tool.957
+(Tool.958
+	Disabled:	1
 	Help:	"Banner Label//Click on a feature you want to label"
 	HelpTopic:	"Label_Tool"
 	Update:	"View.CalloutUpdate"
-	Icon:	958
+	Icon:	959
 	Cursor:	"Cursors.Tag"
 	Apply:	"View.ShadowBoxLabelTool"
 )
 
-(AVIcon.958
+(AVIcon.959
 	Name:	"CallOutLabel3"
 	Res:	"Icons.CallOutLabel3"
 
 )
 
-(Tool.959
+(Tool.960
+	Disabled:	1
 	Help:	"U.S. Interstate//Click where you want to place a highway shield"
 	HelpTopic:	"Label_Tool"
 	Update:	"View.CalloutUpdate"
-	Icon:	960
+	Icon:	961
 	Cursor:	"Cursors.Tag"
 	Apply:	"View.Highway1 Apply"
 )
 
-(AVIcon.960
+(AVIcon.961
 	Name:	"BW US Interstate"
 	Res:	"Icons.BW US Interstate"
 
 )
 
-(Tool.961
+(Tool.962
+	Disabled:	1
 	Help:	"U.S. Route//Click where you want to place a highway shield"
 	HelpTopic:	"Label_Tool"
 	Update:	"View.CalloutUpdate"
-	Icon:	962
+	Icon:	963
 	Cursor:	"Cursors.Tag"
 	Apply:	"View.Highway2 Apply"
 )
 
-(AVIcon.962
+(AVIcon.963
 	Name:	"USRoute"
 	Res:	"Icons.USRoute"
 
 )
 
-(Tool.963
+(Tool.964
+	Disabled:	1
 	Help:	"Generic State Hwy//Click where you want to place a highway shield"
 	HelpTopic:	"Label_Tool"
 	Update:	"View.CalloutUpdate"
-	Icon:	964
+	Icon:	965
 	Cursor:	"Cursors.Tag"
 	Apply:	"View.Highway3 Apply"
 )
 
-(AVIcon.964
+(AVIcon.965
 	Name:	"GenericStateHighway"
 	Res:	"Icons.GenericStateHighway"
 
 )
 
-(Tool.965
+(Tool.966
+	Disabled:	1
 	Help:	"Generic Square Hwy//Click where you want to place a highway shield"
 	HelpTopic:	"Label_Tool"
 	Update:	"View.CalloutUpdate"
-	Icon:	966
+	Icon:	967
 	Cursor:	"Cursors.Tag"
 	Apply:	"View.Highway4 Apply"
 )
 
-(AVIcon.966
+(AVIcon.967
 	Name:	"GenericHighway1"
 	Res:	"Icons.GenericHighway1"
 
 )
 
-(Tool.967
+(Tool.968
+	Disabled:	1
 	Help:	"Generic Oval Hwy//Click where you want to place a highway shield"
 	Update:	"View.CalloutUpdate"
-	Icon:	968
+	Icon:	969
 	Cursor:	"Cursors.Tag"
 	Apply:	"View.Highway5 Apply"
 )
 
-(AVIcon.968
+(AVIcon.969
 	Name:	"GenericHighway2"
 	Res:	"Icons.GenericHighway2"
 
 )
 
-(ToolMenu.969
+(ToolMenu.970
 	Help:	"Text//Creates text on the display"
 	HelpTopic:	"Text_tool"
 	Update:	"View.TextToolUpdate"
-	Icon:	970
+	Icon:	971
 	Cursor:	"Cursors.Text"
 	Apply:	"View.TextTool"
 	Click:	"SymWin.DisplayFontPanel"
-	Child:	971
 	Child:	972
-	Child:	974
-	Child:	976
-	Child:	978
-	Child:	980
+	Child:	973
+	Child:	975
+	Child:	977
+	Child:	979
+	Child:	981
 )
 
-(AVIcon.970
+(AVIcon.971
 	Name:	"Text"
 	Res:	"Icons.Text"
 
 )
 
-(Tool.971
+(Tool.972
 	Help:	"Text//Creates text on the display"
 	HelpTopic:	"Text_tool"
 	Update:	"View.TextToolUpdate"
-	Icon:	970
+	Icon:	971
 	Cursor:	"Cursors.Text"
 	Apply:	"View.TextTool"
 	Click:	"SymWin.DisplayFontPanel"
 )
 
-(Tool.972
+(Tool.973
 	Help:	"Callout Text//Click and drag to where you want your text to appear, then enter the text"
 	HelpTopic:	"Text_tool"
 	Update:	"View.TextToolUpdate"
-	Icon:	973
+	Icon:	974
 	Cursor:	"Cursors.Bullseye"
 	Apply:	"View.CalloutTextTool"
 )
 
-(AVIcon.973
+(AVIcon.974
 	Name:	"CallOutText1"
 	Res:	"Icons.CallOutText1"
 
 )
 
-(Tool.974
+(Tool.975
 	Help:	"Bullet Leader Text//Click and drag to where you want your text to appear, then enter the text"
 	HelpTopic:	"Text_tool"
 	Update:	"View.TextToolUpdate"
-	Icon:	975
+	Icon:	976
 	Cursor:	"Cursors.Bullseye"
 	Apply:	"View.BulletLeaderTextTool"
 )
 
-(AVIcon.975
+(AVIcon.976
 	Name:	"CallOutText2"
 	Res:	"Icons.CallOutText2"
 
 )
 
-(Tool.976
+(Tool.977
 	Help:	"Banner Text//Click where you want your label to appear and enter your text"
 	HelpTopic:	"Text_tool"
 	Update:	"View.TextToolUpdate"
-	Icon:	977
+	Icon:	978
 	Cursor:	"Cursors.Bullseye"
 	Apply:	"View.ShadowBoxTextTool"
 )
 
-(AVIcon.977
+(AVIcon.978
 	Name:	"CallOutText3"
 	Res:	"Icons.CallOutText3"
 
 )
 
-(Tool.978
+(Tool.979
 	Help:	"Drop-Shadow Text//Click where you want your text to appear and enter your text"
 	HelpTopic:	"Text_tool"
 	Update:	"View.TextToolUpdate"
-	Icon:	979
+	Icon:	980
 	Cursor:	"Cursors.Target"
 	Apply:	"View.CreateDropShadowText"
 )
 
-(AVIcon.979
+(AVIcon.980
 	Name:	"DropShadowText"
 	Res:	"Icons.DropShadowText"
 
 )
 
-(Tool.980
+(Tool.981
 	Help:	"Spline Text//Adds text that is aligned to a splined baseline"
 	HelpTopic:	"Text_tool"
 	Update:	"View.TextToolUpdate"
-	Icon:	981
+	Icon:	982
 	Cursor:	"Cursors.Bullseye"
 	Apply:	"View.SplineText"
 )
 
-(AVIcon.981
+(AVIcon.982
 	Name:	"TextAligned"
 	Res:	"Icons.TextAligned"
 
 )
 
-(ToolMenu.982
-	Help:	"Draw Line//Creates a line with two or more points on the display"
-	HelpTopic:	"Draw_tool"
-	Update:	"View.PolyLineToolUpdate"
-	Icon:	983
-	Cursor:	"Cursors.CrossHair"
-	Apply:	"View.PolyLineTool"
-	Click:	"SymWin.DisplayPenPanel"
-	Child:	984
-	Child:	986
-	Child:	988
-	Child:	989
-	Child:	991
-	Child:	993
-	Child:	995
-	Child:	997
-	Child:	999
-)
-
-(AVIcon.983
-	Name:	"Lines"
-	Res:	"Icons.Lines"
-
-)
-
-(Tool.984
-	Help:	"Draw Point//Creates a point on the display"
-	HelpTopic:	"Draw_tool"
-	Update:	"View.PointToolUpdate"
-	Icon:	985
-	Cursor:	"Cursors.CrossHair"
-	Apply:	"View.PointTool"
-	Click:	"SymWin.DisplayMarkerPanel"
-)
-
-(AVIcon.985
-	Name:	"Point"
-	Res:	"Icons.Point"
-
-)
-
-(Tool.986
-	Help:	"Draw Straight Line//Creates a line on the display"
-	HelpTopic:	"Draw_tool"
-	Update:	"View.GraphicToolUpdate"
-	Icon:	987
-	Cursor:	"Cursors.CrossHair"
-	Apply:	"View.LineTool"
-	Click:	"SymWin.DisplayPenPanel"
-)
-
-(AVIcon.987
-	Name:	"SelectLine"
-	Res:	"Icons.SelectLine"
-
-)
-
-(Tool.988
-	Help:	"Draw Line//Creates a line with two or more points on the display"
-	HelpTopic:	"Draw_tool"
-	Update:	"View.PolyLineToolUpdate"
-	Icon:	983
-	Cursor:	"Cursors.CrossHair"
-	Apply:	"View.PolyLineTool"
-	Click:	"SymWin.DisplayPenPanel"
-)
-
-(Tool.989
+(ToolMenu.983
 	Help:	"Draw Rectangle//Creates a rectangle on the display"
 	HelpTopic:	"Draw_tool"
 	Update:	"View.PolyToolUpdate"
-	Icon:	990
+	Icon:	984
 	Cursor:	"Cursors.CrossHair"
 	Apply:	"View.RectTool"
 	Click:	"SymWin.DisplayFillPanel"
+	Child:	985
+	Child:	987
+	Child:	989
+	Child:	991
+	Child:	992
+	Child:	994
+	Child:	996
+	Child:	998
+	Child:	1000
 )
 
-(AVIcon.990
+(AVIcon.984
 	Name:	"Rect"
 	Res:	"Icons.Rect"
 
 )
 
+(Tool.985
+	Help:	"Draw Point//Creates a point on the display"
+	HelpTopic:	"Draw_tool"
+	Update:	"View.PointToolUpdate"
+	Icon:	986
+	Cursor:	"Cursors.CrossHair"
+	Apply:	"View.PointTool"
+	Click:	"SymWin.DisplayMarkerPanel"
+)
+
+(AVIcon.986
+	Name:	"Point"
+	Res:	"Icons.Point"
+
+)
+
+(Tool.987
+	Help:	"Draw Straight Line//Creates a line on the display"
+	HelpTopic:	"Draw_tool"
+	Update:	"View.GraphicToolUpdate"
+	Icon:	988
+	Cursor:	"Cursors.CrossHair"
+	Apply:	"View.LineTool"
+	Click:	"SymWin.DisplayPenPanel"
+)
+
+(AVIcon.988
+	Name:	"SelectLine"
+	Res:	"Icons.SelectLine"
+
+)
+
+(Tool.989
+	Help:	"Draw Line//Creates a line with two or more points on the display"
+	HelpTopic:	"Draw_tool"
+	Update:	"View.PolyLineToolUpdate"
+	Icon:	990
+	Cursor:	"Cursors.CrossHair"
+	Apply:	"View.PolyLineTool"
+	Click:	"SymWin.DisplayPenPanel"
+)
+
+(AVIcon.990
+	Name:	"Lines"
+	Res:	"Icons.Lines"
+
+)
+
 (Tool.991
+	Help:	"Draw Rectangle//Creates a rectangle on the display"
+	HelpTopic:	"Draw_tool"
+	Update:	"View.PolyToolUpdate"
+	Icon:	984
+	Cursor:	"Cursors.CrossHair"
+	Apply:	"View.RectTool"
+	Click:	"SymWin.DisplayFillPanel"
+)
+
+(Tool.992
 	Help:	"Draw Circle//Creates a circle on the display"
 	HelpTopic:	"Draw_tool"
 	Update:	"View.PolyToolUpdate"
-	Icon:	992
+	Icon:	993
 	Cursor:	"Cursors.CrossHair"
 	Apply:	"View.CircleTool"
 	Click:	"SymWin.DisplayFillPanel"
 )
 
-(AVIcon.992
+(AVIcon.993
 	Name:	"Disk"
 	Res:	"Icons.Disk"
 
 )
 
-(Tool.993
+(Tool.994
 	Help:	"Draw Polygon//Creates a polygon on the display"
 	HelpTopic:	"Draw_tool"
 	Update:	"View.PolyToolUpdate"
-	Icon:	994
+	Icon:	995
 	Cursor:	"Cursors.CrossHair"
 	Apply:	"View.PolyTool"
 	Click:	"SymWin.DisplayFillPanel"
 )
 
-(AVIcon.994
+(AVIcon.995
 	Name:	"Poly"
 	Res:	"Icons.Poly"
 
 )
 
-(Tool.995
+(Tool.996
 	Disabled:	1
 	Help:	"Draw Line to Split Feature//Creates a line to split line features"
 	HelpTopic:	"Draw_tool"
 	Update:	"View.SplitLineToolUpdate"
-	Icon:	996
+	Icon:	997
 	Cursor:	"Cursors.CrossHair"
 	Apply:	"View.SplitTool"
 )
 
-(AVIcon.996
+(AVIcon.997
 	Name:	"SplitLine"
 	Res:	"Icons.SplitLine"
 
 )
 
-(Tool.997
+(Tool.998
 	Disabled:	1
 	Help:	"Draw Line to Split Polygon//Creates a line to split polygon features"
 	HelpTopic:	"Draw_tool"
 	Update:	"View.SplitPolyToolUpdate"
-	Icon:	998
+	Icon:	999
 	Cursor:	"Cursors.CrossHair"
 	Apply:	"View.SplitTool"
 )
 
-(AVIcon.998
+(AVIcon.999
 	Name:	"SplitPoly"
 	Res:	"Icons.SplitPoly"
 
 )
 
-(Tool.999
+(Tool.1000
 	Disabled:	1
 	Help:	"Draw Line to Append Polygon//Appends a new polygon adjacent to other polygons"
 	HelpTopic:	"Draw_tool"
 	Update:	"View.AutoCompleteUpdate"
-	Icon:	1000
+	Icon:	1001
 	Cursor:	"Cursors.CrossHair"
 	Apply:	"View.AutoCompleteTool"
 )
 
-(AVIcon.1000
+(AVIcon.1001
 	Name:	"AutoComplete"
 	Res:	"Icons.AutoComplete"
 
 )
 
-(ToolMenu.1001
+(ToolMenu.1002
 	Disabled:	1
 	Invisible:	1
 	Help:	"Snap//Sets the general snapping tolerance for the editable theme"
 	HelpTopic:	"Snap_tools"
 	Update:	"View.SnapToolUpdate"
-	Icon:	1002
+	Icon:	1003
 	Cursor:	"Cursors.Default"
 	Apply:	"View.SnapTool"
-	Child:	1003
 	Child:	1004
+	Child:	1005
 )
 
-(AVIcon.1002
+(AVIcon.1003
 	Name:	"SnapTool"
 	Res:	"Icons.SnapTool"
 
 )
 
-(Tool.1003
+(Tool.1004
 	Disabled:	1
 	Invisible:	1
 	Help:	"Snap//Sets the general snapping tolerance for the editable theme"
 	HelpTopic:	"Snap_tools"
 	Update:	"View.SnapToolUpdate"
-	Icon:	1002
+	Icon:	1003
 	Cursor:	"Cursors.Default"
 	Apply:	"View.SnapTool"
 )
 
-(Tool.1004
+(Tool.1005
 	Disabled:	1
 	Invisible:	1
 	Help:	"Snap//Sets the interactive snapping tolerance for the editable theme"
 	HelpTopic:	"Snap_tools"
 	Update:	"View.InteractiveSnapToolUpdate"
-	Icon:	1005
+	Icon:	1006
 	Cursor:	"Cursors.Default"
 	Apply:	"View.InteractiveSnapTool"
 )
 
-(AVIcon.1005
+(AVIcon.1006
 	Name:	"SnapFeatureTool"
 	Res:	"Icons.SnapFeatureTool"
 
 )
 
-(AVIcon.1006
+(AVIcon.1007
 	Name:	"Icon"
 	Res:	"View.Icon"
 
 )
 
-(FN.1700
+(FN.1703
 	Path:	"z:/home/adrian/av/av_gis30/arcview/projects/editor"
 )
 
-(TClr.1701
+(TClr.1704
 	Red:	0xffff
 	Green:	0xffff
 )
 
-(AVStr.1702
+(AVStr.1705
 	S:	"View"
 )
 
-(AVStr.1703
+(AVStr.1706
 	S:	"Table"
 )
 
-(AVStr.1704
+(AVStr.1707
 	S:	"Chart"
 )
 
-(AVStr.1705
+(AVStr.1708
 	S:	"Layout"
 )
 
-(AVStr.1706
+(AVStr.1709
 	S:	"Script"
 )
 
-(AVStr.1707
+(AVStr.1710
 	S:	"Project"
 )
 
-(AVStr.1708
+(AVStr.1711
 	S:	"Appl"
 )
 
-(AVStr.1709
+(AVStr.1712
 	S:	"DialogEditor"
 )
 

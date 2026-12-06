@@ -27,8 +27,9 @@
 '             Cancel (Discard Edits.)
 
 ' ###############################
-' REV: 18.01.2026, A. Boehlen
+' REV: 06.12.2026, A. Boehlen
 ' - The shape field will not be displayed
+' - The field alias instead of the field name is shown
 ' - Refresh view after closing the attribute editor
 ' - Use this tool as an alternate identify tool by clicking on a non editable feature.
 '   It will then be possible to copy attribute values (not possible by the identify tool)
@@ -54,15 +55,6 @@ end
 
 theTheme = theView.GetActiveThemes.Get(0)
 theEditTheme = theView.GetEditableTheme
-
-'numThemes=theThemes.Count 
-'if (numThemes=1) then        
-'  theTheme = theThemes.get(0)
-'elseif (numThemes>1) then
-'  MsgBox.Error("Too many ("+numThemes.AsString+") Active Themes...","Make Active single Editable Theme !")
-'else
-'  exit
-'end
 
 theScale    = theView.ReturnScale
 
@@ -106,8 +98,9 @@ for each i in 0..n
     maxl = (maxl max lnf)
   end
 
+  ' Show the field aliases
   for each f in lstFields
-    fnm  = f.getName
+    fnm  = f.getAlias
     fout = fnm
     dspace = (maxl - fnm.count)
     if (dspace>0 ) then
@@ -138,8 +131,9 @@ for each i in 0..n
     end   
   end
 
+  ' Show warning if the theme ist not in the edit mode
   if (theEditTheme = nil) then
-    theTitle = "READ ONLY - do not edit."
+    theTitle = "                 ...::: READ ONLY - do not edit :::..."
   else
     theTitle = ""
   end

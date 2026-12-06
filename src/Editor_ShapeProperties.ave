@@ -1,5 +1,5 @@
 ' uses the built-in function View.ShapeWinPopUp Open
-' 05.12.2026, A. Boehlen
+' 06.12.2026, A. Boehlen
 '###############################
 
 theView = av.GetActiveDoc
@@ -16,36 +16,31 @@ if (theTheme = nil) then
   return nil
 end
 
-if (av.Run("Editor.SubCheckTheme", {theTheme, "polyline-or-polygon", "true", "1"}) = nil) then
+if (av.Run("Editor.SubCheckTheme", {theTheme, "point-or-polyline-or-polygon", "true", "1"}) = nil) then
   return nil
 end
 
-thedialog=av.finddialog("ShapeWin")
-if (thedialog.isopen) then
-  if ((thedialog.getobjecttag.is(list)) and (thedialog.getobjecttag.get(0).is(FTAB)) ) then
-    theFtab=thedialog.getobjecttag.get(0)
+theDialog=av.findDialog("ShapeWin")
+if (theDialog.isOpen) then
+  if ((theDialog.getObjectTag.is(list)) and (theDialog.getObjecttag.get(0).is(FTAB)) ) then
+    theFtab = theDialog.getObjectTag.get(0)
 
-    if (theTheme.getftab<>theFtab) then
-  
-    else
-      theFtab=thedialog.getobjecttag.get(0)
-      shpfld=theFtab.findfield("shape")
-      therec=thedialog.getobjecttag.get(1)
-      theoldshp=thedialog.getobjecttag.get(2)
+    if (theTheme.getFtab = theFtab) then
+      theFtab = theDialog.getObjectTag.get(0)
+      shpfld = theFtab.findField("Shape")
+      theRec = theDialog.getObjectTag.get(1)
+      theOldShp = theDialog.getObjectTag.get(2)
       theFtab.BeginTransaction
-      theFtab.setvalue(shpfld,therec,theoldshp)
+      theFtab.setValue(shpfld,theRec,theOldShp)
       theFtab.EndTransaction
-      theView.getdisplay.invalidaterect(theoldshp.returnextent)
-    end
-    
+      theView.getDisplay.invalidateRect(theOldShp.returnExtent)
+    end    
   end
 
-  thedialog.findbyname("ShapeList").definefromlist({})
-  thedialog.setobjecttag(NIL)
-  thedialog.close
-
-  ';''''''''''''''''''''''''''
-  
+  theDialog.findByName("ShapeList").defineFromList({})
+  theDialog.setObjectTag(NIL)
+  theDialog.close  
 end
-  thedialog.open
+
+theDialog.open
 
