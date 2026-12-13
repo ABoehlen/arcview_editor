@@ -1,0 +1,77 @@
+' uses the built-in functions View.CopyGraphics and View.Paste
+' and parts of the function mm_view.TransFeatThm2Thm
+
+' ################################
+' REV: 13.12.2026, A. Boehlen
+' - Copy attribute values to the new feature(s)
+' - Set timestamp for new feature(s)
+' ################################
+
+theView     = av.GetActiveDoc
+
+if (theView.Is(view).Not) then
+  MsgBox.Info("Start this tool from an active View.","")
+  return nil
+end
+
+theTheme = theView.GetEditableTheme
+
+'# Copy
+if (theTheme = nil) then
+  theView.GetGraphics.CopySelected
+else
+  theFromFTab = theTheme.GetFTab
+  theRecstoAdd = theFromFTab.GetSelection
+  theFromFields = theFromFTab.GetFields
+  theTheme.CopySelected
+end
+
+'# Paste
+if (theTheme = nil) then
+  theView.GetGraphics.Paste
+else
+  theToFTab = theTheme.GetFTab
+  
+  theTheme.GetFtab.BeginTransaction
+  theShpFld = theToFTab.FindField("Shape")
+  theDate = theToFTab.FindField("DateOfCr")
+    
+  '# copy features and attrbutes
+  for each rec in theRecstoAdd
+    newRec = theToFTab.AddRecord
+    for each aFld in theFromFields
+      theToFld = theToFTab.FindField(aFld.GetAlias)
+      if(theToFld <> NIL) then
+        if (theToFld.isEditable) then
+          if(theToFld.GetType = aFld.GetType)then
+            FromValue = theFromFTab.ReturnValue(aFld, rec)
+            theToFTab.SetValue(theToFld, newRec, FromValue)
+          end
+        end
+      end
+    end
+  end
+
+  '# create string field DateOfCr if it doesn't exist
+  if (theToFTab.FindField("DateOfCr") = nil) then
+    av.Run("Editor.SubCreateStrField", {theToFTab, "DateOfCr", "16"})
+  end
+
+  '# set timestamp as string for the selected features
+  theBitmap = theToFTab.getSelection 
+
+  i = 0
+  for each rec in theBitmap
+    theVal = theToFTab.ReturnValue (theShpFld, rec)
+    if ((theVal.asString) = "Polyline: Null") then
+      theBitmap.set(rec)
+    else
+      timestampStr = av.Run("Editor.SubCreateDate", {i})
+      theToFTab.SetValue(theDate,rec,timestampStr)
+
+      theBitmap.clear(rec)
+    end
+    i = i + 1
+  end
+  theTheme.GetFTab.EndTransaction
+end
